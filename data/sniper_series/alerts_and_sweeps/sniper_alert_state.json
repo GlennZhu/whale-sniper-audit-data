@@ -4,6 +4,7 @@
   "collector_degraded_epoch": "1",
   "consensus_posture": "LONG",
   "hourly_flip_side": "",
+  "legacy_signal_fired_dedup_v1": "1",
   "washout_armed_bar": "",
   "weekend_queue_token": ""
 }

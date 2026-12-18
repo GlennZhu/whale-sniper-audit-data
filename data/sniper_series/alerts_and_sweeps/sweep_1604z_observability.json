@@ -25,14 +25,14 @@
       "created_at": "2026-12-08T18:46:14Z",
       "kind": "SIGNAL_FIRED",
       "session_id": "us_etf_tilt_z_bottom_scout",
-      "title": "Signal Fired \u00b7 US ETF: 100% SGOV"
+      "title": "Signal Fired \u00b7 US ETF: 100% SGOV (+85.9%)"
     },
     {
       "bar_date": "2026-12-08",
       "created_at": "2026-12-08T18:46:14Z",
       "kind": "SIGNAL_FIRED",
       "session_id": "btc_tilt_z_bottom_scout",
-      "title": "Signal Fired \u00b7 BTC-PERP: EXIT FLAT"
+      "title": "Signal Fired \u00b7 BTC-PERP: CASH (+85.9%)"
     },
     {
       "bar_date": "2026-12-08",
@@ -40,34 +40,6 @@
       "kind": "CONSENSUS_SHIFT",
       "session_id": "hub",
       "title": "16:00Z Consensus: FLAT"
-    },
-    {
-      "bar_date": "2026-12-08",
-      "created_at": "2026-12-09T05:36:20Z",
-      "kind": "SIGNAL_FIRED",
-      "session_id": "us_etf_tilt_z_bottom_scout",
-      "title": "Signal Fired \u00b7 US ETF: 100% SGOV (+85.8%)"
-    },
-    {
-      "bar_date": "2026-12-08",
-      "created_at": "2026-12-09T05:36:20Z",
-      "kind": "SIGNAL_FIRED",
-      "session_id": "btc_tilt_z_bottom_scout",
-      "title": "Signal Fired \u00b7 BTC-PERP: CASH (+85.8%)"
-    },
-    {
-      "bar_date": "2026-12-08",
-      "created_at": "2026-12-09T13:02:09Z",
-      "kind": "SIGNAL_FIRED",
-      "session_id": "us_etf_tilt_z_bottom_scout",
-      "title": "Signal Fired \u00b7 US ETF: 100% SGOV (+85.9%)"
-    },
-    {
-      "bar_date": "2026-12-08",
-      "created_at": "2026-12-09T13:02:09Z",
-      "kind": "SIGNAL_FIRED",
-      "session_id": "btc_tilt_z_bottom_scout",
-      "title": "Signal Fired \u00b7 BTC-PERP: CASH (+85.9%)"
     },
     {
       "bar_date": "2026-12-17",

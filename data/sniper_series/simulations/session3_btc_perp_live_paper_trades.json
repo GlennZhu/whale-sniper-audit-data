@@ -1,26 +1,9 @@
 {
-  "closed_trades": [
-    {
-      "asset": "BTC",
-      "coins_label": "BTC-PERP (59% conv)",
-      "days": 7,
-      "entry_date": "2026-12-01",
-      "entry_px": 60998.0,
-      "entry_tilt_pct": -1.59,
-      "entry_vol_pct": 52.9,
-      "exit_date": "2026-12-08",
-      "exit_px": 46361.0,
-      "exit_reason": "Mean Revert (+0.01Z)",
-      "leverage": 0.89,
-      "net_ret_pct": 21.18,
-      "side": "SHORT",
-      "stop_px": 71977.64
-    }
-  ],
+  "closed_trades": [],
   "current_position": {
     "alt_legs": [],
     "asset": "BTC",
-    "btc_units": 0.266284,
+    "btc_units": 0.219737,
     "coins_label": "BTC-PERP (10% conv)",
     "conviction": 0.1,
     "conviction_pct": 10.0,

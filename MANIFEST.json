@@ -526,17 +526,17 @@
       "sha256": "6f0fd765be79bcbf39c548d423300c1ced80ca5a75ceb55eb6ebcf54e72d967f"
     },
     "data/sniper_series/alerts_and_sweeps/sniper_alert_state.json": {
-      "bytes": 214,
-      "sha256": "62064240344e9b92a03e054d8dc39592c1039360790fbc727db378362897af67"
+      "bytes": 253,
+      "sha256": "5e354938fdfd1d2a08a1b0393552ff23fe0020cc1b72af1f2702ffb6c7cb0358"
     },
     "data/sniper_series/alerts_and_sweeps/sniper_alerts.csv": {
-      "bytes": 6249,
-      "rows": 25,
-      "sha256": "04866dc761f1a6fa653e90f4f7d8e69ca26914817b410dff2c6af717f852b1d0"
+      "bytes": 5048,
+      "rows": 21,
+      "sha256": "7020e952be2a49f39ca34f6f929bab7ea79713199d319d56ad0f14a7a0bcff5f"
     },
     "data/sniper_series/alerts_and_sweeps/sweep_1604z_observability.json": {
-      "bytes": 3486,
-      "sha256": "3a3788f25b0f62f8ab7094560ea3542bf1fe054fa3f8d39ec3e5589d6b5683b9"
+      "bytes": 2579,
+      "sha256": "c7daeac9dbce0319d85f860aa797f49c58727dfb203edf723500b0c2234d2d77"
     },
     "data/sniper_series/daily_16z_enriched_series.csv": {
       "bytes": 357678,
@@ -554,8 +554,8 @@
       "sha256": "77470fc927d8726948e3d1efecc30451daff13f66a81e13c8bc7c325fdf19e7c"
     },
     "data/sniper_series/simulation_summaries.json": {
-      "bytes": 17676,
-      "sha256": "81ee75de0bf288578cee337a1ce71db7dd4fdee657a93be2648ac4b4c045b7ff"
+      "bytes": 17665,
+      "sha256": "72921f0bb2202749f4b535744178a9d9d9b16ef82d25ae2220dcba4999ed2094"
     },
     "data/sniper_series/simulations/session3_btc_perp_d90_annotations.csv": {
       "bytes": 301,
@@ -586,18 +586,18 @@
       "sha256": "a6abce6ab523ea9490e9d48d8512d17d67a22ec76a4e6bbb337589dc5433e1a6"
     },
     "data/sniper_series/simulations/session3_btc_perp_live_paper_annotations.csv": {
-      "bytes": 237,
-      "rows": 3,
-      "sha256": "0c28c80f4146386bf0c1d047402eafedc0f9459413ae5e43c2848b2145897c58"
+      "bytes": 116,
+      "rows": 1,
+      "sha256": "4a4022e890a7020254c801be36e291428fdf47c7e8b5de6de5909f36d6444293"
     },
     "data/sniper_series/simulations/session3_btc_perp_live_paper_daily_trace.csv": {
-      "bytes": 767,
+      "bytes": 699,
       "rows": 17,
-      "sha256": "5f129be0f760eeada1aeed4525fcd11c608c543826bd0deeeff6bbbee8819454"
+      "sha256": "c01927fba1c5e9f1b3324de171fbfe5ab598abec0dad954981f3740ac7e91543"
     },
     "data/sniper_series/simulations/session3_btc_perp_live_paper_trades.json": {
-      "bytes": 1031,
-      "sha256": "322e0fe6790aa1fcdba85d096cc583e65b77c5f8bba601cb7d38c1cab0885ce4"
+      "bytes": 607,
+      "sha256": "63d15729351c8f73b828ef9162638b6ac1810c92d251887d7239781cd1f9dc85"
     },
     "data/sniper_series/simulations/session3_btc_perp_ytd_2026_annotations.csv": {
       "bytes": 1225,
@@ -642,18 +642,18 @@
       "sha256": "4908d349a1f46f376a5c65188805c47238d6dc91f240120f0396cdeffaf16d2c"
     },
     "data/sniper_series/simulations/session4_us_etf_live_paper_annotations.csv": {
-      "bytes": 300,
-      "rows": 4,
-      "sha256": "3fbfdc9cc3354159ae00c91a65387926ccf23f494f656262ec0e220ba2465653"
+      "bytes": 116,
+      "rows": 1,
+      "sha256": "9d94e34aa747e384869d68c1a42bd8fe371f35d5a42c278ec0eaf49223f6226d"
     },
     "data/sniper_series/simulations/session4_us_etf_live_paper_daily_trace.csv": {
-      "bytes": 743,
+      "bytes": 713,
       "rows": 17,
-      "sha256": "3124aa767fd0545e496240bdcbcc3c9309c6cda34ced81515ff466d9b2a16e45"
+      "sha256": "e2e3f71876ccea1f55f87c5dc924da4f585b2901fee4e261dc64269b32cb275f"
     },
     "data/sniper_series/simulations/session4_us_etf_live_paper_trades.json": {
-      "bytes": 2168,
-      "sha256": "2a99cf0a62f9b134ef0ab82dd88311524556deaac18c58184ea843eed4e92786"
+      "bytes": 1705,
+      "sha256": "3ed2df613996897ee8578f7ad8cde6e61d62b1dbbc7655e18aae8e35a9779021"
     },
     "data/sniper_series/simulations/session4_us_etf_ytd_2026_annotations.csv": {
       "bytes": 1756,
@@ -680,5 +680,5 @@
   },
   "generated_at_utc": "2026-12-18T08:03:28Z",
   "last_settled_16z_bar": "2026-12-17",
-  "total_bytes": 57686968
+  "total_bytes": 57683598
 }
