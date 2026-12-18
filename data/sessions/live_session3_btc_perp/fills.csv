@@ -1,0 +1,2 @@
+id,order_id,symbol,qty,price,fee,mode,fill_ts,session_alias
+152,s3_live_ord_0003,BTC-PERP,0.218742,45759.0,4.5042,live,2026-12-17 16:51:24.721838,live_session3_btc_perp

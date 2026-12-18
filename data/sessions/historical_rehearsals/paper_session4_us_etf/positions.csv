@@ -1,0 +1,2 @@
+id,symbol,qty,avg_price,market_price,market_value,unrealized_pnl,mode,ts,session_alias
+222651,BOXX,837.0,119.38,119.42,99954.54,33.48,paper,2026-12-12 17:39:39.865690,paper_session4_us_etf

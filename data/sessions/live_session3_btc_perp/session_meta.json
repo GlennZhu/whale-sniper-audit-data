@@ -1,0 +1,18 @@
+{
+  "created_at": "2026-12-12 17:11:31.128096",
+  "deleted": false,
+  "enabled": true,
+  "live_armed": true,
+  "mode": "live",
+  "normalization_anchor": "initial_portfolio_snapshot_equity",
+  "normalized_initial_equity_usd": 100000.0,
+  "normalized_to_usd_100k": true,
+  "notes": "Initial portfolio snapshot equity is normalized to $100,000.00. Unrelated non-strategy spot holdings in the subaccount are omitted from positions.{csv,json}, accounting for a minor residual difference between BTC-PERP market_value and account gross_exposure/equity.",
+  "safety_state": "ARMED",
+  "session_alias": "live_session3_btc_perp",
+  "state_updated_at": "2026-12-18 07:21:25.729648",
+  "strategy_id": "btc_tilt_z_bottom_scout",
+  "unmanaged_positions_omitted": true,
+  "updated_at": "2026-12-18 03:34:13.227492",
+  "venue": "hyperliquid_mainnet"
+}

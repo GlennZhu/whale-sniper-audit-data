@@ -1,0 +1,956 @@
+id,ts,level,component,message,mode,session_alias
+213154,2026-12-12 17:11:32.729712,INFO,strategy.btc_tilt_z_bottom_scout,strategy start id=btc_tilt_z_bottom_scout rule_version=btc_tilt_z_bottom_scout_v2 symbol=BTC-PERP mode=live,live,live_session3_btc_perp
+213155,2026-12-12 17:11:32.744870,INFO,service,"Trading service started (engine_backend=custom, strategy=btc_tilt_z_bottom_scout, symbols=['BTC-PERP'])",live,live_session3_btc_perp
+213156,2026-12-12 17:11:33.061027,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213157,2026-12-12 17:12:01.042399,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213158,2026-12-12 17:13:00.749281,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213159,2026-12-12 17:14:00.792550,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213160,2026-12-12 17:15:00.054270,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213161,2026-12-12 17:16:01.038837,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213162,2026-12-12 17:17:00.052600,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213163,2026-12-12 17:18:00.697130,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213164,2026-12-12 17:19:00.669418,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213165,2026-12-12 17:20:00.991483,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213166,2026-12-12 17:21:00.407079,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213167,2026-12-12 17:22:01.049941,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213168,2026-12-12 17:23:00.881461,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213169,2026-12-12 17:24:00.298980,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213170,2026-12-12 17:25:00.438941,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213171,2026-12-12 17:26:00.990441,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213172,2026-12-12 17:27:00.192739,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213173,2026-12-12 17:28:01.459965,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213174,2026-12-12 17:29:00.275711,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213175,2026-12-12 17:30:01.227382,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213178,2026-12-12 17:31:00.908528,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213185,2026-12-12 17:31:36.056540,INFO,service,Trading service stopped,live,live_session3_btc_perp
+213213,2026-12-12 17:39:36.090242,INFO,service,Trading service stopped,live,live_session3_btc_perp
+213214,2026-12-12 17:39:38.049071,INFO,strategy.btc_tilt_z_bottom_scout,strategy start id=btc_tilt_z_bottom_scout rule_version=btc_tilt_z_bottom_scout_v2 symbol=BTC-PERP mode=live,live,live_session3_btc_perp
+213215,2026-12-12 17:39:38.063017,INFO,service,Docker Compose restarted the trading daemon; persisted runtime state was preserved.,live,live_session3_btc_perp
+213216,2026-12-12 17:39:38.070235,INFO,service,"Trading service started (engine_backend=custom, strategy=btc_tilt_z_bottom_scout, symbols=['BTC-PERP'])",live,live_session3_btc_perp
+213220,2026-12-12 17:39:38.847546,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213221,2026-12-12 17:40:00.311737,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213222,2026-12-12 17:41:00.768521,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213223,2026-12-12 17:42:00.516038,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213224,2026-12-12 17:43:00.814657,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213225,2026-12-12 17:44:00.562116,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213226,2026-12-12 17:45:00.948073,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213227,2026-12-12 17:46:00.493154,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213228,2026-12-12 17:47:00.642834,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213229,2026-12-12 17:48:01.192763,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213230,2026-12-12 17:49:01.417883,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213231,2026-12-12 17:50:00.038063,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213232,2026-12-12 17:51:01.395788,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213233,2026-12-12 17:52:00.417718,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213234,2026-12-12 17:53:00.771680,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213235,2026-12-12 17:54:01.001687,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213236,2026-12-12 17:55:01.742567,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213237,2026-12-12 17:56:01.292424,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213238,2026-12-12 17:57:00.914468,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213239,2026-12-12 17:58:00.199096,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213240,2026-12-12 17:59:00.829404,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213241,2026-12-12 18:00:00.245458,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213243,2026-12-12 18:01:00.867280,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213244,2026-12-12 18:02:00.685671,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213245,2026-12-12 18:03:00.305167,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213246,2026-12-12 18:04:00.459612,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213247,2026-12-12 18:05:00.440362,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213248,2026-12-12 18:06:00.529659,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213249,2026-12-12 18:07:01.058484,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213250,2026-12-12 18:08:00.578128,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213251,2026-12-12 18:09:00.635930,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213252,2026-12-12 18:10:00.028538,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213253,2026-12-12 18:11:00.948548,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213254,2026-12-12 18:12:00.791861,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213255,2026-12-12 18:13:00.821227,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213256,2026-12-12 18:14:00.999137,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213257,2026-12-12 18:15:00.266377,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213258,2026-12-12 18:16:01.026452,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213259,2026-12-12 18:17:00.798333,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213260,2026-12-12 18:18:00.999055,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213261,2026-12-12 18:19:00.514853,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213262,2026-12-12 18:20:00.759282,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213263,2026-12-12 18:21:00.213302,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213264,2026-12-12 18:22:01.160247,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213265,2026-12-12 18:23:00.994374,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213266,2026-12-12 18:24:00.263012,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213267,2026-12-12 18:25:00.127664,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213268,2026-12-12 18:26:00.178206,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213269,2026-12-12 18:27:01.218111,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213270,2026-12-12 18:28:00.373494,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213271,2026-12-12 18:29:00.102262,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213272,2026-12-12 18:30:00.638453,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213273,2026-12-12 18:31:00.837792,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213274,2026-12-12 18:32:00.961755,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213275,2026-12-12 18:33:00.209168,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213276,2026-12-12 18:34:00.469983,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213277,2026-12-12 18:35:01.029124,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213278,2026-12-12 18:36:00.271438,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213279,2026-12-12 18:37:01.225927,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213280,2026-12-12 18:38:00.207425,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213281,2026-12-12 18:39:00.225059,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213282,2026-12-12 18:40:00.084223,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213283,2026-12-12 18:41:00.463512,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213284,2026-12-12 18:41:31.306570,WARNING,strategy_service,Strategy event timer event_id=event_id_0001 did not reach the strategy service; execution is held while the identical recorded event is sent again for up to 60 s,live,live_session3_btc_perp
+213285,2026-12-12 18:41:31.984569,INFO,strategy_service,Strategy event timer event_id=event_id_0001 recovered after 1 transport failure(s) in 0.7 s; execution hold released without a restart,live,live_session3_btc_perp
+213286,2026-12-12 18:42:00.526721,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213287,2026-12-12 18:43:00.830001,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213288,2026-12-12 18:44:00.464983,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213289,2026-12-12 18:45:00.414905,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213290,2026-12-12 18:46:01.156839,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213291,2026-12-12 18:47:00.567358,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213292,2026-12-12 18:48:00.695264,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213293,2026-12-12 18:49:00.956121,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213294,2026-12-12 18:50:01.500713,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213295,2026-12-12 18:51:00.464963,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213296,2026-12-12 18:52:00.526826,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213297,2026-12-12 18:53:00.537085,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213298,2026-12-12 18:54:01.518067,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213299,2026-12-12 18:55:00.120116,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213300,2026-12-12 18:56:00.596000,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213301,2026-12-12 18:57:01.750998,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213302,2026-12-12 18:58:00.681421,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213303,2026-12-12 18:59:00.149761,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213304,2026-12-12 19:00:00.171346,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213306,2026-12-12 19:01:01.045278,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213307,2026-12-12 19:02:01.496451,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213308,2026-12-12 19:03:00.986558,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213309,2026-12-12 19:04:00.142702,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213310,2026-12-12 19:05:00.311970,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213311,2026-12-12 19:06:00.436917,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213312,2026-12-12 19:07:00.802485,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213313,2026-12-12 19:08:00.758415,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213314,2026-12-12 19:09:00.654653,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213315,2026-12-12 19:10:00.836138,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213316,2026-12-12 19:11:01.500258,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213317,2026-12-12 19:12:00.507251,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213318,2026-12-12 19:13:00.905788,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213319,2026-12-12 19:14:01.024219,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213320,2026-12-12 19:15:00.775105,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213321,2026-12-12 19:16:01.800291,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213322,2026-12-12 19:17:00.562342,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213323,2026-12-12 19:18:01.078161,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213324,2026-12-12 19:19:00.902186,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213325,2026-12-12 19:20:00.598258,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213326,2026-12-12 19:21:00.135428,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213327,2026-12-12 19:22:00.472569,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213328,2026-12-12 19:23:00.426869,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213329,2026-12-12 19:24:00.058424,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213330,2026-12-12 19:25:00.757866,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213331,2026-12-12 19:26:00.667545,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213332,2026-12-12 19:27:00.388742,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213333,2026-12-12 19:28:01.087159,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213334,2026-12-12 19:29:00.578055,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213335,2026-12-12 19:30:00.227699,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213336,2026-12-12 19:31:00.436892,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213337,2026-12-12 19:32:01.411526,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213338,2026-12-12 19:33:00.535461,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213339,2026-12-12 19:34:03.012299,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213340,2026-12-12 19:35:00.022824,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213341,2026-12-12 19:36:00.804005,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213342,2026-12-12 19:37:00.034851,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213343,2026-12-12 19:38:00.571917,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213344,2026-12-12 19:39:00.527646,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213345,2026-12-12 19:40:00.767369,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213346,2026-12-12 19:41:01.225340,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213347,2026-12-12 19:42:00.324203,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213348,2026-12-12 19:43:00.805104,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213349,2026-12-12 19:44:00.264715,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213350,2026-12-12 19:45:00.606675,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213351,2026-12-12 19:46:00.695186,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213352,2026-12-12 19:47:00.144853,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213353,2026-12-12 19:48:00.994697,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213354,2026-12-12 19:49:00.278229,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213355,2026-12-12 19:50:00.517091,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213356,2026-12-12 19:51:00.877195,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213357,2026-12-12 19:52:01.151200,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213358,2026-12-12 19:53:01.100055,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213359,2026-12-12 19:54:00.642853,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213360,2026-12-12 19:55:01.084597,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213361,2026-12-12 19:56:01.168289,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213362,2026-12-12 19:57:01.537469,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213363,2026-12-12 19:58:01.044055,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213364,2026-12-12 19:59:01.155279,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213365,2026-12-12 20:00:01.080515,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213367,2026-12-12 20:01:00.281886,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213368,2026-12-12 20:02:00.947903,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213369,2026-12-12 20:03:00.497920,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213370,2026-12-12 20:04:01.203611,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213371,2026-12-12 20:05:00.134775,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213372,2026-12-12 20:06:00.092056,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213373,2026-12-12 20:07:00.613857,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213374,2026-12-12 20:08:00.374032,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213375,2026-12-12 20:09:00.258882,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213376,2026-12-12 20:10:00.676331,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213377,2026-12-12 20:11:01.413546,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213378,2026-12-12 20:12:00.890003,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213379,2026-12-12 20:13:00.856684,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213380,2026-12-12 20:14:00.239876,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213381,2026-12-12 20:15:00.742444,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213382,2026-12-12 20:16:00.315280,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213383,2026-12-12 20:17:00.769984,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213384,2026-12-12 20:18:00.569117,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213385,2026-12-12 20:19:01.187660,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213386,2026-12-12 20:20:00.327867,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213387,2026-12-12 20:21:01.110343,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213388,2026-12-12 20:22:00.692297,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213389,2026-12-12 20:23:01.279443,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213390,2026-12-12 20:24:00.546578,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213391,2026-12-12 20:25:00.403672,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213392,2026-12-12 20:26:00.614870,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213393,2026-12-12 20:27:00.850829,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213394,2026-12-12 20:28:00.566659,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213395,2026-12-12 20:29:00.810152,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213396,2026-12-12 20:30:00.308958,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213397,2026-12-12 20:31:00.361284,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213398,2026-12-12 20:32:00.101066,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213399,2026-12-12 20:33:01.293360,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213400,2026-12-12 20:34:00.949410,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213401,2026-12-12 20:35:00.422360,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213402,2026-12-12 20:36:01.591706,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213403,2026-12-12 20:37:01.631208,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213404,2026-12-12 20:38:00.118187,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213405,2026-12-12 20:39:00.431033,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213406,2026-12-12 20:40:01.270407,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213407,2026-12-12 20:41:00.522769,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213408,2026-12-12 20:42:01.269558,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213409,2026-12-12 20:43:00.608915,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213410,2026-12-12 20:44:00.864683,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213411,2026-12-12 20:45:00.609795,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213412,2026-12-12 20:46:00.081940,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213413,2026-12-12 20:47:01.632408,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213414,2026-12-12 20:48:00.137594,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213415,2026-12-12 20:49:00.043381,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213416,2026-12-12 20:50:01.031914,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213417,2026-12-12 20:51:00.941705,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213418,2026-12-12 20:52:01.274232,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213419,2026-12-12 20:53:00.200414,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213420,2026-12-12 20:54:00.350873,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213421,2026-12-12 20:55:00.515919,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213422,2026-12-12 20:56:00.948924,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213423,2026-12-12 20:57:00.833750,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213424,2026-12-12 20:58:00.597311,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213425,2026-12-12 20:59:00.741681,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213426,2026-12-12 21:00:00.917985,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213428,2026-12-12 21:01:00.491783,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213429,2026-12-12 21:02:00.669914,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213430,2026-12-12 21:03:02.727972,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213431,2026-12-12 21:04:00.260565,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213432,2026-12-12 21:05:01.571897,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213433,2026-12-12 21:06:01.814925,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213434,2026-12-12 21:07:00.351069,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213435,2026-12-12 21:08:00.752690,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213436,2026-12-12 21:09:01.311395,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213437,2026-12-12 21:10:01.105880,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213438,2026-12-12 21:11:00.245516,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213439,2026-12-12 21:12:00.102171,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213440,2026-12-12 21:13:01.048726,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213441,2026-12-12 21:14:01.444842,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213442,2026-12-12 21:15:00.861605,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213443,2026-12-12 21:16:00.068243,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213444,2026-12-12 21:17:00.865720,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213445,2026-12-12 21:18:00.334712,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213446,2026-12-12 21:19:00.141997,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213447,2026-12-12 21:20:00.439580,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213448,2026-12-12 21:21:00.249863,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213449,2026-12-12 21:22:00.627305,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213450,2026-12-12 21:23:00.515649,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213451,2026-12-12 21:24:01.025875,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213452,2026-12-12 21:25:00.736256,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213453,2026-12-12 21:26:01.154502,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213454,2026-12-12 21:27:00.520567,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213455,2026-12-12 21:28:00.430155,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213456,2026-12-12 21:29:01.064484,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213457,2026-12-12 21:30:00.815729,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213458,2026-12-12 21:31:00.273081,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213459,2026-12-12 21:32:00.091845,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213460,2026-12-12 21:33:00.318297,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213461,2026-12-12 21:34:00.550500,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213462,2026-12-12 21:35:01.257499,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213463,2026-12-12 21:36:00.628442,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213464,2026-12-12 21:37:02.618488,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213465,2026-12-12 21:38:00.178940,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213466,2026-12-12 21:39:02.389077,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213467,2026-12-12 21:40:01.347977,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213468,2026-12-12 21:41:00.727210,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213469,2026-12-12 21:42:00.912513,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213470,2026-12-12 21:43:00.685476,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213471,2026-12-12 21:44:00.333688,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213472,2026-12-12 21:45:01.030556,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213473,2026-12-12 21:46:00.339220,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213476,2026-12-12 21:47:01.158416,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213477,2026-12-12 21:48:00.165184,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213478,2026-12-12 21:49:00.189764,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213479,2026-12-12 21:50:00.656959,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213480,2026-12-12 21:51:01.121558,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213481,2026-12-12 21:52:01.071146,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213482,2026-12-12 21:53:00.958554,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213483,2026-12-12 21:54:00.779323,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213484,2026-12-12 21:55:00.620471,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213485,2026-12-12 21:56:00.180825,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213486,2026-12-12 21:57:01.092709,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213487,2026-12-12 21:58:01.130375,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213488,2026-12-12 21:59:00.478160,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213489,2026-12-12 22:00:00.097548,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213491,2026-12-12 22:01:00.210878,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213492,2026-12-12 22:02:00.161720,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213493,2026-12-12 22:03:00.148233,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213494,2026-12-12 22:04:00.956152,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213495,2026-12-12 22:05:01.862347,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213496,2026-12-12 22:06:01.033718,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213497,2026-12-12 22:07:01.382312,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213498,2026-12-12 22:08:00.459260,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213499,2026-12-12 22:09:01.698165,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213500,2026-12-12 22:10:00.559251,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213501,2026-12-12 22:11:00.800422,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213502,2026-12-12 22:12:00.280872,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213503,2026-12-12 22:13:01.257080,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213504,2026-12-12 22:14:00.479511,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213505,2026-12-12 22:15:00.258333,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213506,2026-12-12 22:16:00.544393,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213507,2026-12-12 22:17:00.897254,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213508,2026-12-12 22:18:00.191033,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213509,2026-12-12 22:19:00.616166,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213510,2026-12-12 22:20:01.040326,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213511,2026-12-12 22:21:00.433534,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213512,2026-12-12 22:22:00.831157,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213513,2026-12-12 22:23:00.478157,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213514,2026-12-12 22:24:00.739150,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213515,2026-12-12 22:25:00.845448,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213516,2026-12-12 22:26:01.339548,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213517,2026-12-12 22:27:00.812495,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213518,2026-12-12 22:28:00.943982,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213519,2026-12-12 22:29:01.434961,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213520,2026-12-12 22:30:00.697819,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213521,2026-12-12 22:31:00.735130,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213522,2026-12-12 22:32:00.820186,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213523,2026-12-12 22:33:01.390441,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213524,2026-12-12 22:34:00.838165,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213525,2026-12-12 22:35:00.883589,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213526,2026-12-12 22:36:01.353644,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213527,2026-12-12 22:37:00.519294,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213528,2026-12-12 22:38:00.165503,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213529,2026-12-12 22:39:01.181891,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213530,2026-12-12 22:40:00.443009,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213531,2026-12-12 22:41:00.823773,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213532,2026-12-12 22:42:00.957553,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213533,2026-12-12 22:43:00.301725,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213534,2026-12-12 22:44:00.183589,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213535,2026-12-12 22:45:00.586388,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213536,2026-12-12 22:46:00.128421,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213537,2026-12-12 22:47:00.935372,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213538,2026-12-12 22:48:00.691736,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213539,2026-12-12 22:49:00.824889,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213540,2026-12-12 22:50:00.553331,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213541,2026-12-12 22:51:01.020293,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213542,2026-12-12 22:52:01.254433,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213543,2026-12-12 22:53:01.065974,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213544,2026-12-12 22:54:00.944574,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213545,2026-12-12 22:55:00.487728,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213546,2026-12-12 22:56:00.973177,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213547,2026-12-12 22:57:01.018670,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213548,2026-12-12 22:58:01.688943,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213549,2026-12-12 22:59:00.354015,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213550,2026-12-12 23:00:00.980531,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213552,2026-12-12 23:01:00.205922,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213553,2026-12-12 23:02:00.233364,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213554,2026-12-12 23:03:00.091335,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213555,2026-12-12 23:04:00.950562,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213556,2026-12-12 23:05:00.587245,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213557,2026-12-12 23:06:00.176853,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213558,2026-12-12 23:07:00.264168,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213559,2026-12-12 23:08:00.428714,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213560,2026-12-12 23:09:00.562829,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213561,2026-12-12 23:10:01.364907,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213562,2026-12-12 23:11:00.283103,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213563,2026-12-12 23:12:00.372272,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213564,2026-12-12 23:13:00.711612,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213565,2026-12-12 23:14:00.787435,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213566,2026-12-12 23:15:01.000327,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213567,2026-12-12 23:16:00.210358,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213568,2026-12-12 23:17:00.859919,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213569,2026-12-12 23:18:01.271524,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213570,2026-12-12 23:19:00.569737,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213571,2026-12-12 23:20:00.424074,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213572,2026-12-12 23:21:01.124420,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213573,2026-12-12 23:22:00.873209,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213574,2026-12-12 23:23:00.126020,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213575,2026-12-12 23:24:00.244678,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213576,2026-12-12 23:25:00.686897,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213577,2026-12-12 23:26:00.440543,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213578,2026-12-12 23:27:00.818280,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213579,2026-12-12 23:28:00.420903,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213580,2026-12-12 23:29:01.185033,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213581,2026-12-12 23:30:00.564984,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213582,2026-12-12 23:31:00.269968,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213583,2026-12-12 23:32:01.076289,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213584,2026-12-12 23:33:00.742993,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213585,2026-12-12 23:34:00.656957,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213586,2026-12-12 23:35:00.803399,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213587,2026-12-12 23:36:00.286396,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213588,2026-12-12 23:37:00.192489,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213589,2026-12-12 23:38:00.521829,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213590,2026-12-12 23:39:00.211337,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213591,2026-12-12 23:40:00.552366,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213592,2026-12-12 23:41:00.258264,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213593,2026-12-12 23:42:00.928557,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213594,2026-12-12 23:43:00.771466,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213595,2026-12-12 23:44:00.947491,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213596,2026-12-12 23:45:00.539995,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213597,2026-12-12 23:46:00.332965,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213598,2026-12-12 23:47:00.573342,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213599,2026-12-12 23:48:00.142441,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213600,2026-12-12 23:49:00.813282,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213601,2026-12-12 23:50:01.018581,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213602,2026-12-12 23:51:00.462766,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213603,2026-12-12 23:52:00.371314,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213604,2026-12-12 23:53:00.812925,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213605,2026-12-12 23:54:00.446415,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213606,2026-12-12 23:55:00.812986,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213607,2026-12-12 23:56:00.352338,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213608,2026-12-12 23:57:01.264116,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213609,2026-12-12 23:58:00.771310,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213610,2026-12-12 23:59:00.889586,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213611,2026-12-13 00:00:00.871300,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213613,2026-12-13 00:01:00.706292,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213614,2026-12-13 00:02:00.604494,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213615,2026-12-13 00:03:01.568447,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213616,2026-12-13 00:04:01.173328,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213618,2026-12-13 00:05:00.981299,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213620,2026-12-13 00:05:07.088425,INFO,portfolio,Daily settlement recorded session_date=2026-12-12 (UTC) equity=100000.07 settled_at=2026-12-13T00:05:05.436000+00:00,live,live_session3_btc_perp
+213621,2026-12-13 00:06:01.044802,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213622,2026-12-13 00:07:00.901169,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213623,2026-12-13 00:08:01.915127,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213624,2026-12-13 00:09:00.827850,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213625,2026-12-13 00:10:00.171896,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213626,2026-12-13 00:11:00.906530,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213627,2026-12-13 00:12:00.299342,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213628,2026-12-13 00:13:00.140434,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213629,2026-12-13 00:14:00.437198,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213630,2026-12-13 00:15:00.023332,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213631,2026-12-13 00:16:00.779972,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213632,2026-12-13 00:17:00.542770,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213633,2026-12-13 00:18:01.108982,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213634,2026-12-13 00:19:01.266635,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213635,2026-12-13 00:20:00.565684,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213636,2026-12-13 00:21:00.739266,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213637,2026-12-13 00:22:00.405560,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213638,2026-12-13 00:23:00.645796,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213639,2026-12-13 00:24:00.212559,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213640,2026-12-13 00:25:00.441841,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213641,2026-12-13 00:26:00.713790,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213642,2026-12-13 00:27:00.768936,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213643,2026-12-13 00:28:00.296643,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213644,2026-12-13 00:29:00.600920,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213645,2026-12-13 00:30:00.487716,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213646,2026-12-13 00:31:00.076129,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213647,2026-12-13 00:32:00.116721,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213648,2026-12-13 00:33:01.420546,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213649,2026-12-13 00:34:00.215552,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213650,2026-12-13 00:35:01.073513,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213651,2026-12-13 00:36:00.225992,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213652,2026-12-13 00:37:00.805409,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213653,2026-12-13 00:38:00.450220,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213654,2026-12-13 00:39:00.363946,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213655,2026-12-13 00:40:00.781483,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213656,2026-12-13 00:41:00.878735,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213657,2026-12-13 00:42:00.727285,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213658,2026-12-13 00:43:00.411171,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213659,2026-12-13 00:44:00.620485,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213660,2026-12-13 00:45:01.048008,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213661,2026-12-13 00:46:01.431894,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213662,2026-12-13 00:47:00.717550,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213663,2026-12-13 00:48:00.914837,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213664,2026-12-13 00:49:00.530819,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213665,2026-12-13 00:50:01.173986,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213666,2026-12-13 00:51:00.660659,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213667,2026-12-13 00:52:01.960114,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213668,2026-12-13 00:53:00.609475,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213669,2026-12-13 00:54:01.238247,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213670,2026-12-13 00:55:00.297607,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213671,2026-12-13 00:56:00.555331,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213672,2026-12-13 00:57:00.354634,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213673,2026-12-13 00:58:00.875721,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213674,2026-12-13 00:59:00.854551,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213675,2026-12-13 01:00:00.456401,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213677,2026-12-13 01:01:00.955574,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213678,2026-12-13 01:02:01.728204,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213679,2026-12-13 01:03:01.518173,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213680,2026-12-13 01:04:00.508239,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213681,2026-12-13 01:05:00.687395,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213682,2026-12-13 01:06:00.058492,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213683,2026-12-13 01:07:00.630522,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213684,2026-12-13 01:08:00.601174,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213685,2026-12-13 01:09:00.790230,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213686,2026-12-13 01:10:00.961435,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213687,2026-12-13 01:11:01.492395,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213688,2026-12-13 01:12:01.887382,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213689,2026-12-13 01:13:00.823796,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213690,2026-12-13 01:14:00.571714,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213691,2026-12-13 01:15:00.960376,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213692,2026-12-13 01:16:01.082719,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213693,2026-12-13 01:17:01.042968,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213694,2026-12-13 01:18:00.950079,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213695,2026-12-13 01:19:00.281424,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213696,2026-12-13 01:20:04.439600,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213697,2026-12-13 01:21:00.155478,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213698,2026-12-13 01:22:01.049280,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213699,2026-12-13 01:23:00.264330,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213700,2026-12-13 01:24:00.225051,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213701,2026-12-13 01:25:00.794180,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213702,2026-12-13 01:26:00.251249,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213703,2026-12-13 01:27:01.040436,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213704,2026-12-13 01:28:00.497022,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213705,2026-12-13 01:29:00.038698,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213706,2026-12-13 01:30:00.220855,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213707,2026-12-13 01:31:00.643581,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213708,2026-12-13 01:32:01.398286,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213709,2026-12-13 01:33:00.777493,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213710,2026-12-13 01:34:01.460796,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213711,2026-12-13 01:35:00.576110,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213712,2026-12-13 01:36:00.968752,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213713,2026-12-13 01:37:00.450285,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213714,2026-12-13 01:38:00.689930,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213715,2026-12-13 01:39:01.034236,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213716,2026-12-13 01:40:00.713951,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213717,2026-12-13 01:41:00.522934,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213718,2026-12-13 01:42:00.213376,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213719,2026-12-13 01:43:00.504741,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213720,2026-12-13 01:44:01.036991,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213721,2026-12-13 01:45:01.495794,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213722,2026-12-13 01:46:01.094398,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213723,2026-12-13 01:47:00.624414,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213724,2026-12-13 01:48:00.493812,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213725,2026-12-13 01:49:00.850549,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213726,2026-12-13 01:50:00.658241,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213727,2026-12-13 01:51:00.256360,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213728,2026-12-13 01:52:01.445055,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213729,2026-12-13 01:53:00.391907,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213730,2026-12-13 01:54:02.332315,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213731,2026-12-13 01:55:00.568708,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213732,2026-12-13 01:56:00.813465,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213733,2026-12-13 01:57:00.929576,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213734,2026-12-13 01:58:00.904506,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213735,2026-12-13 01:59:00.255788,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213736,2026-12-13 02:00:01.258235,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213738,2026-12-13 02:01:00.959489,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213739,2026-12-13 02:02:00.186846,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213740,2026-12-13 02:03:00.366016,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213741,2026-12-13 02:04:01.127459,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213742,2026-12-13 02:05:00.093088,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213743,2026-12-13 02:06:00.652739,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213744,2026-12-13 02:07:00.109915,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213745,2026-12-13 02:08:00.318782,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213746,2026-12-13 02:09:00.140988,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213747,2026-12-13 02:10:01.197695,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213748,2026-12-13 02:11:00.966739,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213749,2026-12-13 02:12:00.914463,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213750,2026-12-13 02:13:01.797270,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213751,2026-12-13 02:14:00.550827,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213752,2026-12-13 02:15:01.188871,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213753,2026-12-13 02:16:00.146532,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213754,2026-12-13 02:17:01.476664,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213755,2026-12-13 02:18:00.888891,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213756,2026-12-13 02:19:00.935111,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213757,2026-12-13 02:20:00.425722,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213758,2026-12-13 02:21:00.824039,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213759,2026-12-13 02:22:01.163775,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213760,2026-12-13 02:23:00.793089,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213761,2026-12-13 02:24:00.341327,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213762,2026-12-13 02:25:01.159088,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213763,2026-12-13 02:26:01.022335,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213764,2026-12-13 02:27:00.936587,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213765,2026-12-13 02:28:00.492026,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213766,2026-12-13 02:29:00.742357,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213767,2026-12-13 02:30:00.187557,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213768,2026-12-13 02:31:00.809895,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213769,2026-12-13 02:32:01.468968,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213770,2026-12-13 02:33:00.584287,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213771,2026-12-13 02:34:01.561129,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213772,2026-12-13 02:35:00.586093,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213773,2026-12-13 02:36:00.208762,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213774,2026-12-13 02:37:00.290090,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213775,2026-12-13 02:38:00.170260,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213776,2026-12-13 02:39:00.459497,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213777,2026-12-13 02:40:01.023787,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213778,2026-12-13 02:41:00.199327,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213779,2026-12-13 02:42:00.493385,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213780,2026-12-13 02:43:00.616426,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213781,2026-12-13 02:44:00.207145,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213782,2026-12-13 02:45:00.589708,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213783,2026-12-13 02:46:00.423858,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213784,2026-12-13 02:47:00.540025,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213785,2026-12-13 02:48:00.774405,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213786,2026-12-13 02:49:01.353026,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213787,2026-12-13 02:50:00.694234,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213788,2026-12-13 02:51:00.597907,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213789,2026-12-13 02:52:00.860241,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213790,2026-12-13 02:53:00.877434,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213791,2026-12-13 02:54:00.832523,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213792,2026-12-13 02:55:00.389489,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213793,2026-12-13 02:56:00.429260,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213794,2026-12-13 02:57:00.158584,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213795,2026-12-13 02:58:00.991498,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213796,2026-12-13 02:59:00.662114,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213797,2026-12-13 03:00:00.706421,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213799,2026-12-13 03:01:00.211908,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213800,2026-12-13 03:02:01.151715,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213801,2026-12-13 03:03:01.084273,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213802,2026-12-13 03:04:00.164049,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213803,2026-12-13 03:05:01.365608,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213804,2026-12-13 03:06:01.232564,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213805,2026-12-13 03:07:02.135198,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213806,2026-12-13 03:08:00.917565,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213807,2026-12-13 03:09:00.614564,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213808,2026-12-13 03:10:00.646319,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213809,2026-12-13 03:11:01.019706,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213810,2026-12-13 03:12:00.778442,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213811,2026-12-13 03:13:01.038987,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213812,2026-12-13 03:14:01.308056,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213813,2026-12-13 03:15:00.952025,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213814,2026-12-13 03:16:00.388904,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213815,2026-12-13 03:17:00.739759,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213816,2026-12-13 03:18:02.325847,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213817,2026-12-13 03:19:00.589317,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213818,2026-12-13 03:20:01.042170,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213819,2026-12-13 03:21:00.893327,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213820,2026-12-13 03:22:02.353517,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213821,2026-12-13 03:23:01.508593,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213822,2026-12-13 03:24:00.896323,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213823,2026-12-13 03:25:00.119697,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213824,2026-12-13 03:26:00.499637,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213825,2026-12-13 03:27:00.949152,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213826,2026-12-13 03:28:00.223949,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213827,2026-12-13 03:29:00.072430,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213828,2026-12-13 03:30:00.577045,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213829,2026-12-13 03:31:00.277223,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213830,2026-12-13 03:32:00.963106,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213831,2026-12-13 03:33:00.408394,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213832,2026-12-13 03:34:00.873464,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213833,2026-12-13 03:35:01.719394,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213834,2026-12-13 03:36:00.201559,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213835,2026-12-13 03:37:01.192672,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213836,2026-12-13 03:38:01.022819,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213837,2026-12-13 03:39:00.864865,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213838,2026-12-13 03:40:01.603318,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213839,2026-12-13 03:41:00.952881,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213840,2026-12-13 03:42:01.046573,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213841,2026-12-13 03:43:01.833960,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213842,2026-12-13 03:44:00.826056,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213843,2026-12-13 03:45:00.159304,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213844,2026-12-13 03:46:00.641913,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213845,2026-12-13 03:47:00.872090,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213846,2026-12-13 03:48:00.128056,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213847,2026-12-13 03:49:00.768210,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213848,2026-12-13 03:50:00.435035,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213849,2026-12-13 03:51:00.985510,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213850,2026-12-13 03:52:00.936298,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213851,2026-12-13 03:53:01.096757,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213852,2026-12-13 03:54:00.679250,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213853,2026-12-13 03:55:00.706769,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213854,2026-12-13 03:56:00.827822,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213855,2026-12-13 03:57:01.230187,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213856,2026-12-13 03:58:00.911248,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213857,2026-12-13 03:59:00.070964,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213858,2026-12-13 04:00:00.482442,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213860,2026-12-13 04:01:00.222703,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213861,2026-12-13 04:02:00.856575,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213862,2026-12-13 04:03:00.702004,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213863,2026-12-13 04:04:00.561894,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213864,2026-12-13 04:05:00.881555,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213865,2026-12-13 04:06:01.004118,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213866,2026-12-13 04:07:00.247209,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213867,2026-12-13 04:08:00.620382,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213868,2026-12-13 04:09:00.083685,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213869,2026-12-13 04:10:00.758557,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213870,2026-12-13 04:11:00.760792,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213871,2026-12-13 04:12:00.948741,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213872,2026-12-13 04:13:01.087808,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213873,2026-12-13 04:14:00.748224,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213874,2026-12-13 04:15:01.262730,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213875,2026-12-13 04:16:00.135173,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213876,2026-12-13 04:17:00.840932,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213877,2026-12-13 04:18:00.507864,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213878,2026-12-13 04:19:02.956697,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213879,2026-12-13 04:20:00.406860,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213880,2026-12-13 04:21:00.143045,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213881,2026-12-13 04:22:00.400083,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213882,2026-12-13 04:23:00.760190,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213883,2026-12-13 04:24:00.659433,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213884,2026-12-13 04:25:00.531450,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213885,2026-12-13 04:26:00.582142,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213886,2026-12-13 04:27:00.822884,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213887,2026-12-13 04:28:00.588505,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213888,2026-12-13 04:29:00.690009,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213889,2026-12-13 04:30:00.634839,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213890,2026-12-13 04:31:00.204658,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213891,2026-12-13 04:32:00.291360,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213892,2026-12-13 04:33:00.769753,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213893,2026-12-13 04:34:00.359736,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213894,2026-12-13 04:35:00.770173,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213895,2026-12-13 04:36:00.829907,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213896,2026-12-13 04:37:00.951275,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213897,2026-12-13 04:38:01.436028,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213898,2026-12-13 04:39:01.873824,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213899,2026-12-13 04:40:00.975489,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213900,2026-12-13 04:41:00.766419,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213901,2026-12-13 04:42:00.336683,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213902,2026-12-13 04:43:00.577002,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213903,2026-12-13 04:44:00.254083,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213904,2026-12-13 04:45:00.386589,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213905,2026-12-13 04:46:00.783034,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213906,2026-12-13 04:47:01.076267,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213907,2026-12-13 04:48:00.797067,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213908,2026-12-13 04:49:00.807568,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213909,2026-12-13 04:50:00.255577,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213910,2026-12-13 04:51:00.336873,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213911,2026-12-13 04:52:02.104214,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213912,2026-12-13 04:53:01.349023,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213913,2026-12-13 04:54:00.581515,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213914,2026-12-13 04:55:00.634786,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213915,2026-12-13 04:56:00.290458,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213916,2026-12-13 04:57:00.533498,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213917,2026-12-13 04:58:00.711313,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213918,2026-12-13 04:59:00.110260,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213919,2026-12-13 05:00:00.376484,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213921,2026-12-13 05:01:00.528315,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213922,2026-12-13 05:02:01.671817,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213923,2026-12-13 05:03:00.553283,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213924,2026-12-13 05:04:00.301978,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213925,2026-12-13 05:05:00.722430,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213926,2026-12-13 05:06:00.309868,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213927,2026-12-13 05:07:00.477026,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213928,2026-12-13 05:08:01.616354,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213929,2026-12-13 05:09:00.497483,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213930,2026-12-13 05:10:01.142174,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213931,2026-12-13 05:11:00.976213,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213932,2026-12-13 05:12:00.299794,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213933,2026-12-13 05:13:00.403098,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213934,2026-12-13 05:14:01.683006,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213935,2026-12-13 05:15:00.114270,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213936,2026-12-13 05:16:00.206153,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213937,2026-12-13 05:17:01.085294,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213938,2026-12-13 05:18:02.575049,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213939,2026-12-13 05:19:00.463602,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+213940,2026-12-13 05:19:15.716361,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session3_btc_perp
+213944,2026-12-13 05:28:56.841178,WARNING,strategy_service,Strategy event timer event_id=event_id_0002 did not reach the strategy service; execution is held while the identical recorded event is sent again for up to 60 s,live,live_session3_btc_perp
+213945,2026-12-13 05:28:57.689574,INFO,strategy_service,Strategy event timer event_id=event_id_0002 recovered after 1 transport failure(s) in 0.9 s; execution hold released without a restart,live,live_session3_btc_perp
+214049,2026-12-13 14:52:03.997288,INFO,control,Live mode disarmed,live,live_session3_btc_perp
+214050,2026-12-13 14:52:04.154789,INFO,service,Trading service stopped,live,live_session3_btc_perp
+214062,2026-12-13 14:59:30.719751,INFO,strategy.btc_tilt_z_bottom_scout,strategy start id=btc_tilt_z_bottom_scout rule_version=btc_tilt_z_bottom_scout_v2 symbol=BTC-PERP mode=live,live,live_session3_btc_perp
+214063,2026-12-13 14:59:30.730247,INFO,service,Docker Compose restarted the trading daemon; persisted runtime state was preserved.,live,live_session3_btc_perp
+214064,2026-12-13 14:59:30.735271,INFO,service,"Trading service started (engine_backend=custom, strategy=btc_tilt_z_bottom_scout, symbols=['BTC-PERP'])",live,live_session3_btc_perp
+214065,2026-12-13 14:59:31.101053,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+214066,2026-12-13 14:59:31.740006,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session3_btc_perp
+214085,2026-12-13 15:35:06.478866,INFO,control,Live mode disarmed,live,live_session3_btc_perp
+214086,2026-12-13 15:35:06.509703,INFO,service,Trading service stopped,live,live_session3_btc_perp
+214100,2026-12-13 15:43:15.251649,INFO,strategy.btc_tilt_z_bottom_scout,strategy start id=btc_tilt_z_bottom_scout rule_version=btc_tilt_z_bottom_scout_v2 symbol=BTC-PERP mode=live,live,live_session3_btc_perp
+214101,2026-12-13 15:43:15.288021,INFO,service,Docker Compose restarted the trading daemon; persisted runtime state was preserved.,live,live_session3_btc_perp
+214102,2026-12-13 15:43:15.298082,INFO,service,"Trading service started (engine_backend=custom, strategy=btc_tilt_z_bottom_scout, symbols=['BTC-PERP'])",live,live_session3_btc_perp
+214104,2026-12-13 15:43:15.764867,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+214105,2026-12-13 15:43:16.138581,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session3_btc_perp
+214123,2026-12-13 20:34:08.987317,WARNING,strategy_service,Strategy event timer event_id=event_id_0003 did not reach the strategy service; execution is held while the identical recorded event is sent again for up to 60 s,live,live_session3_btc_perp
+214124,2026-12-13 20:34:09.668570,INFO,strategy_service,Strategy event timer event_id=event_id_0003 recovered after 1 transport failure(s) in 0.7 s; execution hold released without a restart,live,live_session3_btc_perp
+214130,2026-12-14 00:05:05.135026,INFO,portfolio,Daily settlement recorded session_date=2026-12-13 (UTC) equity=100000.13 settled_at=2026-12-14T00:05:04.650000+00:00,live,live_session3_btc_perp
+214154,2026-12-14 05:36:10.818940,INFO,control,Live mode disarmed,live,live_session3_btc_perp
+214155,2026-12-14 05:36:10.868541,INFO,service,Trading service stopped,live,live_session3_btc_perp
+214167,2026-12-14 05:54:35.166098,INFO,service,Trading service stopped,live,live_session3_btc_perp
+214168,2026-12-14 05:54:37.152348,INFO,strategy.btc_tilt_z_bottom_scout,strategy start id=btc_tilt_z_bottom_scout rule_version=btc_tilt_z_bottom_scout_v2 symbol=BTC-PERP mode=live,live,live_session3_btc_perp
+214169,2026-12-14 05:54:37.168919,INFO,service,Docker Compose restarted the trading daemon; persisted runtime state was preserved.,live,live_session3_btc_perp
+214170,2026-12-14 05:54:37.194005,INFO,service,"Trading service started (engine_backend=custom, strategy=btc_tilt_z_bottom_scout, symbols=['BTC-PERP'])",live,live_session3_btc_perp
+214172,2026-12-14 05:54:37.800220,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+214173,2026-12-14 05:54:38.150232,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session3_btc_perp
+214190,2026-12-14 10:12:22.804050,WARNING,strategy_service,Strategy event timer event_id=event_id_0004 did not reach the strategy service; execution is held while the identical recorded event is sent again for up to 60 s,live,live_session3_btc_perp
+214191,2026-12-14 10:12:23.450840,INFO,strategy_service,Strategy event timer event_id=event_id_0004 recovered after 1 transport failure(s) in 0.7 s; execution hold released without a restart,live,live_session3_btc_perp
+214195,2026-12-14 13:21:19.489723,INFO,control,Live mode disarmed,live,live_session3_btc_perp
+214196,2026-12-14 13:21:19.560076,INFO,service,Trading service stopped,live,live_session3_btc_perp
+214213,2026-12-14 13:33:38.710276,INFO,service,Trading service stopped,live,live_session3_btc_perp
+214215,2026-12-14 13:33:43.759945,INFO,strategy.btc_tilt_z_bottom_scout,strategy start id=btc_tilt_z_bottom_scout rule_version=btc_tilt_z_bottom_scout_v2 symbol=BTC-PERP mode=live,live,live_session3_btc_perp
+214216,2026-12-14 13:33:43.787056,INFO,service,Docker Compose restarted the trading daemon; persisted runtime state was preserved.,live,live_session3_btc_perp
+214217,2026-12-14 13:33:43.799246,INFO,service,"Trading service started (engine_backend=custom, strategy=btc_tilt_z_bottom_scout, symbols=['BTC-PERP'])",live,live_session3_btc_perp
+214218,2026-12-14 13:33:44.474414,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+214219,2026-12-14 13:33:44.835462,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session3_btc_perp
+214245,2026-12-14 14:46:53.186985,INFO,control,Live mode disarmed,live,live_session3_btc_perp
+214246,2026-12-14 14:46:53.234306,INFO,service,Trading service stopped,live,live_session3_btc_perp
+214263,2026-12-14 14:58:43.791248,INFO,strategy.btc_tilt_z_bottom_scout,strategy start id=btc_tilt_z_bottom_scout rule_version=btc_tilt_z_bottom_scout_v2 symbol=BTC-PERP mode=live,live,live_session3_btc_perp
+214264,2026-12-14 14:58:43.806554,INFO,service,Docker Compose restarted the trading daemon; persisted runtime state was preserved.,live,live_session3_btc_perp
+214265,2026-12-14 14:58:43.814492,INFO,service,"Trading service started (engine_backend=custom, strategy=btc_tilt_z_bottom_scout, symbols=['BTC-PERP'])",live,live_session3_btc_perp
+214266,2026-12-14 14:58:44.350741,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+214267,2026-12-14 14:58:44.811691,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session3_btc_perp
+214384,2026-12-14 16:17:54.204031,INFO,control,Live mode disarmed,live,live_session3_btc_perp
+214385,2026-12-14 16:17:54.418181,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+214386,2026-12-14 16:17:54.424283,INFO,service,Trading service stopped,live,live_session3_btc_perp
+214398,2026-12-14 16:27:33.814598,INFO,strategy.btc_tilt_z_bottom_scout,strategy start id=btc_tilt_z_bottom_scout rule_version=btc_tilt_z_bottom_scout_v2 symbol=BTC-PERP mode=live,live,live_session3_btc_perp
+214399,2026-12-14 16:27:33.864200,INFO,service,Docker Compose restarted the trading daemon; persisted runtime state was preserved.,live,live_session3_btc_perp
+214400,2026-12-14 16:27:33.880540,INFO,service,"Trading service started (engine_backend=custom, strategy=btc_tilt_z_bottom_scout, symbols=['BTC-PERP'])",live,live_session3_btc_perp
+214401,2026-12-14 16:27:34.345712,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+214412,2026-12-14 16:27:51.699076,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session3_btc_perp
+214424,2026-12-14 17:45:52.941424,INFO,control,Live mode disarmed,live,live_session3_btc_perp
+214425,2026-12-14 17:45:53.109271,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+214426,2026-12-14 17:45:53.114907,INFO,service,Trading service stopped,live,live_session3_btc_perp
+214439,2026-12-14 17:55:47.783439,INFO,strategy.btc_tilt_z_bottom_scout,strategy start id=btc_tilt_z_bottom_scout rule_version=btc_tilt_z_bottom_scout_v2 symbol=BTC-PERP mode=live,live,live_session3_btc_perp
+214440,2026-12-14 17:55:47.794849,INFO,service,Docker Compose restarted the trading daemon; persisted runtime state was preserved.,live,live_session3_btc_perp
+214441,2026-12-14 17:55:47.811228,INFO,service,"Trading service started (engine_backend=custom, strategy=btc_tilt_z_bottom_scout, symbols=['BTC-PERP'])",live,live_session3_btc_perp
+214442,2026-12-14 17:55:48.810975,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+214451,2026-12-14 17:56:00.288495,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+214452,2026-12-14 17:56:06.727433,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session3_btc_perp
+214473,2026-12-15 00:05:09.843796,INFO,portfolio,Daily settlement recorded session_date=2026-12-14 (UTC) equity=100000.10 settled_at=2026-12-15T00:05:09.323000+00:00,live,live_session3_btc_perp
+214479,2026-12-15 05:51:14.440519,INFO,control,Live mode disarmed,live,live_session3_btc_perp
+214480,2026-12-15 05:51:14.482824,INFO,service,Trading service stopped,live,live_session3_btc_perp
+214496,2026-12-15 05:57:21.474355,INFO,service,Trading service stopped,live,live_session3_btc_perp
+214498,2026-12-15 05:57:24.362445,INFO,strategy.btc_tilt_z_bottom_scout,strategy start id=btc_tilt_z_bottom_scout rule_version=btc_tilt_z_bottom_scout_v2 symbol=BTC-PERP mode=live,live,live_session3_btc_perp
+214499,2026-12-15 05:57:24.380075,INFO,service,"The trading session runtime was stopped and started again inside the running trading daemon; the daemon process did not restart, and persisted runtime state was preserved.",live,live_session3_btc_perp
+214500,2026-12-15 05:57:24.388487,INFO,service,"Trading service started (engine_backend=custom, strategy=btc_tilt_z_bottom_scout, symbols=['BTC-PERP'])",live,live_session3_btc_perp
+214501,2026-12-15 05:57:24.794028,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+214502,2026-12-15 05:57:25.243509,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session3_btc_perp
+214521,2026-12-15 06:35:20.768785,INFO,control,Live mode disarmed,live,live_session3_btc_perp
+214522,2026-12-15 06:35:20.816084,INFO,service,Trading service stopped,live,live_session3_btc_perp
+214535,2026-12-15 06:51:14.159785,INFO,strategy.btc_tilt_z_bottom_scout,strategy start id=btc_tilt_z_bottom_scout rule_version=btc_tilt_z_bottom_scout_v2 symbol=BTC-PERP mode=live,live,live_session3_btc_perp
+214536,2026-12-15 06:51:14.182632,WARNING,service,Docker Compose restarted the trading daemon after a host reboot; persisted runtime state was preserved.,live,live_session3_btc_perp
+214537,2026-12-15 06:51:14.455386,INFO,service,"Trading service started (engine_backend=custom, strategy=btc_tilt_z_bottom_scout, symbols=['BTC-PERP'])",live,live_session3_btc_perp
+214538,2026-12-15 06:51:14.779130,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+214539,2026-12-15 06:51:15.239672,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session3_btc_perp
+214566,2026-12-15 13:52:35.140244,INFO,control,Live mode disarmed,live,live_session3_btc_perp
+214567,2026-12-15 13:52:35.160019,INFO,service,Trading service stopped,live,live_session3_btc_perp
+214580,2026-12-15 13:58:14.011555,INFO,strategy.btc_tilt_z_bottom_scout,strategy start id=btc_tilt_z_bottom_scout rule_version=btc_tilt_z_bottom_scout_v2 symbol=BTC-PERP mode=live,live,live_session3_btc_perp
+214581,2026-12-15 13:58:14.016892,WARNING,service,Docker Compose restarted the trading daemon after a host reboot; persisted runtime state was preserved.,live,live_session3_btc_perp
+214582,2026-12-15 13:58:14.514082,INFO,service,"Trading service started (engine_backend=custom, strategy=btc_tilt_z_bottom_scout, symbols=['BTC-PERP'])",live,live_session3_btc_perp
+214583,2026-12-15 13:58:14.620408,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+214584,2026-12-15 13:58:15.105036,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session3_btc_perp
+214605,2026-12-15 15:09:31.628688,INFO,control,Live mode disarmed,live,live_session3_btc_perp
+214606,2026-12-15 15:09:31.678618,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+214607,2026-12-15 15:09:31.680641,INFO,service,Trading service stopped,live,live_session3_btc_perp
+214620,2026-12-15 15:15:45.658035,INFO,service,Trading service stopped,live,live_session3_btc_perp
+214622,2026-12-15 15:15:47.030189,INFO,strategy.btc_tilt_z_bottom_scout,strategy start id=btc_tilt_z_bottom_scout rule_version=btc_tilt_z_bottom_scout_v2 symbol=BTC-PERP mode=live,live,live_session3_btc_perp
+214623,2026-12-15 15:15:47.036539,INFO,service,Docker Compose restarted the trading daemon; persisted runtime state was preserved.,live,live_session3_btc_perp
+214624,2026-12-15 15:15:47.041052,INFO,service,"Trading service started (engine_backend=custom, strategy=btc_tilt_z_bottom_scout, symbols=['BTC-PERP'])",live,live_session3_btc_perp
+214625,2026-12-15 15:15:47.196392,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+214626,2026-12-15 15:15:47.805386,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session3_btc_perp
+214652,2026-12-15 16:15:59.909331,INFO,control,Live mode disarmed,live,live_session3_btc_perp
+214653,2026-12-15 16:15:59.931818,INFO,service,Trading service stopped,live,live_session3_btc_perp
+214665,2026-12-15 16:20:57.107350,INFO,strategy.btc_tilt_z_bottom_scout,strategy start id=btc_tilt_z_bottom_scout rule_version=btc_tilt_z_bottom_scout_v2 symbol=BTC-PERP mode=live,live,live_session3_btc_perp
+214666,2026-12-15 16:20:57.112415,INFO,service,Docker Compose restarted the trading daemon; persisted runtime state was preserved.,live,live_session3_btc_perp
+214667,2026-12-15 16:20:57.115312,INFO,service,"Trading service started (engine_backend=custom, strategy=btc_tilt_z_bottom_scout, symbols=['BTC-PERP'])",live,live_session3_btc_perp
+214668,2026-12-15 16:20:57.309911,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+214669,2026-12-15 16:20:57.886299,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session3_btc_perp
+214690,2026-12-15 17:51:11.012198,INFO,control,Live mode disarmed,live,live_session3_btc_perp
+214691,2026-12-15 17:51:11.028196,INFO,service,Trading service stopped,live,live_session3_btc_perp
+214703,2026-12-15 17:55:40.501035,INFO,strategy.btc_tilt_z_bottom_scout,strategy start id=btc_tilt_z_bottom_scout rule_version=btc_tilt_z_bottom_scout_v2 symbol=BTC-PERP mode=live,live,live_session3_btc_perp
+214704,2026-12-15 17:55:40.505820,INFO,service,Docker Compose restarted the trading daemon; persisted runtime state was preserved.,live,live_session3_btc_perp
+214705,2026-12-15 17:55:40.508225,INFO,service,"Trading service started (engine_backend=custom, strategy=btc_tilt_z_bottom_scout, symbols=['BTC-PERP'])",live,live_session3_btc_perp
+214706,2026-12-15 17:55:40.631832,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+214707,2026-12-15 17:55:41.127384,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session3_btc_perp
+214737,2026-12-16 00:05:02.489559,INFO,portfolio,Daily settlement recorded session_date=2026-12-15 (UTC) equity=100000.13 settled_at=2026-12-16T00:05:01.912000+00:00,live,live_session3_btc_perp
+214785,2026-12-16 16:59:34.160565,INFO,control,Live mode disarmed,live,live_session3_btc_perp
+214786,2026-12-16 16:59:34.189494,INFO,service,Trading service stopped,live,live_session3_btc_perp
+214799,2026-12-16 17:04:33.876125,INFO,strategy.btc_tilt_z_bottom_scout,strategy start id=btc_tilt_z_bottom_scout rule_version=btc_tilt_z_bottom_scout_v2 symbol=BTC-PERP mode=live,live,live_session3_btc_perp
+214800,2026-12-16 17:04:33.881267,INFO,service,Docker Compose restarted the trading daemon; persisted runtime state was preserved.,live,live_session3_btc_perp
+214801,2026-12-16 17:04:33.883657,INFO,service,"Trading service started (engine_backend=custom, strategy=btc_tilt_z_bottom_scout, symbols=['BTC-PERP'])",live,live_session3_btc_perp
+214802,2026-12-16 17:04:34.003685,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+214803,2026-12-16 17:04:34.469715,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session3_btc_perp
+214836,2026-12-17 00:05:09.035404,INFO,portfolio,Daily settlement recorded session_date=2026-12-16 (UTC) equity=100000.17 settled_at=2026-12-17T00:05:08.513000+00:00,live,live_session3_btc_perp
+214858,2026-12-17 14:15:20.186731,INFO,control,Live mode disarmed,live,live_session3_btc_perp
+214859,2026-12-17 14:15:20.229904,INFO,service,Trading service stopped,live,live_session3_btc_perp
+214871,2026-12-17 14:20:04.850054,INFO,strategy.btc_tilt_z_bottom_scout,strategy start id=btc_tilt_z_bottom_scout rule_version=btc_tilt_z_bottom_scout_v2 symbol=BTC-PERP mode=live,live,live_session3_btc_perp
+214872,2026-12-17 14:20:04.858515,INFO,service,Docker Compose restarted the trading daemon; persisted runtime state was preserved.,live,live_session3_btc_perp
+214873,2026-12-17 14:20:04.861017,INFO,service,"Trading service started (engine_backend=custom, strategy=btc_tilt_z_bottom_scout, symbols=['BTC-PERP'])",live,live_session3_btc_perp
+214874,2026-12-17 14:20:05.003180,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+214875,2026-12-17 14:20:05.517505,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session3_btc_perp
+214905,2026-12-17 16:50:47.226616,INFO,strategy.btc_tilt_z_bottom_scout,order update symbol=BTC-PERP side=BUY status=SUBMITTED filled=0 avg_px=0,live,live_session3_btc_perp
+214908,2026-12-17 16:50:47.580807,INFO,protective_stop,Set Hyperliquid virtual protective stop for BTC-PERP: side=long stop_price=37488.3 (full position) reason=btc_tilt_z_bottom_scout_v2|protective_disaster_stop.,live,live_session3_btc_perp
+214921,2026-12-17 16:51:04.280349,INFO,strategy.btc_tilt_z_bottom_scout,order update symbol=BTC-PERP side=BUY status=CANCELLED filled=0 avg_px=0,live,live_session3_btc_perp
+214922,2026-12-17 16:51:05.413852,INFO,execution,Cancelled unfilled Hyperliquid Alo maker order s3_live_ord_0001 for BTC-PERP; repricing.,live,live_session3_btc_perp
+214923,2026-12-17 16:51:05.465683,INFO,strategy.btc_tilt_z_bottom_scout,order update symbol=BTC-PERP side=BUY status=SUBMITTED filled=0 avg_px=0,live,live_session3_btc_perp
+214934,2026-12-17 16:51:22.927411,INFO,strategy.btc_tilt_z_bottom_scout,order update symbol=BTC-PERP side=BUY status=CANCELLED filled=0 avg_px=0,live,live_session3_btc_perp
+214935,2026-12-17 16:51:23.118464,INFO,strategy.btc_tilt_z_bottom_scout,order update symbol=BTC-PERP side=BUY status=CANCELLED filled=0 avg_px=0,live,live_session3_btc_perp
+214936,2026-12-17 16:51:24.729078,INFO,execution,Cancelled unfilled Hyperliquid Alo maker order s3_live_ord_0002 for BTC-PERP; repricing.,live,live_session3_btc_perp
+214937,2026-12-17 16:51:24.778804,INFO,strategy.btc_tilt_z_bottom_scout,order update symbol=BTC-PERP side=BUY status=FILLED filled=0.218742 avg_px=45759,live,live_session3_btc_perp
+214939,2026-12-17 16:51:26.296578,INFO,protective_stop,Updated Hyperliquid virtual protective stop for BTC-PERP: side=long stop_price=37522.4 (full position) reason=btc_tilt_z_bottom_scout_v2|protective_disaster_stop.,live,live_session3_btc_perp
+214943,2026-12-17 16:51:41.003875,INFO,execution,Hyperliquid target BTC-PERP +0.1 reached: the position is within one lot of its target.,live,live_session3_btc_perp
+214952,2026-12-17 17:15:36.394906,INFO,control,Live mode disarmed,live,live_session3_btc_perp
+214953,2026-12-17 17:15:36.418054,INFO,service,Trading service stopped,live,live_session3_btc_perp
+214960,2026-12-17 17:18:05.913550,INFO,service,Trading service stopped,live,live_session3_btc_perp
+214970,2026-12-17 17:19:31.313953,INFO,strategy.btc_tilt_z_bottom_scout,strategy start id=btc_tilt_z_bottom_scout rule_version=btc_tilt_z_bottom_scout_v2 symbol=BTC-PERP mode=live,live,live_session3_btc_perp
+214971,2026-12-17 17:19:31.320854,INFO,service,Docker Compose restarted the trading daemon; persisted runtime state was preserved.,live,live_session3_btc_perp
+214972,2026-12-17 17:19:31.322753,INFO,service,"Trading service started (engine_backend=custom, strategy=btc_tilt_z_bottom_scout, symbols=['BTC-PERP'])",live,live_session3_btc_perp
+214973,2026-12-17 17:19:31.445819,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+214974,2026-12-17 17:19:31.898976,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session3_btc_perp
+214992,2026-12-17 17:53:00.899332,INFO,control,Live mode disarmed,live,live_session3_btc_perp
+214993,2026-12-17 17:53:00.926149,INFO,service,Trading service stopped,live,live_session3_btc_perp
+214996,2026-12-17 17:57:21.739329,INFO,strategy.btc_tilt_z_bottom_scout,strategy start id=btc_tilt_z_bottom_scout rule_version=btc_tilt_z_bottom_scout_v2 symbol=BTC-PERP mode=live,live,live_session3_btc_perp
+214997,2026-12-17 17:57:21.749169,INFO,service,Docker Compose restarted the trading daemon; persisted runtime state was preserved.,live,live_session3_btc_perp
+214998,2026-12-17 17:57:21.754770,INFO,service,"Trading service started (engine_backend=custom, strategy=btc_tilt_z_bottom_scout, symbols=['BTC-PERP'])",live,live_session3_btc_perp
+214999,2026-12-17 17:57:21.764573,WARNING,protective_stop,Hyperliquid virtual protective stop for BTC-PERP (long @ 37522.4) held by freshness guard: no mark quote available. Will not fire on stale prices.,live,live_session3_btc_perp
+215000,2026-12-17 17:57:21.938381,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+215001,2026-12-17 17:57:22.478862,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session3_btc_perp
+215002,2026-12-17 17:57:22.834991,INFO,protective_stop,Hyperliquid virtual protective stop mark recovered for BTC-PERP: mark=46252.5; resuming evaluation.,live,live_session3_btc_perp
+215030,2026-12-17 18:16:48.266727,INFO,control,Live mode disarmed,live,live_session3_btc_perp
+215031,2026-12-17 18:16:48.284395,INFO,service,Trading service stopped,live,live_session3_btc_perp
+215035,2026-12-17 18:19:44.061917,INFO,service,Trading service stopped,live,live_session3_btc_perp
+215045,2026-12-17 18:21:01.474572,INFO,service,Trading service stopped,live,live_session3_btc_perp
+215046,2026-12-17 18:21:03.042654,INFO,strategy.btc_tilt_z_bottom_scout,strategy start id=btc_tilt_z_bottom_scout rule_version=btc_tilt_z_bottom_scout_v2 symbol=BTC-PERP mode=live,live,live_session3_btc_perp
+215047,2026-12-17 18:21:03.047441,INFO,service,Docker Compose restarted the trading daemon; persisted runtime state was preserved.,live,live_session3_btc_perp
+215048,2026-12-17 18:21:03.049883,INFO,service,"Trading service started (engine_backend=custom, strategy=btc_tilt_z_bottom_scout, symbols=['BTC-PERP'])",live,live_session3_btc_perp
+215049,2026-12-17 18:21:03.177304,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+215050,2026-12-17 18:21:03.910405,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session3_btc_perp
+215065,2026-12-17 19:28:28.710272,INFO,control,Live mode disarmed,live,live_session3_btc_perp
+215066,2026-12-17 19:28:28.724939,INFO,service,Trading service stopped,live,live_session3_btc_perp
+215074,2026-12-17 19:33:14.977284,INFO,strategy.btc_tilt_z_bottom_scout,strategy start id=btc_tilt_z_bottom_scout rule_version=btc_tilt_z_bottom_scout_v2 symbol=BTC-PERP mode=live,live,live_session3_btc_perp
+215075,2026-12-17 19:33:14.985971,INFO,service,Docker Compose restarted the trading daemon; persisted runtime state was preserved.,live,live_session3_btc_perp
+215076,2026-12-17 19:33:14.988037,INFO,service,"Trading service started (engine_backend=custom, strategy=btc_tilt_z_bottom_scout, symbols=['BTC-PERP'])",live,live_session3_btc_perp
+215078,2026-12-17 19:33:15.231737,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+215080,2026-12-17 19:33:15.921406,INFO,protective_stop,"Placed Hyperliquid L1 protective stop for BTC-PERP: SELL 0.218742 STOP @ 37522 (oid=s3_live_brk_0004, internal_id=s3_live_ord_0004, reason=btc_tilt_z_bottom_scout_v2|protective_disaster_stop).",live,live_session3_btc_perp
+215096,2026-12-17 19:33:37.965561,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session3_btc_perp
+215100,2026-12-17 19:46:44.901388,INFO,control,Live mode disarmed,live,live_session3_btc_perp
+215101,2026-12-17 19:46:44.921431,INFO,service,Trading service stopped,live,live_session3_btc_perp
+215109,2026-12-17 19:51:04.707481,INFO,strategy.btc_tilt_z_bottom_scout,strategy start id=btc_tilt_z_bottom_scout rule_version=btc_tilt_z_bottom_scout_v2 symbol=BTC-PERP mode=live,live,live_session3_btc_perp
+215110,2026-12-17 19:51:04.712759,INFO,service,Docker Compose restarted the trading daemon; persisted runtime state was preserved.,live,live_session3_btc_perp
+215111,2026-12-17 19:51:04.714825,INFO,service,"Trading service started (engine_backend=custom, strategy=btc_tilt_z_bottom_scout, symbols=['BTC-PERP'])",live,live_session3_btc_perp
+215113,2026-12-17 19:51:04.950305,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+215130,2026-12-17 19:51:25.131007,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session3_btc_perp
+215142,2026-12-17 20:46:43.717332,INFO,control,Live mode disarmed,live,live_session3_btc_perp
+215143,2026-12-17 20:46:43.726232,INFO,service,Trading service stopped,live,live_session3_btc_perp
+215155,2026-12-17 20:51:44.511477,INFO,strategy.btc_tilt_z_bottom_scout,strategy start id=btc_tilt_z_bottom_scout rule_version=btc_tilt_z_bottom_scout_v2 symbol=BTC-PERP mode=live,live,live_session3_btc_perp
+215156,2026-12-17 20:51:44.515297,INFO,service,Docker Compose restarted the trading daemon; persisted runtime state was preserved.,live,live_session3_btc_perp
+215157,2026-12-17 20:51:44.517469,INFO,service,"Trading service started (engine_backend=custom, strategy=btc_tilt_z_bottom_scout, symbols=['BTC-PERP'])",live,live_session3_btc_perp
+215158,2026-12-17 20:51:44.649189,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+215159,2026-12-17 20:51:45.509262,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session3_btc_perp
+215178,2026-12-17 22:15:44.268745,INFO,control,Live mode disarmed,live,live_session3_btc_perp
+215179,2026-12-17 22:15:44.303804,INFO,service,Trading service stopped,live,live_session3_btc_perp
+215186,2026-12-17 22:25:11.228893,INFO,strategy.btc_tilt_z_bottom_scout,strategy start id=btc_tilt_z_bottom_scout rule_version=btc_tilt_z_bottom_scout_v2 symbol=BTC-PERP mode=live,live,live_session3_btc_perp
+215187,2026-12-17 22:25:11.234057,INFO,service,Docker Compose restarted the trading daemon; persisted runtime state was preserved.,live,live_session3_btc_perp
+215188,2026-12-17 22:25:11.236205,INFO,service,"Trading service started (engine_backend=custom, strategy=btc_tilt_z_bottom_scout, symbols=['BTC-PERP'])",live,live_session3_btc_perp
+215189,2026-12-17 22:25:11.484523,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+215204,2026-12-17 22:25:47.373272,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session3_btc_perp
+215211,2026-12-17 23:37:54.364733,INFO,control,Live mode disarmed,live,live_session3_btc_perp
+215212,2026-12-17 23:37:54.384441,INFO,service,Trading service stopped,live,live_session3_btc_perp
+215219,2026-12-17 23:42:56.323856,INFO,strategy.btc_tilt_z_bottom_scout,strategy start id=btc_tilt_z_bottom_scout rule_version=btc_tilt_z_bottom_scout_v2 symbol=BTC-PERP mode=live,live,live_session3_btc_perp
+215220,2026-12-17 23:42:56.330635,INFO,service,Docker Compose restarted the trading daemon; persisted runtime state was preserved.,live,live_session3_btc_perp
+215221,2026-12-17 23:42:56.333123,INFO,service,"Trading service started (engine_backend=custom, strategy=btc_tilt_z_bottom_scout, symbols=['BTC-PERP'])",live,live_session3_btc_perp
+215222,2026-12-17 23:42:56.696715,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+215226,2026-12-17 23:43:00.929823,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+215241,2026-12-17 23:44:00.546369,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+215244,2026-12-17 23:44:10.411610,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session3_btc_perp
+215250,2026-12-18 00:05:01.426558,INFO,portfolio,Daily settlement recorded session_date=2026-12-17 (UTC) equity=99851.64 settled_at=2026-12-18T00:05:00.893000+00:00,live,live_session3_btc_perp
+215252,2026-12-18 01:44:43.913209,INFO,control,Live mode disarmed,live,live_session3_btc_perp
+215253,2026-12-18 01:44:43.932492,INFO,service,Trading service stopped,live,live_session3_btc_perp
+215261,2026-12-18 01:49:12.490053,INFO,strategy.btc_tilt_z_bottom_scout,strategy start id=btc_tilt_z_bottom_scout rule_version=btc_tilt_z_bottom_scout_v2 symbol=BTC-PERP mode=live,live,live_session3_btc_perp
+215262,2026-12-18 01:49:12.495026,INFO,service,Docker Compose restarted the trading daemon; persisted runtime state was preserved.,live,live_session3_btc_perp
+215263,2026-12-18 01:49:12.497064,INFO,service,"Trading service started (engine_backend=custom, strategy=btc_tilt_z_bottom_scout, symbols=['BTC-PERP'])",live,live_session3_btc_perp
+215264,2026-12-18 01:49:12.916395,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+215281,2026-12-18 01:49:39.207466,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session3_btc_perp
+215286,2026-12-18 02:31:23.660853,INFO,control,Live mode disarmed,live,live_session3_btc_perp
+215287,2026-12-18 02:31:23.676458,INFO,service,Trading service stopped,live,live_session3_btc_perp
+215294,2026-12-18 02:37:53.446728,INFO,strategy.btc_tilt_z_bottom_scout,strategy start id=btc_tilt_z_bottom_scout rule_version=btc_tilt_z_bottom_scout_v2 symbol=BTC-PERP mode=live,live,live_session3_btc_perp
+215295,2026-12-18 02:37:53.451786,INFO,service,Docker Compose restarted the trading daemon; persisted runtime state was preserved.,live,live_session3_btc_perp
+215296,2026-12-18 02:37:53.453892,INFO,service,"Trading service started (engine_backend=custom, strategy=btc_tilt_z_bottom_scout, symbols=['BTC-PERP'])",live,live_session3_btc_perp
+215297,2026-12-18 02:37:53.906465,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+215301,2026-12-18 02:38:00.298355,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+215315,2026-12-18 02:38:31.812683,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session3_btc_perp
+215320,2026-12-18 03:28:41.592227,INFO,control,Live mode disarmed,live,live_session3_btc_perp
+215321,2026-12-18 03:28:41.607796,INFO,service,Trading service stopped,live,live_session3_btc_perp
+215328,2026-12-18 03:33:39.003186,INFO,strategy.btc_tilt_z_bottom_scout,strategy start id=btc_tilt_z_bottom_scout rule_version=btc_tilt_z_bottom_scout_v2 symbol=BTC-PERP mode=live,live,live_session3_btc_perp
+215329,2026-12-18 03:33:39.008207,INFO,service,Docker Compose restarted the trading daemon; persisted runtime state was preserved.,live,live_session3_btc_perp
+215330,2026-12-18 03:33:39.010276,INFO,service,"Trading service started (engine_backend=custom, strategy=btc_tilt_z_bottom_scout, symbols=['BTC-PERP'])",live,live_session3_btc_perp
+215331,2026-12-18 03:33:39.415687,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+215339,2026-12-18 03:34:00.978773,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session3_btc_perp
+215349,2026-12-18 03:34:13.230000,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session3_btc_perp

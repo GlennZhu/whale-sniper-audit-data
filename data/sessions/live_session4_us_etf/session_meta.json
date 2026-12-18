@@ -1,0 +1,17 @@
+{
+  "created_at": "2026-12-13 13:32:36.039537",
+  "deleted": false,
+  "enabled": true,
+  "live_armed": true,
+  "mode": "live",
+  "normalization_anchor": "initial_portfolio_snapshot_equity",
+  "normalized_initial_equity_usd": 100000.0,
+  "normalized_to_usd_100k": true,
+  "notes": "Initial portfolio snapshot equity is normalized to $100,000.00. starting_equity_baseline in strategy_state_snapshot.json reflects initial managed liquid capital (excluding encumbered non-strategy holdings) scaled by the same linear factor. Unrelated non-strategy personal positions/options are omitted from positions.{csv,json} (accounting for residual differences between strategy positions + cash and total account equity/gross_exposure), and personal margin buying_power is redacted.",
+  "safety_state": "ARMED",
+  "session_alias": "live_session4_us_etf",
+  "state_updated_at": "2026-12-18 06:41:44.768647",
+  "strategy_id": "us_etf_tilt_z_bottom_scout",
+  "updated_at": "2026-12-18 03:34:14.855850",
+  "venue": "schwab_live"
+}

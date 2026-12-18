@@ -1,0 +1,6 @@
+session_alias,mode,session_date,equity,cash,gross_exposure,settled_at,recorded_at,source
+testnet_session3_btc_perp,live,2026-12-08,100000.32,100000.32,0.0,2026-12-09 00:05:06.215000,2026-12-09 00:05:08.142735,settlement
+testnet_session3_btc_perp,live,2026-12-09,100000.32,100000.32,0.0,2026-12-10 00:05:11.762000,2026-12-10 00:05:13.064696,settlement
+testnet_session3_btc_perp,live,2026-12-10,100000.32,100000.32,0.0,2026-12-11 00:05:02.597000,2026-12-11 00:05:04.216304,settlement
+testnet_session3_btc_perp,live,2026-12-11,100000.32,100000.32,0.0,2026-12-12 00:05:07.049000,2026-12-12 00:05:07.594418,settlement
+testnet_session3_btc_perp,live,2026-12-12,100000.32,100000.32,0.0,2026-12-13 00:05:04.532000,2026-12-13 00:05:05.092606,settlement

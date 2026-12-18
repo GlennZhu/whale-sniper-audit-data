@@ -1,0 +1,20 @@
+[
+  {
+    "code": "SLICED_ORDER_STARTED",
+    "id": 28,
+    "message": "BUY 388.9682 IBIT works as a sliced order: children capped at configured slice limit until 2026-12-17T20:59:30+00:00",
+    "mode": "live",
+    "session_alias": "live_session4_us_etf",
+    "severity": "low",
+    "ts": "2026-12-17 16:50:45.301636"
+  },
+  {
+    "code": "SLICED_ORDER_STARTED",
+    "id": 29,
+    "message": "BUY 36.7173 BOXX works as a sliced order: children capped at configured slice limit until 2026-12-17T20:59:30+00:00",
+    "mode": "live",
+    "session_alias": "live_session4_us_etf",
+    "severity": "low",
+    "ts": "2026-12-17 16:50:45.301636"
+  }
+]

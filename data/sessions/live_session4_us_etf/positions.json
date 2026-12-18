@@ -1,0 +1,26 @@
+[
+  {
+    "avg_price": 119.278015059616,
+    "id": 476568,
+    "market_price": 119.44,
+    "market_value": 90477.72,
+    "mode": "live",
+    "qty": 757.516079,
+    "session_alias": "live_session4_us_etf",
+    "symbol": "BOXX",
+    "ts": "2026-12-18 07:25:09.072485",
+    "unrealized_pnl": 122.7
+  },
+  {
+    "avg_price": 25.864301060071,
+    "id": 476567,
+    "market_price": 25.360000000000003,
+    "market_value": 9864.23,
+    "mode": "live",
+    "qty": 388.96821,
+    "session_alias": "live_session4_us_etf",
+    "symbol": "IBIT",
+    "ts": "2026-12-18 07:25:09.072485",
+    "unrealized_pnl": -196.16
+  }
+]

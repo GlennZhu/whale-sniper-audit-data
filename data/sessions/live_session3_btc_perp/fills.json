@@ -1,0 +1,13 @@
+[
+  {
+    "fee": 4.5042,
+    "fill_ts": "2026-12-17 16:51:24.721838",
+    "id": 152,
+    "mode": "live",
+    "order_id": "s3_live_ord_0003",
+    "price": 45759.0,
+    "qty": 0.218742,
+    "session_alias": "live_session3_btc_perp",
+    "symbol": "BTC-PERP"
+  }
+]

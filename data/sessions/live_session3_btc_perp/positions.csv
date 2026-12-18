@@ -1,0 +1,2 @@
+id,symbol,qty,avg_price,market_price,market_value,unrealized_pnl,mode,ts,session_alias
+476565,BTC-PERP,0.218742,45759.0,44866.0,9814.08,-195.34,live,2026-12-18 07:25:06.831000,live_session3_btc_perp

@@ -1,0 +1,20 @@
+{
+  "baseline_captured": true,
+  "last_asserted_at": "2026-12-08T06:11:30Z",
+  "last_decided_bar_date": "2026-12-07",
+  "live_closed_trades": [],
+  "live_ticket": null,
+  "rule_version": "btc_tilt_z_bottom_scout_v1",
+  "schema": "btc_tilt_z_bottom_scout_v1",
+  "session_started_date": "2026-12-06",
+  "starting_equity_baseline": 100000.0,
+  "stop_lockout_dir": -1,
+  "sync_log": [
+    "[18:05:51Z] Session started (PAPER)",
+    "[18:05:53Z] Pre-start wave lockout armed (dir=-1)",
+    "[19:57:55Z] Session started (PAPER)",
+    "[04:21:57Z] Session started (PAPER)",
+    "[05:04:09Z] Session started (PAPER)",
+    "[05:41:25Z] Session started (PAPER)"
+  ]
+}

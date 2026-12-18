@@ -1,0 +1,57 @@
+[
+  {
+    "fee": 0.0,
+    "fill_ts": "2026-12-17 16:50:46.000000",
+    "id": 148,
+    "mode": "live",
+    "order_id": "s4_live_ord_0006",
+    "price": 119.44,
+    "qty": 35.931945,
+    "session_alias": "live_session4_us_etf",
+    "symbol": "BOXX"
+  },
+  {
+    "fee": 0.0,
+    "fill_ts": "2026-12-17 16:50:46.000000",
+    "id": 149,
+    "mode": "live",
+    "order_id": "s4_live_ord_0005",
+    "price": 25.8499,
+    "qty": 19.634942,
+    "session_alias": "live_session4_us_etf",
+    "symbol": "IBIT"
+  },
+  {
+    "fee": 0.0,
+    "fill_ts": "2026-12-17 16:51:02.000000",
+    "id": 150,
+    "mode": "live",
+    "order_id": "s4_live_ord_0007",
+    "price": 25.8604,
+    "qty": 187.906399,
+    "session_alias": "live_session4_us_etf",
+    "symbol": "IBIT"
+  },
+  {
+    "fee": 0.0,
+    "fill_ts": "2026-12-17 16:51:17.000000",
+    "id": 151,
+    "mode": "live",
+    "order_id": "s4_live_ord_0008",
+    "price": 25.8699,
+    "qty": 181.426868,
+    "session_alias": "live_session4_us_etf",
+    "symbol": "IBIT"
+  },
+  {
+    "fee": 0.0,
+    "fill_ts": "2026-12-17 16:51:18.000000",
+    "id": 153,
+    "mode": "live",
+    "order_id": "s4_live_ord_0009",
+    "price": 119.4399,
+    "qty": 0.785398,
+    "session_alias": "live_session4_us_etf",
+    "symbol": "BOXX"
+  }
+]

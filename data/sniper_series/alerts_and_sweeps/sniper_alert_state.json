@@ -1,0 +1,9 @@
+{
+  "circuit_breaker_status": "OK",
+  "collector_degraded": "0",
+  "collector_degraded_epoch": "1",
+  "consensus_posture": "LONG",
+  "hourly_flip_side": "",
+  "washout_armed_bar": "",
+  "weekend_queue_token": ""
+}

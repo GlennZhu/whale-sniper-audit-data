@@ -1,0 +1,48 @@
+api-server-1  | 2026-12-18T03:32:40.242153115Z INFO:     172.19.0.1:50624 - "GET /api/v1/hl-sniper-monitor/alerts?limit=30 HTTP/1.1" 200 OK
+api-server-1  | 2026-12-18T03:33:39.058466323Z INFO:     127.0.0.1:54906 - "POST /api/v1/sessions/live_session3_btc_perp/control/start HTTP/1.1" 200 OK
+api-server-1  | 2026-12-18T03:33:40.212410791Z INFO:     172.19.0.1:51312 - "GET /api/v1/hl-sniper-monitor/alerts?limit=30 HTTP/1.1" 200 OK
+api-server-1  | 2026-12-18T03:33:54.152463403Z INFO:     127.0.0.1:54922 - "POST /api/v1/sessions/live_session4_us_etf/control/start HTTP/1.1" 200 OK
+api-server-1  | 2026-12-18T03:34:02.404675032Z INFO:     172.19.0.1:55990 - "GET /api/v1/hl-sniper-monitor/hourly HTTP/1.1" 200 OK
+api-server-1  | 2026-12-18T03:34:02.642047539Z INFO:     172.19.0.1:55964 - "GET /api/v1/hl-sniper-monitor/desk?session=btc_tilt_z_bottom_scout&horizon=full_l1 HTTP/1.1" 200 OK
+api-server-1  | 2026-12-18T03:34:02.643335351Z INFO:     172.19.0.1:55994 - "GET /api/v1/hl-sniper-monitor/alerts?limit=30 HTTP/1.1" 200 OK
+api-server-1  | 2026-12-18T03:34:02.703416022Z INFO:     172.19.0.1:55990 - "GET /api/v1/hl-sniper-monitor/hub HTTP/1.1" 200 OK
+api-server-1  | 2026-12-18T03:34:02.783759586Z INFO:     172.19.0.1:56000 - "GET /api/v1/hl-sniper-monitor/alerts?limit=50 HTTP/1.1" 200 OK
+api-server-1  | 2026-12-18T03:34:02.816597783Z INFO:     172.19.0.1:56012 - "GET /api/v1/hl-sniper-monitor/hourly HTTP/1.1" 200 OK
+api-server-1  | 2026-12-18T03:34:02.964389750Z INFO:     172.19.0.1:55964 - "GET /api/v1/hl-sniper-monitor/desk?session=btc_tilt_z_bottom_scout&horizon=full_l1 HTTP/1.1" 200 OK
+api-server-1  | 2026-12-18T03:34:03.021180105Z INFO:     172.19.0.1:55994 - "GET /api/v1/hl-sniper-monitor/hub HTTP/1.1" 200 OK
+api-server-1  | 2026-12-18T03:34:03.035328808Z INFO:     172.19.0.1:55990 - "GET /api/v1/hl-sniper-monitor/alerts?limit=50 HTTP/1.1" 200 OK
+api-server-1  | 2026-12-18T03:34:07.264692394Z INFO:     172.19.0.1:55964 - "GET /api/v1/account/summary?mode=live&session_id=live_session3_btc_perp HTTP/1.1" 200 OK
+api-server-1  | 2026-12-18T03:34:07.784522666Z INFO:     172.19.0.1:55990 - "GET /api/v1/orders?mode=live&session_id=live_session3_btc_perp&limit=10&offset=0 HTTP/1.1" 200 OK
+api-server-1  | 2026-12-18T03:34:07.784627984Z INFO:     172.19.0.1:55994 - "GET /api/v1/fills?mode=live&session_id=live_session3_btc_perp&limit=10&offset=0 HTTP/1.1" 200 OK
+api-server-1  | 2026-12-18T03:34:08.274715832Z INFO:     172.19.0.1:53908 - "WebSocket /api/v1/stream/events?token=[REDACTED]&mode=live&session_id=live_session3_btc_perp" [accepted]
+api-server-1  | 2026-12-18T03:34:11.055222322Z INFO:     172.19.0.1:56012 - "GET /api/v1/signals?mode=live&session_id=live_session3_btc_perp&limit=10&offset=0 HTTP/1.1" 200 OK
+api-server-1  | 2026-12-18T03:34:11.058187580Z INFO:     172.19.0.1:55990 - "GET /api/v1/positions?mode=live&session_id=live_session3_btc_perp HTTP/1.1" 200 OK
+api-server-1  | 2026-12-18T03:34:11.059633950Z INFO:     172.19.0.1:55994 - "GET /api/v1/account/summary?mode=live&session_id=live_session3_btc_perp HTTP/1.1" 200 OK
+api-server-1  | 2026-12-18T03:34:11.988811720Z INFO:     172.19.0.1:55994 - "GET /api/v1/hl-sniper-monitor/alerts?limit=30 HTTP/1.1" 200 OK
+api-server-1  | 2026-12-18T03:34:13.234434435Z INFO:     127.0.0.1:35658 - "POST /api/v1/control/arm-live?session_id=live_session3_btc_perp HTTP/1.1" 200 OK
+api-server-1  | 2026-12-18T03:34:14.861027263Z INFO:     127.0.0.1:35666 - "POST /api/v1/control/arm-live?session_id=live_session4_us_etf HTTP/1.1" 200 OK
+api-server-1  | 2026-12-18T03:34:14.886801024Z INFO:     127.0.0.1:52498 - "GET /api/v1/status?session_id=live_session3_btc_perp HTTP/1.1" 404 Not Found
+api-server-1  | 2026-12-18T03:34:16.055568817Z INFO:     172.19.0.1:55994 - "GET /api/v1/account/summary?mode=live&session_id=live_session3_btc_perp HTTP/1.1" 200 OK
+api-server-1  | 2026-12-18T03:34:16.059204250Z INFO:     172.19.0.1:56012 - "GET /api/v1/signals?mode=live&session_id=live_session3_btc_perp&limit=10&offset=0 HTTP/1.1" 200 OK
+api-server-1  | 2026-12-18T03:34:16.060970349Z INFO:     172.19.0.1:55990 - "GET /api/v1/positions?mode=live&session_id=live_session3_btc_perp HTTP/1.1" 200 OK
+api-server-1  | 2026-12-18T03:34:21.028272908Z INFO:     172.19.0.1:55994 - "GET /api/v1/signals?mode=live&session_id=live_session3_btc_perp&limit=10&offset=0 HTTP/1.1" 200 OK
+api-server-1  | 2026-12-18T03:34:21.030341862Z INFO:     172.19.0.1:55990 - "GET /api/v1/account/summary?mode=live&session_id=live_session3_btc_perp HTTP/1.1" 200 OK
+api-server-1  | 2026-12-18T03:34:21.031547751Z INFO:     172.19.0.1:56012 - "GET /api/v1/positions?mode=live&session_id=live_session3_btc_perp HTTP/1.1" 200 OK
+api-server-1  | 2026-12-18T03:34:26.115714425Z INFO:     172.19.0.1:56012 - "GET /api/v1/account/summary?mode=live&session_id=live_session3_btc_perp HTTP/1.1" 200 OK
+api-server-1  | 2026-12-18T03:34:26.359009867Z INFO:     172.19.0.1:56012 - "GET /api/v1/signals?mode=live&session_id=live_session3_btc_perp&limit=10&offset=0 HTTP/1.1" 200 OK
+api-server-1  | 2026-12-18T03:34:26.629512659Z INFO:     172.19.0.1:56012 - "GET /api/v1/positions?mode=live&session_id=live_session3_btc_perp HTTP/1.1" 200 OK
+api-server-1  | 2026-12-18T03:34:26.933076553Z INFO:     172.19.0.1:56012 - "GET /api/v1/hl-sniper-monitor/alerts?limit=30 HTTP/1.1" 200 OK
+api-server-1  | 2026-12-18T03:34:37.343487826Z INFO:     127.0.0.1:46770 - "GET /api/v1/status?session_id=live_session3_btc_perp HTTP/1.1" 404 Not Found
+api-server-1  | 2026-12-18T03:35:00.500217178Z INFO:     127.0.0.1:41902 - "GET /api/v1/status?session_id=live_session3_btc_perp HTTP/1.1" 404 Not Found
+api-server-1  | 2026-12-18T07:24:42.466523729Z INFO:     172.19.0.1:37584 - "GET /api/v1/hl-sniper-monitor/alerts?limit=30 HTTP/1.1" 200 OK
+api-server-1  | 2026-12-18T07:24:43.085685007Z INFO:     172.19.0.1:37608 - "GET /assets/WhaleArchivePanel-9WFxx7M9.css HTTP/1.1" 200 OK
+api-server-1  | 2026-12-18T07:24:43.619429771Z INFO:     172.19.0.1:37608 - "GET /assets/HlSniperMonitorPanel-BHNmS96O.css HTTP/1.1" 200 OK
+api-server-1  | 2026-12-18T07:24:44.687733360Z INFO:     172.19.0.1:47626 - "GET /assets/whaleArchiveModel-CO541zrX.js HTTP/1.1" 200 OK
+api-server-1  | 2026-12-18T07:24:44.960736454Z INFO:     172.19.0.1:47636 - "GET /assets/WhaleArchivePanel-CWlhGYGO.js HTTP/1.1" 200 OK
+api-server-1  | 2026-12-18T07:24:45.235827458Z INFO:     172.19.0.1:47636 - "GET /assets/HlSniperMonitorPanel-Bw5bItb1.js HTTP/1.1" 200 OK
+api-server-1  | 2026-12-18T07:24:57.484515317Z INFO:     172.19.0.1:37608 - "GET /api/v1/hl-sniper-monitor/alerts?limit=30 HTTP/1.1" 200 OK
+api-server-1  | 2026-12-18T07:25:12.221848690Z INFO:     172.19.0.1:47170 - "GET /api/v1/hl-sniper-monitor/alerts?limit=50 HTTP/1.1" 200 OK
+api-server-1  | 2026-12-18T07:25:12.518218733Z INFO:     172.19.0.1:47162 - "GET /api/v1/hl-sniper-monitor/hourly HTTP/1.1" 200 OK
+api-server-1  | 2026-12-18T07:25:12.567167206Z INFO:     172.19.0.1:47198 - "GET /api/v1/hl-sniper-monitor/desk?session=btc_tilt_z_bottom_scout&horizon=full_l1 HTTP/1.1" 200 OK
+api-server-1  | 2026-12-18T07:25:12.583623810Z INFO:     172.19.0.1:47140 - "GET /api/v1/hl-sniper-monitor/alerts?limit=30 HTTP/1.1" 200 OK
+api-server-1  | 2026-12-18T07:25:12.596166554Z INFO:     172.19.0.1:47152 - "GET /api/v1/hl-sniper-monitor/hub HTTP/1.1" 200 OK

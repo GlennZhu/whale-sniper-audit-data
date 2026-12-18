@@ -1,0 +1,145 @@
+[
+  {
+    "fee": 0.0,
+    "fill_ts": "2026-12-07 18:21:06.790828",
+    "id": 127,
+    "mode": "paper",
+    "order_id": "s4_paper_ord_0011",
+    "price": 100.510144,
+    "qty": 50.0,
+    "session_alias": "paper_session4_us_etf",
+    "symbol": "SGOV"
+  },
+  {
+    "fee": 0.0,
+    "fill_ts": "2026-12-07 18:21:22.855254",
+    "id": 128,
+    "mode": "paper",
+    "order_id": "s4_paper_ord_0012",
+    "price": 100.510144,
+    "qty": 248.0,
+    "session_alias": "paper_session4_us_etf",
+    "symbol": "SGOV"
+  },
+  {
+    "fee": 0.0,
+    "fill_ts": "2026-12-07 18:21:37.612054",
+    "id": 129,
+    "mode": "paper",
+    "order_id": "s4_paper_ord_0013",
+    "price": 100.510144,
+    "qty": 248.0,
+    "session_alias": "paper_session4_us_etf",
+    "symbol": "SGOV"
+  },
+  {
+    "fee": 0.0,
+    "fill_ts": "2026-12-07 18:21:53.507445",
+    "id": 130,
+    "mode": "paper",
+    "order_id": "s4_paper_ord_0014",
+    "price": 100.510144,
+    "qty": 248.0,
+    "session_alias": "paper_session4_us_etf",
+    "symbol": "SGOV"
+  },
+  {
+    "fee": 0.0,
+    "fill_ts": "2026-12-07 18:22:09.954648",
+    "id": 131,
+    "mode": "paper",
+    "order_id": "s4_paper_ord_0015",
+    "price": 100.510144,
+    "qty": 200.0,
+    "session_alias": "paper_session4_us_etf",
+    "symbol": "SGOV"
+  },
+  {
+    "fee": 0.0,
+    "fill_ts": "2026-12-10 14:30:03.247874",
+    "id": 140,
+    "mode": "paper",
+    "order_id": "s4_paper_ord_0016",
+    "price": 100.48,
+    "qty": 50.0,
+    "session_alias": "paper_session4_us_etf",
+    "symbol": "SGOV"
+  },
+  {
+    "fee": 0.0,
+    "fill_ts": "2026-12-10 14:30:03.263588",
+    "id": 141,
+    "mode": "paper",
+    "order_id": "s4_paper_ord_0017",
+    "price": 119.38,
+    "qty": 42.0,
+    "session_alias": "paper_session4_us_etf",
+    "symbol": "BOXX"
+  },
+  {
+    "fee": 0.0,
+    "fill_ts": "2026-12-10 14:30:19.026284",
+    "id": 142,
+    "mode": "paper",
+    "order_id": "s4_paper_ord_0018",
+    "price": 100.48,
+    "qty": 497.0,
+    "session_alias": "paper_session4_us_etf",
+    "symbol": "SGOV"
+  },
+  {
+    "fee": 0.0,
+    "fill_ts": "2026-12-10 14:30:19.045419",
+    "id": 143,
+    "mode": "paper",
+    "order_id": "s4_paper_ord_0019",
+    "price": 119.38,
+    "qty": 219.0,
+    "session_alias": "paper_session4_us_etf",
+    "symbol": "BOXX"
+  },
+  {
+    "fee": 0.0,
+    "fill_ts": "2026-12-10 14:30:35.723241",
+    "id": 144,
+    "mode": "paper",
+    "order_id": "s4_paper_ord_0020",
+    "price": 100.48,
+    "qty": 447.0,
+    "session_alias": "paper_session4_us_etf",
+    "symbol": "SGOV"
+  },
+  {
+    "fee": 0.0,
+    "fill_ts": "2026-12-10 14:30:35.740483",
+    "id": 145,
+    "mode": "paper",
+    "order_id": "s4_paper_ord_0021",
+    "price": 119.38000000000001,
+    "qty": 215.0,
+    "session_alias": "paper_session4_us_etf",
+    "symbol": "BOXX"
+  },
+  {
+    "fee": 0.0,
+    "fill_ts": "2026-12-10 14:30:49.997822",
+    "id": 146,
+    "mode": "paper",
+    "order_id": "s4_paper_ord_0022",
+    "price": 119.37999999999998,
+    "qty": 335.0,
+    "session_alias": "paper_session4_us_etf",
+    "symbol": "BOXX"
+  },
+  {
+    "fee": 0.0,
+    "fill_ts": "2026-12-10 14:31:05.694526",
+    "id": 147,
+    "mode": "paper",
+    "order_id": "s4_paper_ord_0023",
+    "price": 119.38000000000001,
+    "qty": 26.0,
+    "session_alias": "paper_session4_us_etf",
+    "symbol": "BOXX"
+  }
+]

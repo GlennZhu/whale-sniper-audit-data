@@ -1,0 +1,10 @@
+{
+  "buying_power": 100000.0,
+  "cash": 100000.32,
+  "equity": 100000.32,
+  "gross_exposure": 0.0,
+  "mode": "live",
+  "session_alias": "testnet_session3_btc_perp",
+  "snapshot_ts": "2026-12-08 06:58:20.717000",
+  "updated_at": "2026-12-08 06:58:21.460098"
+}

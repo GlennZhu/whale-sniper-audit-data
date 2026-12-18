@@ -1,0 +1,1 @@
+internal_id,broker_order_id,strategy_name,symbol,side,type,qty,limit_price,status,session,reason,mode,created_at,session_alias,order_group_id,order_role,metadata_json

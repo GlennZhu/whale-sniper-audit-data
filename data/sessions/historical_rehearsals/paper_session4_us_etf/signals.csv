@@ -1,0 +1,8 @@
+id,ts,strategy_name,symbol,signal_type,target_weight,reason,mode,session_alias
+605,2026-12-07 18:06:05.465258,us_etf_tilt_z_bottom_scout,SGOV,target_weight,0.999699,us_etf_tilt_z_bottom_scout_v1|buy|qty=995|execution_allowed,paper,paper_session4_us_etf
+607,2026-12-07 18:21:05.820192,us_etf_tilt_z_bottom_scout,SGOV,target_weight,0.999726,us_etf_tilt_z_bottom_scout_v1|buy|qty=995|reassert,paper,paper_session4_us_etf
+613,2026-12-07 19:58:12.796666,us_etf_tilt_z_bottom_scout,SGOV,target_weight,0.999775,us_etf_tilt_z_bottom_scout_v1|buy|qty=995|execution_allowed,paper,paper_session4_us_etf
+745,2026-12-08 14:55:39.689814,us_etf_tilt_z_bottom_scout,SGOV,target_weight,0.999833,us_etf_tilt_z_bottom_scout_v1|buy|qty=995|execution_allowed,paper,paper_session4_us_etf
+771,2026-12-08 16:56:54.613608,us_etf_tilt_z_bottom_scout,SGOV,target_weight,0.999852,us_etf_tilt_z_bottom_scout_v1|buy|qty=995|execution_allowed,paper,paper_session4_us_etf
+1054,2026-12-10 14:30:01.450013,us_etf_tilt_z_bottom_scout,SGOV,target_weight,0.0,us_etf_tilt_z_bottom_scout_v2|sell|qty=0|reassert,paper,paper_session4_us_etf
+1055,2026-12-10 14:30:01.450013,us_etf_tilt_z_bottom_scout,BOXX,target_weight,0.999183,us_etf_tilt_z_bottom_scout_v2|buy|qty=837|reassert,paper,paper_session4_us_etf

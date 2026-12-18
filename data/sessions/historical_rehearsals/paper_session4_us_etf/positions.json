@@ -1,0 +1,14 @@
+[
+  {
+    "avg_price": 119.38,
+    "id": 222651,
+    "market_price": 119.42,
+    "market_value": 99954.54,
+    "mode": "paper",
+    "qty": 837.0,
+    "session_alias": "paper_session4_us_etf",
+    "symbol": "BOXX",
+    "ts": "2026-12-12 17:39:39.865690",
+    "unrealized_pnl": 33.48
+  }
+]

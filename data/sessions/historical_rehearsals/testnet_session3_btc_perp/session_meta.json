@@ -1,0 +1,17 @@
+{
+  "created_at": "2026-12-08 04:22:33.063055",
+  "deleted": true,
+  "enabled": false,
+  "live_armed": false,
+  "mode": "live",
+  "normalization_anchor": "initial_portfolio_snapshot_equity",
+  "normalized_initial_equity_usd": 100000.0,
+  "normalized_to_usd_100k": true,
+  "notes": "Historical deleted testnet rehearsal; portfolio_current.json preserves raw DB snapshot_ts as recorded.",
+  "safety_state": "DISARMED",
+  "session_alias": "testnet_session3_btc_perp",
+  "state_updated_at": "2026-12-13 05:13:45.810159",
+  "strategy_id": "btc_tilt_z_bottom_scout",
+  "updated_at": "2026-12-13 05:50:51.193547",
+  "venue": "hyperliquid_testnet"
+}

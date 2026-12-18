@@ -1,0 +1,11 @@
+[
+  {
+    "code": "HYPERLIQUID_VIRTUAL_STOP_STALE_MARK",
+    "id": 30,
+    "message": "Hyperliquid virtual protective stop for BTC-PERP (long @ 37522.4) held by freshness guard: no mark quote available. Will not fire on stale prices.",
+    "mode": "live",
+    "session_alias": "live_session3_btc_perp",
+    "severity": "medium",
+    "ts": "2026-12-17 17:57:21.760730"
+  }
+]

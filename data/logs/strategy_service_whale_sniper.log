@@ -1,0 +1,6 @@
+strategy-service-1  | 2026-12-18T03:32:50.058122671Z INFO:     127.0.0.1:55588 - "POST /v1/strategies/hyperliquid_l1_sniper/resolve HTTP/1.1" 200 OK
+strategy-service-1  | 2026-12-18T03:32:50.135875830Z INFO:     127.0.0.1:55642 - "POST /v1/strategies/btc_tilt_z_bottom_scout/resolve HTTP/1.1" 200 OK
+strategy-service-1  | 2026-12-18T03:32:50.173236130Z INFO:     127.0.0.1:55668 - "POST /v1/strategies/us_etf_tilt_z_bottom_scout/resolve HTTP/1.1" 200 OK
+strategy-service-1  | 2026-12-18T03:33:37.619941756Z INFO:     172.18.0.3:45936 - "POST /v1/strategies/btc_tilt_z_bottom_scout/resolve HTTP/1.1" 200 OK
+strategy-service-1  | 2026-12-18T03:33:39.345412480Z INFO:     172.18.0.3:45958 - "POST /v1/strategies/us_etf_tilt_z_bottom_scout/resolve HTTP/1.1" 200 OK
+strategy-service-1  | 2026-12-18T03:34:06.985536302Z INFO:     172.18.0.3:49534 - "GET /v1/strategies?active_strategy_id=btc_tilt_z_bottom_scout HTTP/1.1" 200 OK

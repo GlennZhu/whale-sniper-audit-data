@@ -1,0 +1,5 @@
+session_alias,mode,session_date,equity,cash,gross_exposure,settled_at,recorded_at,source
+live_session4_us_etf,live,2026-12-14,100241.42,8.29,100691.61,2026-12-14 21:05:05.563168,2026-12-14 21:05:05.587570,settlement
+live_session4_us_etf,live,2026-12-15,100451.03,8.29,101031.78,2026-12-15 21:05:03.582714,2026-12-15 21:05:03.588371,settlement
+live_session4_us_etf,live,2026-12-16,100302.45,8.29,100657.4,2026-12-16 21:05:05.621036,2026-12-16 21:05:05.629080,settlement
+live_session4_us_etf,live,2026-12-17,100640.67,18.66,100622.01,2026-12-17 21:05:03.607888,2026-12-17 21:05:03.615982,settlement

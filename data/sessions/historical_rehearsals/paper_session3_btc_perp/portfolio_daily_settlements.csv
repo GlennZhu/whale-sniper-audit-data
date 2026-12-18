@@ -1,0 +1,2 @@
+session_alias,mode,session_date,equity,cash,gross_exposure,settled_at,recorded_at,source
+paper_session3_btc_perp,paper,2026-12-07,100000.0,100000.0,0.0,2026-12-08 00:05:01.026437,2026-12-08 00:05:02.674982,settlement

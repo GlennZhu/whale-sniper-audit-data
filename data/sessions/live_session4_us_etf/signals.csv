@@ -1,0 +1,3 @@
+id,ts,strategy_name,symbol,signal_type,target_weight,reason,mode,session_alias
+2424,2026-12-17 16:50:45.301636,us_etf_tilt_z_bottom_scout,IBIT,target_weight,0.099953,us_etf_tilt_z_bottom_scout_v3|buy|qty=388.9682|settled_1605z_signal,live,live_session4_us_etf
+2425,2026-12-17 16:50:45.301636,us_etf_tilt_z_bottom_scout,BOXX,target_weight,0.89973,us_etf_tilt_z_bottom_scout_v3|buy|qty=757.5161|settled_1605z_signal,live,live_session4_us_etf

@@ -1,0 +1,29 @@
+[
+  {
+    "code": "SLICED_ORDER_STARTED",
+    "id": 25,
+    "message": "BUY 995 SGOV works as a sliced order: children capped at configured slice limit until 2026-12-07T20:59:30+00:00",
+    "mode": "paper",
+    "session_alias": "paper_session4_us_etf",
+    "severity": "low",
+    "ts": "2026-12-07 18:21:05.820192"
+  },
+  {
+    "code": "SLICED_ORDER_STARTED",
+    "id": 26,
+    "message": "SELL 994 SGOV works as a sliced order: children capped at configured slice limit until 2026-12-10T20:59:30+00:00",
+    "mode": "paper",
+    "session_alias": "paper_session4_us_etf",
+    "severity": "low",
+    "ts": "2026-12-10 14:30:01.450013"
+  },
+  {
+    "code": "SLICED_ORDER_STARTED",
+    "id": 27,
+    "message": "BUY 837 BOXX works as a sliced order: children capped at configured slice limit until 2026-12-10T20:59:30+00:00",
+    "mode": "paper",
+    "session_alias": "paper_session4_us_etf",
+    "severity": "low",
+    "ts": "2026-12-10 14:30:01.450013"
+  }
+]

@@ -1,0 +1,653 @@
+id,ts,level,component,message,mode,session_alias
+213957,2026-12-13 13:32:37.505057,INFO,portfolio,Schwab holds fractional shares: <REDACTED_UNMANAGED_HOLDING>,live,live_session4_us_etf
+213958,2026-12-13 13:32:38.300429,INFO,schwab_stream,Connected to Schwab streamer websocket.,live,live_session4_us_etf
+213959,2026-12-13 13:32:38.474202,INFO,schwab_stream,"Account activity: type=SUBSCRIBED fields=[1,2,3,key,seq] data=str(len=0) parsed_updates=0",live,live_session4_us_etf
+213960,2026-12-13 13:32:46.696951,INFO,strategy.us_etf_tilt_z_bottom_scout,strategy start id=us_etf_tilt_z_bottom_scout rule_version=us_etf_tilt_z_bottom_scout_v2 long=BITU short=SBIT cash=BOXX ref=IBIT mode=live,live,live_session4_us_etf
+213961,2026-12-13 13:32:46.712844,INFO,service,"Trading service started (engine_backend=custom, strategy=us_etf_tilt_z_bottom_scout, symbols=['BITU', 'SBIT', 'BOXX', 'IBIT'])",live,live_session4_us_etf
+213962,2026-12-13 13:32:46.816038,INFO,market_data,Starting Schwab market data polling loop.,live,live_session4_us_etf
+213963,2026-12-13 13:32:55.380745,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+213964,2026-12-13 13:33:00.823955,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+213965,2026-12-13 13:34:00.823197,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+213966,2026-12-13 13:35:00.204679,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+213967,2026-12-13 13:36:00.582439,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+213968,2026-12-13 13:37:00.054331,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+213969,2026-12-13 13:38:00.406929,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+213970,2026-12-13 13:39:00.751367,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+213971,2026-12-13 13:40:01.421707,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+213972,2026-12-13 13:41:00.375771,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+213973,2026-12-13 13:42:00.495648,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+213974,2026-12-13 13:43:00.960430,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+213975,2026-12-13 13:44:00.565061,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+213976,2026-12-13 13:45:01.455836,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+213977,2026-12-13 13:46:01.040745,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+213978,2026-12-13 13:47:00.828151,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+213979,2026-12-13 13:48:01.291074,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+213980,2026-12-13 13:49:01.487920,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+213981,2026-12-13 13:50:00.755610,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+213982,2026-12-13 13:51:00.742697,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+213983,2026-12-13 13:52:00.301813,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+213984,2026-12-13 13:53:00.166713,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+213985,2026-12-13 13:54:01.116988,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+213986,2026-12-13 13:55:00.687246,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+213987,2026-12-13 13:56:00.308345,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+213988,2026-12-13 13:57:00.682473,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+213989,2026-12-13 13:58:00.908903,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+213990,2026-12-13 13:59:00.617497,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+213991,2026-12-13 14:00:01.742649,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+213993,2026-12-13 14:01:01.072737,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+213994,2026-12-13 14:02:00.109067,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+213995,2026-12-13 14:03:01.253342,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+213996,2026-12-13 14:04:01.903162,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+213997,2026-12-13 14:05:00.448362,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+213998,2026-12-13 14:06:00.468757,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+213999,2026-12-13 14:07:01.278983,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214000,2026-12-13 14:08:00.269003,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214001,2026-12-13 14:09:00.113258,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214002,2026-12-13 14:10:00.648991,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214003,2026-12-13 14:11:00.399484,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214004,2026-12-13 14:12:01.854436,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214005,2026-12-13 14:13:00.533782,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214006,2026-12-13 14:14:00.531471,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214007,2026-12-13 14:15:00.688129,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214008,2026-12-13 14:16:00.952189,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214009,2026-12-13 14:17:00.707802,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214010,2026-12-13 14:18:01.275489,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214011,2026-12-13 14:19:00.511083,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214012,2026-12-13 14:20:00.331226,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214013,2026-12-13 14:21:00.273800,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214014,2026-12-13 14:22:00.337693,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214015,2026-12-13 14:23:01.095673,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214016,2026-12-13 14:24:00.610112,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214017,2026-12-13 14:25:01.306824,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214018,2026-12-13 14:26:00.162261,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214019,2026-12-13 14:27:00.841417,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214020,2026-12-13 14:28:00.582185,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214021,2026-12-13 14:29:00.541069,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214022,2026-12-13 14:30:00.085663,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214023,2026-12-13 14:31:00.901217,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214024,2026-12-13 14:32:00.485683,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214025,2026-12-13 14:33:00.413540,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214026,2026-12-13 14:34:00.071562,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214027,2026-12-13 14:35:00.254177,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214028,2026-12-13 14:36:00.246102,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214029,2026-12-13 14:37:00.584307,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214030,2026-12-13 14:38:00.210580,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214031,2026-12-13 14:39:00.796300,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214032,2026-12-13 14:40:00.681286,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214033,2026-12-13 14:41:00.068219,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214034,2026-12-13 14:42:00.366219,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214035,2026-12-13 14:43:01.078520,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214036,2026-12-13 14:44:00.280950,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214037,2026-12-13 14:45:00.180252,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214038,2026-12-13 14:46:01.226307,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214039,2026-12-13 14:47:01.168027,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214040,2026-12-13 14:48:00.543126,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214041,2026-12-13 14:49:01.090736,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214042,2026-12-13 14:50:01.187546,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214043,2026-12-13 14:51:01.303818,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214044,2026-12-13 14:52:00.578412,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214051,2026-12-13 14:52:04.297011,INFO,service,Trading service stopped,live,live_session4_us_etf
+214067,2026-12-13 14:59:33.084059,INFO,portfolio,Schwab holds fractional shares: <REDACTED_UNMANAGED_HOLDING>,live,live_session4_us_etf
+214068,2026-12-13 14:59:33.464483,INFO,schwab_stream,Connected to Schwab streamer websocket.,live,live_session4_us_etf
+214069,2026-12-13 14:59:33.698944,INFO,schwab_stream,"Account activity: type=SUBSCRIBED fields=[1,2,3,key,seq] data=str(len=0) parsed_updates=0",live,live_session4_us_etf
+214070,2026-12-13 14:59:41.270212,INFO,strategy.us_etf_tilt_z_bottom_scout,strategy start id=us_etf_tilt_z_bottom_scout rule_version=us_etf_tilt_z_bottom_scout_v2 long=BITU short=SBIT cash=BOXX ref=IBIT mode=live,live,live_session4_us_etf
+214071,2026-12-13 14:59:41.285593,INFO,service,Docker Compose restarted the trading daemon; persisted runtime state was preserved.,live,live_session4_us_etf
+214072,2026-12-13 14:59:41.294766,INFO,service,"Trading service started (engine_backend=custom, strategy=us_etf_tilt_z_bottom_scout, symbols=['BITU', 'SBIT', 'BOXX', 'IBIT'])",live,live_session4_us_etf
+214073,2026-12-13 14:59:41.360514,INFO,market_data,Starting Schwab market data polling loop.,live,live_session4_us_etf
+214074,2026-12-13 14:59:48.832385,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214075,2026-12-13 15:00:01.412110,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214077,2026-12-13 15:01:00.247580,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214078,2026-12-13 15:02:00.640546,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214079,2026-12-13 15:03:00.969861,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214080,2026-12-13 15:03:12.200990,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session4_us_etf
+214087,2026-12-13 15:35:06.552748,INFO,control,Live mode disarmed,live,live_session4_us_etf
+214088,2026-12-13 15:35:06.578984,INFO,service,Trading service stopped,live,live_session4_us_etf
+214090,2026-12-13 15:38:58.861819,INFO,service,Trading service stopped,live,live_session4_us_etf
+214106,2026-12-13 15:43:16.209100,INFO,service,Trading service stopped,live,live_session4_us_etf
+214107,2026-12-13 15:43:17.883861,INFO,portfolio,Schwab holds fractional shares: <REDACTED_UNMANAGED_HOLDING>,live,live_session4_us_etf
+214108,2026-12-13 15:43:18.217143,INFO,schwab_stream,Connected to Schwab streamer websocket.,live,live_session4_us_etf
+214109,2026-12-13 15:43:18.420921,INFO,schwab_stream,"Account activity: type=SUBSCRIBED fields=[1,2,3,key,seq] data=str(len=0) parsed_updates=0",live,live_session4_us_etf
+214110,2026-12-13 15:43:25.968139,INFO,strategy.us_etf_tilt_z_bottom_scout,strategy start id=us_etf_tilt_z_bottom_scout rule_version=us_etf_tilt_z_bottom_scout_v2 long=BITU short=SBIT cash=BOXX ref=IBIT mode=live,live,live_session4_us_etf
+214111,2026-12-13 15:43:25.979131,INFO,service,Docker Compose restarted the trading daemon; persisted runtime state was preserved.,live,live_session4_us_etf
+214112,2026-12-13 15:43:25.990142,INFO,service,"Trading service started (engine_backend=custom, strategy=us_etf_tilt_z_bottom_scout, symbols=['BITU', 'SBIT', 'BOXX', 'IBIT'])",live,live_session4_us_etf
+214113,2026-12-13 15:43:26.086752,INFO,market_data,Starting Schwab market data polling loop.,live,live_session4_us_etf
+214114,2026-12-13 15:43:27.658425,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session4_us_etf
+214115,2026-12-13 15:43:33.673557,INFO,protective_stop,Protective stop for BITU unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+214116,2026-12-13 15:43:33.677761,INFO,protective_stop,Protective stop for SBIT unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+214117,2026-12-13 15:43:33.695040,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214134,2026-12-14 03:38:20.975754,WARNING,external_market_data,External signal refresh failed: ; retrying in 10s (consecutive_failures=1),live,live_session4_us_etf
+214135,2026-12-14 03:38:31.054346,INFO,external_market_data,External signal refresh recovered after 1 failed attempt(s).,live,live_session4_us_etf
+214137,2026-12-14 03:39:01.065442,WARNING,external_market_data,External signal refresh failed: ; retrying in 10s (consecutive_failures=1),live,live_session4_us_etf
+214139,2026-12-14 03:39:11.431782,INFO,external_market_data,External signal refresh recovered after 1 failed attempt(s).,live,live_session4_us_etf
+214142,2026-12-14 03:40:52.116371,WARNING,external_market_data,External signal refresh failed: ; retrying in 10s (consecutive_failures=1),live,live_session4_us_etf
+214143,2026-12-14 03:41:02.179516,INFO,external_market_data,External signal refresh recovered after 1 failed attempt(s).,live,live_session4_us_etf
+214146,2026-12-14 05:31:16.049530,WARNING,schwab_stream,Stale Schwab stream data detected; reason=last_message_stale threshold_seconds=15,live,live_session4_us_etf
+214147,2026-12-14 05:31:30.856237,WARNING,schwab_stream,Stream disconnected; retrying in 1.0s: Stream stale for 30.2s; reconnecting websocket.,live,live_session4_us_etf
+214148,2026-12-14 05:31:33.089222,INFO,schwab_stream,Connected to Schwab streamer websocket.,live,live_session4_us_etf
+214149,2026-12-14 05:31:33.261761,INFO,schwab_stream,"Account activity: type=SUBSCRIBED fields=[1,2,3,key,seq] data=str(len=0) parsed_updates=0",live,live_session4_us_etf
+214156,2026-12-14 05:36:10.909522,INFO,control,Live mode disarmed,live,live_session4_us_etf
+214157,2026-12-14 05:36:10.950959,INFO,service,Trading service stopped,live,live_session4_us_etf
+214174,2026-12-14 05:54:39.584675,INFO,portfolio,Schwab holds fractional shares: <REDACTED_UNMANAGED_HOLDING>,live,live_session4_us_etf
+214175,2026-12-14 05:54:40.126047,INFO,schwab_stream,Connected to Schwab streamer websocket.,live,live_session4_us_etf
+214176,2026-12-14 05:54:40.334879,INFO,schwab_stream,"Account activity: type=SUBSCRIBED fields=[1,2,3,key,seq] data=str(len=0) parsed_updates=0",live,live_session4_us_etf
+214177,2026-12-14 05:54:46.431390,INFO,strategy.us_etf_tilt_z_bottom_scout,strategy start id=us_etf_tilt_z_bottom_scout rule_version=us_etf_tilt_z_bottom_scout_v2 long=BITU short=SBIT cash=BOXX ref=IBIT mode=live,live,live_session4_us_etf
+214178,2026-12-14 05:54:46.457334,INFO,service,Docker Compose restarted the trading daemon; persisted runtime state was preserved.,live,live_session4_us_etf
+214179,2026-12-14 05:54:46.464990,INFO,service,"Trading service started (engine_backend=custom, strategy=us_etf_tilt_z_bottom_scout, symbols=['BITU', 'SBIT', 'BOXX', 'IBIT'])",live,live_session4_us_etf
+214180,2026-12-14 05:54:46.525068,INFO,market_data,Starting Schwab market data polling loop.,live,live_session4_us_etf
+214181,2026-12-14 05:54:48.107836,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session4_us_etf
+214182,2026-12-14 05:54:53.463112,INFO,protective_stop,Protective stop for BITU unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+214183,2026-12-14 05:54:53.484030,INFO,protective_stop,Protective stop for SBIT unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+214184,2026-12-14 05:54:53.504894,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214197,2026-12-14 13:21:19.619564,INFO,control,Live mode disarmed,live,live_session4_us_etf
+214198,2026-12-14 13:21:19.683890,INFO,service,Trading service stopped,live,live_session4_us_etf
+214203,2026-12-14 13:33:29.665186,INFO,service,Trading service stopped,live,live_session4_us_etf
+214220,2026-12-14 13:33:45.094815,INFO,service,Trading service stopped,live,live_session4_us_etf
+214221,2026-12-14 13:33:46.168351,INFO,portfolio,Schwab holds fractional shares: <REDACTED_UNMANAGED_HOLDING>,live,live_session4_us_etf
+214222,2026-12-14 13:33:47.325811,INFO,schwab_stream,Connected to Schwab streamer websocket.,live,live_session4_us_etf
+214223,2026-12-14 13:33:47.613265,INFO,schwab_stream,"Account activity: type=SUBSCRIBED fields=[1,2,3,key,seq] data=str(len=0) parsed_updates=0",live,live_session4_us_etf
+214224,2026-12-14 13:33:56.137749,INFO,strategy.us_etf_tilt_z_bottom_scout,strategy start id=us_etf_tilt_z_bottom_scout rule_version=us_etf_tilt_z_bottom_scout_v3 long_base=IBIT long=BITU short_base=BITI short=SBIT cash=BOXX ref=IBIT mode=live,live,live_session4_us_etf
+214225,2026-12-14 13:33:56.153221,INFO,service,Docker Compose restarted the trading daemon; persisted runtime state was preserved.,live,live_session4_us_etf
+214226,2026-12-14 13:33:56.163302,INFO,service,"Trading service started (engine_backend=custom, strategy=us_etf_tilt_z_bottom_scout, symbols=['IBIT', 'BITU', 'BITI', 'SBIT', 'BOXX'])",live,live_session4_us_etf
+214227,2026-12-14 13:33:56.246066,INFO,market_data,Starting Schwab market data polling loop.,live,live_session4_us_etf
+214228,2026-12-14 13:33:58.291000,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session4_us_etf
+214229,2026-12-14 13:34:05.366938,INFO,protective_stop,Protective stop for IBIT unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+214230,2026-12-14 13:34:05.375865,INFO,protective_stop,Protective stop for BITU unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+214231,2026-12-14 13:34:05.391112,INFO,protective_stop,Protective stop for BITI unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+214232,2026-12-14 13:34:05.404646,INFO,protective_stop,Protective stop for SBIT unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+214233,2026-12-14 13:34:05.487946,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214235,2026-12-14 14:45:02.880581,INFO,schwab_stream,"Account activity: type=OrderCreated fields=[1,2,3,key,seq] data_keys=[AccountNumber,BaseEvent,SchwabOrderID] order_id_last4=<REDACTED> parsed_updates=0",live,live_session4_us_etf
+214236,2026-12-14 14:45:02.887833,INFO,schwab_stream,"Account activity: type=OrderAccepted fields=[1,2,3,key,seq] data_keys=[AccountNumber,BaseEvent,SchwabOrderID] order_id_last4=<REDACTED> parsed_updates=0",live,live_session4_us_etf
+214237,2026-12-14 14:45:04.939991,INFO,schwab_stream,"Account activity: type=OrderFillCompleted fields=[1,2,3,key,seq] data_keys=[AccountNumber,BaseEvent,SchwabOrderID] order_id_last4=<REDACTED> parsed_updates=0",live,live_session4_us_etf
+214238,2026-12-14 14:45:05.530832,CRITICAL,portfolio,Live snapshot failed: <REDACTED_UNMANAGED_OPTION>: option multiplier is missing or invalid; retrying in 5s (consecutive_failures=1). Live execution is paused until a fresh snapshot loads; no restart is needed.,live,live_session4_us_etf
+214239,2026-12-14 14:45:05.566434,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214240,2026-12-14 14:45:11.589330,CRITICAL,portfolio,Live snapshot failed: <REDACTED_UNMANAGED_OPTION>: option multiplier is missing or invalid; retrying in 10s (consecutive_failures=2). Live execution is paused until a fresh snapshot loads; no restart is needed.,live,live_session4_us_etf
+214241,2026-12-14 14:45:22.880313,CRITICAL,portfolio,Live snapshot failed: <REDACTED_UNMANAGED_OPTION>: option multiplier is missing or invalid; retrying in 20s (consecutive_failures=3). Live execution is paused until a fresh snapshot loads; no restart is needed.,live,live_session4_us_etf
+214242,2026-12-14 14:45:43.468079,CRITICAL,portfolio,Live snapshot failed: <REDACTED_UNMANAGED_OPTION>: option multiplier is missing or invalid; retrying in 40s (consecutive_failures=4). Live execution is paused until a fresh snapshot loads; no restart is needed.,live,live_session4_us_etf
+214243,2026-12-14 14:46:00.113094,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214244,2026-12-14 14:46:24.242919,CRITICAL,portfolio,Live snapshot failed: <REDACTED_UNMANAGED_OPTION>: option multiplier is missing or invalid; retrying in 80s (consecutive_failures=5). Live execution is paused until a fresh snapshot loads; no restart is needed.,live,live_session4_us_etf
+214247,2026-12-14 14:46:53.282791,INFO,control,Live mode disarmed,live,live_session4_us_etf
+214248,2026-12-14 14:46:53.358814,INFO,service,Trading service stopped,live,live_session4_us_etf
+214268,2026-12-14 14:58:46.262006,CRITICAL,portfolio,Live startup snapshot failed: <REDACTED_UNMANAGED_OPTION>: option multiplier is missing or invalid,live,live_session4_us_etf
+214269,2026-12-14 14:58:46.328985,INFO,schwab_stream,Connected to Schwab streamer websocket.,live,live_session4_us_etf
+214270,2026-12-14 14:58:46.557832,INFO,schwab_stream,"Account activity: type=SUBSCRIBED fields=[1,2,3,key,seq] data=str(len=0) parsed_updates=0",live,live_session4_us_etf
+214271,2026-12-14 14:58:58.040277,INFO,service,Docker Compose restarted the trading daemon; persisted runtime state was preserved.,live,live_session4_us_etf
+214272,2026-12-14 14:58:58.050473,INFO,service,"Trading service started (engine_backend=custom, strategy=us_etf_tilt_z_bottom_scout, symbols=['IBIT', 'BITU', 'BITI', 'SBIT', 'BOXX'])",live,live_session4_us_etf
+214273,2026-12-14 14:58:58.119507,INFO,market_data,Starting Schwab market data polling loop.,live,live_session4_us_etf
+214274,2026-12-14 14:58:58.728966,CRITICAL,portfolio,Live snapshot failed: <REDACTED_UNMANAGED_OPTION>: option multiplier is missing or invalid; retrying in 5s (consecutive_failures=1). Live execution is paused until a fresh snapshot loads; no restart is needed.,live,live_session4_us_etf
+214275,2026-12-14 14:58:58.755967,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214276,2026-12-14 14:58:59.080509,WARNING,control,Live account snapshot failed before arming: <REDACTED_UNMANAGED_OPTION>: option multiplier is missing or invalid,live,live_session4_us_etf
+214277,2026-12-14 14:59:01.000609,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214278,2026-12-14 14:59:04.615921,CRITICAL,portfolio,Live snapshot failed: <REDACTED_UNMANAGED_OPTION>: option multiplier is missing or invalid; retrying in 10s (consecutive_failures=2). Live execution is paused until a fresh snapshot loads; no restart is needed.,live,live_session4_us_etf
+214279,2026-12-14 14:59:15.817391,CRITICAL,portfolio,Live snapshot failed: <REDACTED_UNMANAGED_OPTION>: option multiplier is missing or invalid; retrying in 20s (consecutive_failures=3). Live execution is paused until a fresh snapshot loads; no restart is needed.,live,live_session4_us_etf
+214280,2026-12-14 14:59:23.651806,WARNING,control,Live account snapshot failed before arming: <REDACTED_UNMANAGED_OPTION>: option multiplier is missing or invalid,live,live_session4_us_etf
+214281,2026-12-14 14:59:36.919402,CRITICAL,portfolio,Live snapshot failed: <REDACTED_UNMANAGED_OPTION>: option multiplier is missing or invalid; retrying in 40s (consecutive_failures=4). Live execution is paused until a fresh snapshot loads; no restart is needed.,live,live_session4_us_etf
+214282,2026-12-14 15:00:01.112841,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214284,2026-12-14 15:00:17.564087,CRITICAL,portfolio,Live snapshot failed: <REDACTED_UNMANAGED_OPTION>: option multiplier is missing or invalid; retrying in 80s (consecutive_failures=5). Live execution is paused until a fresh snapshot loads; no restart is needed.,live,live_session4_us_etf
+214285,2026-12-14 15:00:59.154740,WARNING,portfolio,Live execution still paused after 120s: waiting for a fresh account snapshot; strategy orders and protective stop changes wait with it.,live,live_session4_us_etf
+214286,2026-12-14 15:01:00.255068,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214287,2026-12-14 15:01:37.911213,CRITICAL,portfolio,Live snapshot failed: <REDACTED_UNMANAGED_OPTION>: option multiplier is missing or invalid; retrying in 160s (consecutive_failures=6). Live execution is paused until a fresh snapshot loads; no restart is needed.,live,live_session4_us_etf
+214288,2026-12-14 15:02:00.831209,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214289,2026-12-14 15:03:00.125988,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214290,2026-12-14 15:04:00.457708,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214291,2026-12-14 15:04:19.111269,CRITICAL,portfolio,Live snapshot failed: <REDACTED_UNMANAGED_OPTION>: option multiplier is missing or invalid; retrying in 300s (consecutive_failures=7). Live execution is paused until a fresh snapshot loads; no restart is needed.,live,live_session4_us_etf
+214292,2026-12-14 15:05:00.118795,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214293,2026-12-14 15:06:01.127061,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214294,2026-12-14 15:07:00.951209,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214295,2026-12-14 15:08:00.623543,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214296,2026-12-14 15:09:00.106637,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214297,2026-12-14 15:09:20.558435,CRITICAL,portfolio,Live snapshot failed: <REDACTED_UNMANAGED_OPTION>: option multiplier is missing or invalid; retrying in 300s (consecutive_failures=8). Live execution is paused until a fresh snapshot loads; no restart is needed.,live,live_session4_us_etf
+214298,2026-12-14 15:10:00.569388,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214299,2026-12-14 15:11:00.943528,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214300,2026-12-14 15:12:00.654980,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214301,2026-12-14 15:13:00.166562,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214302,2026-12-14 15:14:01.012482,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214303,2026-12-14 15:14:21.486085,CRITICAL,portfolio,Live snapshot failed: <REDACTED_UNMANAGED_OPTION>: option multiplier is missing or invalid; retrying in 300s (consecutive_failures=9). Live execution is paused until a fresh snapshot loads; no restart is needed.,live,live_session4_us_etf
+214304,2026-12-14 15:15:00.256366,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214305,2026-12-14 15:16:00.299274,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214306,2026-12-14 15:17:00.897024,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214307,2026-12-14 15:18:00.362074,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214308,2026-12-14 15:19:00.995423,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214309,2026-12-14 15:19:22.564117,CRITICAL,portfolio,Live snapshot failed: <REDACTED_UNMANAGED_OPTION>: option multiplier is missing or invalid; retrying in 300s (consecutive_failures=10). Live execution is paused until a fresh snapshot loads; no restart is needed.,live,live_session4_us_etf
+214310,2026-12-14 15:20:00.487453,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214311,2026-12-14 15:21:00.251605,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214312,2026-12-14 15:22:00.803646,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214313,2026-12-14 15:23:00.433817,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214314,2026-12-14 15:24:00.038528,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214315,2026-12-14 15:24:23.915925,CRITICAL,portfolio,Live snapshot failed: <REDACTED_UNMANAGED_OPTION>: option multiplier is missing or invalid; retrying in 300s (consecutive_failures=11). Live execution is paused until a fresh snapshot loads; no restart is needed.,live,live_session4_us_etf
+214316,2026-12-14 15:25:00.931141,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214317,2026-12-14 15:26:00.353836,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214318,2026-12-14 15:27:01.138400,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214319,2026-12-14 15:28:00.465495,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214320,2026-12-14 15:29:00.572775,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214321,2026-12-14 15:29:24.862250,CRITICAL,portfolio,Live snapshot failed: <REDACTED_UNMANAGED_OPTION>: option multiplier is missing or invalid; retrying in 300s (consecutive_failures=12). Live execution is paused until a fresh snapshot loads; no restart is needed.,live,live_session4_us_etf
+214322,2026-12-14 15:30:01.073843,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214323,2026-12-14 15:31:00.739206,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214324,2026-12-14 15:32:00.243008,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214325,2026-12-14 15:33:00.095804,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214326,2026-12-14 15:34:01.157943,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214327,2026-12-14 15:34:26.209096,CRITICAL,portfolio,Live snapshot failed: <REDACTED_UNMANAGED_OPTION>: option multiplier is missing or invalid; retrying in 300s (consecutive_failures=13). Live execution is paused until a fresh snapshot loads; no restart is needed.,live,live_session4_us_etf
+214328,2026-12-14 15:35:00.769981,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214329,2026-12-14 15:36:00.733019,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214330,2026-12-14 15:37:01.546551,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214331,2026-12-14 15:38:00.096326,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214332,2026-12-14 15:39:01.019755,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214333,2026-12-14 15:39:26.679589,CRITICAL,portfolio,Live snapshot failed: <REDACTED_UNMANAGED_OPTION>: option multiplier is missing or invalid; retrying in 300s (consecutive_failures=14). Live execution is paused until a fresh snapshot loads; no restart is needed.,live,live_session4_us_etf
+214334,2026-12-14 15:40:00.786111,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214335,2026-12-14 15:41:00.724419,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214336,2026-12-14 15:42:00.828792,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214337,2026-12-14 15:43:00.474938,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214338,2026-12-14 15:44:00.782325,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214339,2026-12-14 15:44:27.701958,CRITICAL,portfolio,Live snapshot failed: <REDACTED_UNMANAGED_OPTION>: option multiplier is missing or invalid; retrying in 300s (consecutive_failures=15). Live execution is paused until a fresh snapshot loads; no restart is needed.,live,live_session4_us_etf
+214340,2026-12-14 15:45:00.909546,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214341,2026-12-14 15:46:01.009169,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214342,2026-12-14 15:47:00.514097,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214343,2026-12-14 15:48:00.794129,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214344,2026-12-14 15:49:01.148558,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214345,2026-12-14 15:49:28.900088,CRITICAL,portfolio,Live snapshot failed: <REDACTED_UNMANAGED_OPTION>: option multiplier is missing or invalid; retrying in 300s (consecutive_failures=16). Live execution is paused until a fresh snapshot loads; no restart is needed.,live,live_session4_us_etf
+214346,2026-12-14 15:50:00.627100,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214347,2026-12-14 15:51:00.045006,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214348,2026-12-14 15:52:00.744021,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214349,2026-12-14 15:53:00.583089,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214350,2026-12-14 15:54:00.516290,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214351,2026-12-14 15:54:30.130825,CRITICAL,portfolio,Live snapshot failed: <REDACTED_UNMANAGED_OPTION>: option multiplier is missing or invalid; retrying in 300s (consecutive_failures=17). Live execution is paused until a fresh snapshot loads; no restart is needed.,live,live_session4_us_etf
+214352,2026-12-14 15:55:01.101517,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214353,2026-12-14 15:56:00.684896,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214354,2026-12-14 15:57:01.200689,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214355,2026-12-14 15:58:00.074694,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214356,2026-12-14 15:59:00.156146,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214357,2026-12-14 15:59:31.421168,CRITICAL,portfolio,Live snapshot failed: <REDACTED_UNMANAGED_OPTION>: option multiplier is missing or invalid; retrying in 300s (consecutive_failures=18). Live execution is paused until a fresh snapshot loads; no restart is needed.,live,live_session4_us_etf
+214358,2026-12-14 16:00:00.561241,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214360,2026-12-14 16:01:00.775060,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214361,2026-12-14 16:02:00.079397,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214362,2026-12-14 16:03:00.717334,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214363,2026-12-14 16:04:01.425018,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214364,2026-12-14 16:04:32.549763,CRITICAL,portfolio,Live snapshot failed: <REDACTED_UNMANAGED_OPTION>: option multiplier is missing or invalid; retrying in 300s (consecutive_failures=19). Live execution is paused until a fresh snapshot loads; no restart is needed.,live,live_session4_us_etf
+214365,2026-12-14 16:05:00.377091,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214366,2026-12-14 16:06:00.339356,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214367,2026-12-14 16:07:00.166499,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214368,2026-12-14 16:08:00.833062,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214369,2026-12-14 16:09:00.426077,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214370,2026-12-14 16:09:33.263911,CRITICAL,portfolio,Live snapshot failed: <REDACTED_UNMANAGED_OPTION>: option multiplier is missing or invalid; retrying in 300s (consecutive_failures=20). Live execution is paused until a fresh snapshot loads; no restart is needed.,live,live_session4_us_etf
+214371,2026-12-14 16:10:00.913979,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214372,2026-12-14 16:11:00.353585,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214373,2026-12-14 16:12:00.777566,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214374,2026-12-14 16:13:00.660563,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214375,2026-12-14 16:14:00.134317,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214376,2026-12-14 16:14:33.733031,CRITICAL,portfolio,Live snapshot failed: <REDACTED_UNMANAGED_OPTION>: option multiplier is missing or invalid; retrying in 300s (consecutive_failures=21). Live execution is paused until a fresh snapshot loads; no restart is needed.,live,live_session4_us_etf
+214377,2026-12-14 16:15:00.790122,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214378,2026-12-14 16:16:00.341323,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214379,2026-12-14 16:17:00.173856,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214387,2026-12-14 16:17:54.461147,INFO,service,Trading service stopped,live,live_session4_us_etf
+214402,2026-12-14 16:27:35.099471,INFO,portfolio,Schwab holds fractional shares: <REDACTED_UNMANAGED_HOLDING>,live,live_session4_us_etf
+214403,2026-12-14 16:27:35.117008,INFO,portfolio,Excluded covered-call holdings from tradable funds: <REDACTED_UNMANAGED_HOLDING>. Account equity keeps full broker valuation; strategy sizing and order risk exclude encumbered shares and covered short calls.,live,live_session4_us_etf
+214404,2026-12-14 16:27:35.523716,INFO,schwab_stream,Connected to Schwab streamer websocket.,live,live_session4_us_etf
+214405,2026-12-14 16:27:35.826847,INFO,schwab_stream,"Account activity: type=SUBSCRIBED fields=[1,2,3,key,seq] data=str(len=0) parsed_updates=0",live,live_session4_us_etf
+214407,2026-12-14 16:27:44.875704,INFO,strategy.us_etf_tilt_z_bottom_scout,strategy start id=us_etf_tilt_z_bottom_scout rule_version=us_etf_tilt_z_bottom_scout_v3 long_base=IBIT long=BITU short_base=BITI short=SBIT cash=BOXX ref=IBIT mode=live,live,live_session4_us_etf
+214408,2026-12-14 16:27:44.887917,INFO,service,Docker Compose restarted the trading daemon; persisted runtime state was preserved.,live,live_session4_us_etf
+214409,2026-12-14 16:27:44.894800,INFO,service,"Trading service started (engine_backend=custom, strategy=us_etf_tilt_z_bottom_scout, symbols=['IBIT', 'BITU', 'BITI', 'SBIT', 'BOXX'])",live,live_session4_us_etf
+214410,2026-12-14 16:27:44.952729,INFO,market_data,Starting Schwab market data polling loop.,live,live_session4_us_etf
+214413,2026-12-14 16:27:53.172009,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session4_us_etf
+214414,2026-12-14 16:27:53.903045,INFO,protective_stop,Protective stop for IBIT unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+214415,2026-12-14 16:27:53.910078,INFO,protective_stop,Protective stop for BITU unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+214416,2026-12-14 16:27:53.917246,INFO,protective_stop,Protective stop for BITI unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+214417,2026-12-14 16:27:53.924141,INFO,protective_stop,Protective stop for SBIT unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+214418,2026-12-14 16:27:53.979341,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214427,2026-12-14 17:45:53.157580,INFO,control,Live mode disarmed,live,live_session4_us_etf
+214428,2026-12-14 17:45:53.200539,INFO,service,Trading service stopped,live,live_session4_us_etf
+214443,2026-12-14 17:55:49.439846,INFO,portfolio,Schwab holds fractional shares: <REDACTED_UNMANAGED_HOLDING>,live,live_session4_us_etf
+214444,2026-12-14 17:55:49.463132,INFO,portfolio,Excluded covered-call holdings from tradable funds: <REDACTED_UNMANAGED_HOLDING>. Account equity keeps full broker valuation; strategy sizing and order risk exclude encumbered shares and covered short calls.,live,live_session4_us_etf
+214445,2026-12-14 17:55:50.560788,INFO,schwab_stream,Connected to Schwab streamer websocket.,live,live_session4_us_etf
+214446,2026-12-14 17:55:50.755384,INFO,schwab_stream,"Account activity: type=SUBSCRIBED fields=[1,2,3,key,seq] data=str(len=0) parsed_updates=0",live,live_session4_us_etf
+214447,2026-12-14 17:55:59.719909,INFO,strategy.us_etf_tilt_z_bottom_scout,strategy start id=us_etf_tilt_z_bottom_scout rule_version=us_etf_tilt_z_bottom_scout_v3 long_base=IBIT long=BITU short_base=BITI short=SBIT cash=BOXX ref=IBIT mode=live,live,live_session4_us_etf
+214448,2026-12-14 17:55:59.734599,INFO,service,Docker Compose restarted the trading daemon; persisted runtime state was preserved.,live,live_session4_us_etf
+214449,2026-12-14 17:55:59.742042,INFO,service,"Trading service started (engine_backend=custom, strategy=us_etf_tilt_z_bottom_scout, symbols=['IBIT', 'BITU', 'BITI', 'SBIT', 'BOXX'])",live,live_session4_us_etf
+214450,2026-12-14 17:55:59.808368,INFO,market_data,Starting Schwab market data polling loop.,live,live_session4_us_etf
+214453,2026-12-14 17:56:08.268724,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session4_us_etf
+214454,2026-12-14 17:56:10.272665,INFO,protective_stop,Protective stop for IBIT unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+214455,2026-12-14 17:56:10.283203,INFO,protective_stop,Protective stop for BITU unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+214456,2026-12-14 17:56:10.290017,INFO,protective_stop,Protective stop for BITI unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+214457,2026-12-14 17:56:10.296163,INFO,protective_stop,Protective stop for SBIT unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+214458,2026-12-14 17:56:10.323290,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214465,2026-12-14 21:05:05.596468,INFO,portfolio,Daily settlement recorded session_date=2026-12-14 equity=100241.42 settled_at=2026-12-14T21:05:05.563168+00:00,live,live_session4_us_etf
+214468,2026-12-14 21:06:31.213227,INFO,portfolio,Live account snapshot loaded after a 1.1s pause; live execution and protective stop changes follow the arming state again.,live,live_session4_us_etf
+214481,2026-12-15 05:51:14.561306,INFO,control,Live mode disarmed,live,live_session4_us_etf
+214482,2026-12-15 05:51:14.590144,INFO,service,Trading service stopped,live,live_session4_us_etf
+214503,2026-12-15 05:57:25.564965,INFO,service,Trading service stopped,live,live_session4_us_etf
+214504,2026-12-15 05:57:26.579333,INFO,portfolio,Schwab holds fractional shares: <REDACTED_UNMANAGED_HOLDING>,live,live_session4_us_etf
+214505,2026-12-15 05:57:26.597236,INFO,portfolio,Excluded covered-call holdings from tradable funds: <REDACTED_UNMANAGED_HOLDING>. Account equity keeps full broker valuation; strategy sizing and order risk exclude encumbered shares and covered short calls.,live,live_session4_us_etf
+214506,2026-12-15 05:57:27.073232,INFO,schwab_stream,Connected to Schwab streamer websocket.,live,live_session4_us_etf
+214507,2026-12-15 05:57:27.313519,INFO,schwab_stream,Reconnecting the Schwab stream: Shared Schwab stream subscription set changed.,live,live_session4_us_etf
+214508,2026-12-15 05:57:29.246487,INFO,schwab_stream,Connected to Schwab streamer websocket.,live,live_session4_us_etf
+214509,2026-12-15 05:57:29.499683,INFO,schwab_stream,"Account activity: type=SUBSCRIBED fields=[1,2,3,key,seq] data=str(len=0) parsed_updates=0",live,live_session4_us_etf
+214510,2026-12-15 05:57:36.578092,INFO,strategy.us_etf_tilt_z_bottom_scout,strategy start id=us_etf_tilt_z_bottom_scout rule_version=us_etf_tilt_z_bottom_scout_v3 long_base=IBIT long=BITU short_base=BITI short=SBIT cash=BOXX ref=IBIT mode=live,live,live_session4_us_etf
+214511,2026-12-15 05:57:36.591934,INFO,service,"The trading session runtime was stopped and started again inside the running trading daemon; the daemon process did not restart, and persisted runtime state was preserved.",live,live_session4_us_etf
+214512,2026-12-15 05:57:36.599385,INFO,service,"Trading service started (engine_backend=custom, strategy=us_etf_tilt_z_bottom_scout, symbols=['IBIT', 'BITU', 'BITI', 'SBIT', 'BOXX'])",live,live_session4_us_etf
+214513,2026-12-15 05:57:36.659097,INFO,market_data,Starting Schwab market data polling loop.,live,live_session4_us_etf
+214514,2026-12-15 05:57:37.615260,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session4_us_etf
+214523,2026-12-15 06:35:20.857384,INFO,control,Live mode disarmed,live,live_session4_us_etf
+214524,2026-12-15 06:35:20.899600,INFO,service,Trading service stopped,live,live_session4_us_etf
+214540,2026-12-15 06:51:15.971383,INFO,portfolio,Schwab holds fractional shares: <REDACTED_UNMANAGED_HOLDING>,live,live_session4_us_etf
+214541,2026-12-15 06:51:15.981156,INFO,portfolio,Excluded covered-call holdings from tradable funds: <REDACTED_UNMANAGED_HOLDING>. Account equity keeps full broker valuation; strategy sizing and order risk exclude encumbered shares and covered short calls.,live,live_session4_us_etf
+214542,2026-12-15 06:51:17.041756,INFO,schwab_stream,Connected to Schwab streamer websocket.,live,live_session4_us_etf
+214543,2026-12-15 06:51:17.214522,INFO,schwab_stream,"Account activity: type=SUBSCRIBED fields=[1,2,3,key,seq] data=str(len=0) parsed_updates=0",live,live_session4_us_etf
+214545,2026-12-15 06:51:27.305037,INFO,strategy.us_etf_tilt_z_bottom_scout,strategy start id=us_etf_tilt_z_bottom_scout rule_version=us_etf_tilt_z_bottom_scout_v3 long_base=IBIT long=BITU short_base=BITI short=SBIT cash=BOXX ref=IBIT mode=live,live,live_session4_us_etf
+214546,2026-12-15 06:51:27.329797,WARNING,service,Docker Compose restarted the trading daemon after a host reboot; persisted runtime state was preserved.,live,live_session4_us_etf
+214547,2026-12-15 06:51:27.585168,INFO,service,"Trading service started (engine_backend=custom, strategy=us_etf_tilt_z_bottom_scout, symbols=['IBIT', 'BITU', 'BITI', 'SBIT', 'BOXX'])",live,live_session4_us_etf
+214548,2026-12-15 06:51:27.628033,INFO,market_data,Starting Schwab market data polling loop.,live,live_session4_us_etf
+214549,2026-12-15 06:51:29.075652,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session4_us_etf
+214550,2026-12-15 06:51:35.598212,INFO,protective_stop,Protective stop for IBIT unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+214551,2026-12-15 06:51:35.600755,INFO,protective_stop,Protective stop for BITU unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+214552,2026-12-15 06:51:35.602973,INFO,protective_stop,Protective stop for BITI unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+214553,2026-12-15 06:51:35.605129,INFO,protective_stop,Protective stop for SBIT unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+214554,2026-12-15 06:51:35.613211,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214568,2026-12-15 13:52:35.178076,INFO,control,Live mode disarmed,live,live_session4_us_etf
+214569,2026-12-15 13:52:35.197608,INFO,service,Trading service stopped,live,live_session4_us_etf
+214585,2026-12-15 13:58:15.883363,INFO,portfolio,Schwab holds fractional shares: <REDACTED_UNMANAGED_HOLDING>,live,live_session4_us_etf
+214586,2026-12-15 13:58:15.894900,INFO,portfolio,Excluded covered-call holdings from tradable funds: <REDACTED_UNMANAGED_HOLDING>. Account equity keeps full broker valuation; strategy sizing and order risk exclude encumbered shares and covered short calls.,live,live_session4_us_etf
+214587,2026-12-15 13:58:17.077256,INFO,schwab_stream,Connected to Schwab streamer websocket.,live,live_session4_us_etf
+214588,2026-12-15 13:58:17.239691,INFO,schwab_stream,"Account activity: type=SUBSCRIBED fields=[1,2,3,key,seq] data=str(len=0) parsed_updates=0",live,live_session4_us_etf
+214589,2026-12-15 13:58:24.223882,INFO,strategy.us_etf_tilt_z_bottom_scout,strategy start id=us_etf_tilt_z_bottom_scout rule_version=us_etf_tilt_z_bottom_scout_v3 long_base=IBIT long=BITU short_base=BITI short=SBIT cash=BOXX ref=IBIT mode=live,live,live_session4_us_etf
+214590,2026-12-15 13:58:24.230331,WARNING,service,Docker Compose restarted the trading daemon after a host reboot; persisted runtime state was preserved.,live,live_session4_us_etf
+214591,2026-12-15 13:58:24.435653,INFO,service,"Trading service started (engine_backend=custom, strategy=us_etf_tilt_z_bottom_scout, symbols=['IBIT', 'BITU', 'BITI', 'SBIT', 'BOXX'])",live,live_session4_us_etf
+214592,2026-12-15 13:58:24.462617,INFO,market_data,Starting Schwab market data polling loop.,live,live_session4_us_etf
+214593,2026-12-15 13:58:26.047093,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session4_us_etf
+214594,2026-12-15 13:58:32.618273,INFO,protective_stop,Protective stop for IBIT unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+214595,2026-12-15 13:58:32.620659,INFO,protective_stop,Protective stop for BITU unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+214596,2026-12-15 13:58:32.622866,INFO,protective_stop,Protective stop for BITI unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+214597,2026-12-15 13:58:32.624811,INFO,protective_stop,Protective stop for SBIT unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+214598,2026-12-15 13:58:32.630723,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214608,2026-12-15 15:09:31.689302,INFO,control,Live mode disarmed,live,live_session4_us_etf
+214609,2026-12-15 15:09:31.699550,INFO,service,Trading service stopped,live,live_session4_us_etf
+214627,2026-12-15 15:15:47.924216,INFO,service,Trading service stopped,live,live_session4_us_etf
+214629,2026-12-15 15:15:48.682434,INFO,portfolio,Schwab holds fractional shares: <REDACTED_UNMANAGED_HOLDING>,live,live_session4_us_etf
+214630,2026-12-15 15:15:48.691435,INFO,portfolio,Excluded covered-call holdings from tradable funds: <REDACTED_UNMANAGED_HOLDING>. Account equity keeps full broker valuation; strategy sizing and order risk exclude encumbered shares and covered short calls.,live,live_session4_us_etf
+214631,2026-12-15 15:15:48.942308,INFO,schwab_stream,Connected to Schwab streamer websocket.,live,live_session4_us_etf
+214632,2026-12-15 15:15:49.149126,INFO,schwab_stream,"Account activity: type=SUBSCRIBED fields=[1,2,3,key,seq] data=str(len=0) parsed_updates=0",live,live_session4_us_etf
+214633,2026-12-15 15:15:57.224965,INFO,strategy.us_etf_tilt_z_bottom_scout,strategy start id=us_etf_tilt_z_bottom_scout rule_version=us_etf_tilt_z_bottom_scout_v3 long_base=IBIT long=BITU short_base=BITI short=SBIT cash=BOXX ref=IBIT mode=live,live,live_session4_us_etf
+214634,2026-12-15 15:15:57.234037,INFO,service,Docker Compose restarted the trading daemon; persisted runtime state was preserved.,live,live_session4_us_etf
+214635,2026-12-15 15:15:57.236995,INFO,service,"Trading service started (engine_backend=custom, strategy=us_etf_tilt_z_bottom_scout, symbols=['IBIT', 'BITU', 'BITI', 'SBIT', 'BOXX'])",live,live_session4_us_etf
+214636,2026-12-15 15:15:57.264645,INFO,market_data,Starting Schwab market data polling loop.,live,live_session4_us_etf
+214637,2026-12-15 15:15:58.677974,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session4_us_etf
+214638,2026-12-15 15:16:06.945839,INFO,protective_stop,Protective stop for IBIT unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+214639,2026-12-15 15:16:06.949118,INFO,protective_stop,Protective stop for BITU unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+214640,2026-12-15 15:16:06.951817,INFO,protective_stop,Protective stop for BITI unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+214641,2026-12-15 15:16:06.954547,INFO,protective_stop,Protective stop for SBIT unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+214642,2026-12-15 15:16:06.966838,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214643,2026-12-15 15:48:25.635066,WARNING,schwab_stream,Stale Schwab stream data detected; reason=last_message_stale threshold_seconds=15,live,live_session4_us_etf
+214644,2026-12-15 15:48:29.457749,WARNING,schwab_stream,Stream disconnected; retrying in 1.0s: sent 1011 (internal error) keepalive ping timeout; no close frame received,live,live_session4_us_etf
+214645,2026-12-15 15:48:33.424537,INFO,schwab_stream,Connected to Schwab streamer websocket.,live,live_session4_us_etf
+214646,2026-12-15 15:48:36.651388,INFO,schwab_stream,"Account activity: type=SUBSCRIBED fields=[1,2,3,key,seq] data=str(len=0) parsed_updates=0",live,live_session4_us_etf
+214654,2026-12-15 16:15:59.948056,INFO,control,Live mode disarmed,live,live_session4_us_etf
+214655,2026-12-15 16:15:59.965831,INFO,service,Trading service stopped,live,live_session4_us_etf
+214671,2026-12-15 16:20:59.337043,INFO,portfolio,Schwab holds fractional shares: <REDACTED_UNMANAGED_HOLDING>,live,live_session4_us_etf
+214672,2026-12-15 16:20:59.348116,INFO,portfolio,Excluded covered-call holdings from tradable funds: <REDACTED_UNMANAGED_HOLDING>. Account equity keeps full broker valuation; strategy sizing and order risk exclude encumbered shares and covered short calls.,live,live_session4_us_etf
+214673,2026-12-15 16:20:59.841956,INFO,schwab_stream,Connected to Schwab streamer websocket.,live,live_session4_us_etf
+214674,2026-12-15 16:21:00.068884,INFO,schwab_stream,"Account activity: type=SUBSCRIBED fields=[1,2,3,key,seq] data=str(len=0) parsed_updates=0",live,live_session4_us_etf
+214675,2026-12-15 16:21:07.610201,INFO,strategy.us_etf_tilt_z_bottom_scout,strategy start id=us_etf_tilt_z_bottom_scout rule_version=us_etf_tilt_z_bottom_scout_v3 long_base=IBIT long=BITU short_base=BITI short=SBIT cash=BOXX ref=IBIT mode=live,live,live_session4_us_etf
+214676,2026-12-15 16:21:07.618675,INFO,service,Docker Compose restarted the trading daemon; persisted runtime state was preserved.,live,live_session4_us_etf
+214677,2026-12-15 16:21:07.622147,INFO,service,"Trading service started (engine_backend=custom, strategy=us_etf_tilt_z_bottom_scout, symbols=['IBIT', 'BITU', 'BITI', 'SBIT', 'BOXX'])",live,live_session4_us_etf
+214678,2026-12-15 16:21:07.655789,INFO,market_data,Starting Schwab market data polling loop.,live,live_session4_us_etf
+214679,2026-12-15 16:21:09.053345,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session4_us_etf
+214680,2026-12-15 16:21:17.052499,INFO,protective_stop,Protective stop for IBIT unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+214681,2026-12-15 16:21:17.055256,INFO,protective_stop,Protective stop for BITU unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+214682,2026-12-15 16:21:17.057388,INFO,protective_stop,Protective stop for BITI unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+214683,2026-12-15 16:21:17.059665,INFO,protective_stop,Protective stop for SBIT unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+214684,2026-12-15 16:21:17.069093,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214692,2026-12-15 17:51:11.041668,INFO,control,Live mode disarmed,live,live_session4_us_etf
+214693,2026-12-15 17:51:11.056532,INFO,service,Trading service stopped,live,live_session4_us_etf
+214708,2026-12-15 17:55:41.904076,INFO,portfolio,Schwab holds fractional shares: <REDACTED_UNMANAGED_HOLDING>,live,live_session4_us_etf
+214709,2026-12-15 17:55:41.920090,INFO,portfolio,Excluded covered-call holdings from tradable funds: <REDACTED_UNMANAGED_HOLDING>. Account equity keeps full broker valuation; strategy sizing and order risk exclude encumbered shares and covered short calls.,live,live_session4_us_etf
+214710,2026-12-15 17:55:42.518824,INFO,schwab_stream,Connected to Schwab streamer websocket.,live,live_session4_us_etf
+214711,2026-12-15 17:55:42.740612,INFO,schwab_stream,"Account activity: type=SUBSCRIBED fields=[1,2,3,key,seq] data=str(len=0) parsed_updates=0",live,live_session4_us_etf
+214713,2026-12-15 17:55:51.954740,INFO,strategy.us_etf_tilt_z_bottom_scout,strategy start id=us_etf_tilt_z_bottom_scout rule_version=us_etf_tilt_z_bottom_scout_v3 long_base=IBIT long=BITU short_base=BITI short=SBIT cash=BOXX ref=IBIT mode=live,live,live_session4_us_etf
+214714,2026-12-15 17:55:51.959336,INFO,service,Docker Compose restarted the trading daemon; persisted runtime state was preserved.,live,live_session4_us_etf
+214715,2026-12-15 17:55:51.962147,INFO,service,"Trading service started (engine_backend=custom, strategy=us_etf_tilt_z_bottom_scout, symbols=['IBIT', 'BITU', 'BITI', 'SBIT', 'BOXX'])",live,live_session4_us_etf
+214716,2026-12-15 17:55:51.980631,INFO,market_data,Starting Schwab market data polling loop.,live,live_session4_us_etf
+214717,2026-12-15 17:55:53.323155,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session4_us_etf
+214718,2026-12-15 17:55:59.885510,INFO,protective_stop,Protective stop for IBIT unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+214719,2026-12-15 17:55:59.887635,INFO,protective_stop,Protective stop for BITU unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+214720,2026-12-15 17:55:59.889404,INFO,protective_stop,Protective stop for BITI unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+214721,2026-12-15 17:55:59.891266,INFO,protective_stop,Protective stop for SBIT unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+214722,2026-12-15 17:55:59.899283,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214730,2026-12-15 21:05:03.591182,INFO,portfolio,Daily settlement recorded session_date=2026-12-15 equity=100451.03 settled_at=2026-12-15T21:05:03.582714+00:00,live,live_session4_us_etf
+214732,2026-12-15 21:06:45.037618,INFO,portfolio,Live account snapshot loaded after a 14.9s pause; live execution and protective stop changes follow the arming state again.,live,live_session4_us_etf
+214738,2026-12-16 00:13:48.978073,CRITICAL,portfolio,Live snapshot failed: ; retrying in 5s (consecutive_failures=1). Live execution is paused until a fresh snapshot loads; no restart is needed.,live,live_session4_us_etf
+214739,2026-12-16 00:13:48.990588,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214740,2026-12-16 00:13:54.580465,INFO,portfolio,Live account snapshot loaded after a 5.6s pause; live execution and protective stop changes follow the arming state again.,live,live_session4_us_etf
+214741,2026-12-16 00:13:54.583481,INFO,portfolio,Live snapshot recovered after 1 failed attempt(s). Live execution follows the arming state again.,live,live_session4_us_etf
+214744,2026-12-16 02:05:16.028020,WARNING,schwab_stream,Stale Schwab stream data detected; reason=last_message_stale threshold_seconds=15,live,live_session4_us_etf
+214745,2026-12-16 02:05:28.380889,WARNING,schwab_stream,Stream disconnected; retrying in 1.0s: no close frame received or sent,live,live_session4_us_etf
+214746,2026-12-16 02:05:30.266626,INFO,schwab_stream,Connected to Schwab streamer websocket.,live,live_session4_us_etf
+214747,2026-12-16 02:05:30.481017,INFO,schwab_stream,"Account activity: type=SUBSCRIBED fields=[1,2,3,key,seq] data=str(len=0) parsed_updates=0",live,live_session4_us_etf
+214765,2026-12-16 11:30:58.515729,WARNING,schwab_stream,Stream disconnected; retrying in 1.0s: no close frame received or sent,live,live_session4_us_etf
+214766,2026-12-16 11:31:00.654759,INFO,schwab_stream,Connected to Schwab streamer websocket.,live,live_session4_us_etf
+214767,2026-12-16 11:31:00.921839,INFO,schwab_stream,"Account activity: type=SUBSCRIBED fields=[1,2,3,key,seq] data=str(len=0) parsed_updates=0",live,live_session4_us_etf
+214787,2026-12-16 16:59:34.211967,INFO,control,Live mode disarmed,live,live_session4_us_etf
+214788,2026-12-16 16:59:34.241273,INFO,service,Trading service stopped,live,live_session4_us_etf
+214804,2026-12-16 17:04:35.282475,INFO,portfolio,Schwab holds fractional shares: <REDACTED_UNMANAGED_HOLDING>,live,live_session4_us_etf
+214805,2026-12-16 17:04:35.292863,INFO,portfolio,Excluded covered-call holdings from tradable funds: <REDACTED_UNMANAGED_HOLDING>. Account equity keeps full broker valuation; strategy sizing and order risk exclude encumbered shares and covered short calls.,live,live_session4_us_etf
+214807,2026-12-16 17:04:36.373035,INFO,schwab_stream,Connected to Schwab streamer websocket.,live,live_session4_us_etf
+214808,2026-12-16 17:04:36.695807,INFO,schwab_stream,"Account activity: type=SUBSCRIBED fields=[1,2,3,key,seq] data=str(len=0) parsed_updates=0",live,live_session4_us_etf
+214809,2026-12-16 17:04:44.249586,INFO,strategy.us_etf_tilt_z_bottom_scout,strategy start id=us_etf_tilt_z_bottom_scout rule_version=us_etf_tilt_z_bottom_scout_v3 long_base=IBIT long=BITU short_base=BITI short=SBIT cash=BOXX ref=IBIT mode=live,live,live_session4_us_etf
+214810,2026-12-16 17:04:44.254085,INFO,service,Docker Compose restarted the trading daemon; persisted runtime state was preserved.,live,live_session4_us_etf
+214811,2026-12-16 17:04:44.256412,INFO,service,"Trading service started (engine_backend=custom, strategy=us_etf_tilt_z_bottom_scout, symbols=['IBIT', 'BITU', 'BITI', 'SBIT', 'BOXX'])",live,live_session4_us_etf
+214812,2026-12-16 17:04:44.276562,INFO,market_data,Starting Schwab market data polling loop.,live,live_session4_us_etf
+214813,2026-12-16 17:04:46.115688,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session4_us_etf
+214814,2026-12-16 17:04:52.777843,INFO,protective_stop,Protective stop for IBIT unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+214815,2026-12-16 17:04:52.779810,INFO,protective_stop,Protective stop for BITU unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+214816,2026-12-16 17:04:52.781583,INFO,protective_stop,Protective stop for BITI unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+214817,2026-12-16 17:04:52.783175,INFO,protective_stop,Protective stop for SBIT unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+214818,2026-12-16 17:04:52.790551,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214820,2026-12-16 18:56:50.850194,CRITICAL,portfolio,Live snapshot failed: ; retrying in 5s (consecutive_failures=1). Live execution is paused until a fresh snapshot loads; no restart is needed.,live,live_session4_us_etf
+214821,2026-12-16 18:56:50.871080,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214822,2026-12-16 18:56:56.704365,INFO,portfolio,Live account snapshot loaded after a 5.9s pause; live execution and protective stop changes follow the arming state again.,live,live_session4_us_etf
+214823,2026-12-16 18:56:56.707290,INFO,portfolio,Live snapshot recovered after 1 failed attempt(s). Live execution follows the arming state again.,live,live_session4_us_etf
+214830,2026-12-16 21:05:05.634419,INFO,portfolio,Daily settlement recorded session_date=2026-12-16 equity=100302.45 settled_at=2026-12-16T21:05:05.621036+00:00,live,live_session4_us_etf
+214839,2026-12-17 02:11:06.036222,WARNING,schwab_stream,Stream disconnected; retrying in 1.0s: no close frame received or sent,live,live_session4_us_etf
+214840,2026-12-17 02:11:08.160145,INFO,schwab_stream,Connected to Schwab streamer websocket.,live,live_session4_us_etf
+214841,2026-12-17 02:11:08.373528,INFO,schwab_stream,"Account activity: type=SUBSCRIBED fields=[1,2,3,key,seq] data=str(len=0) parsed_updates=0",live,live_session4_us_etf
+214860,2026-12-17 14:15:20.260436,INFO,control,Live mode disarmed,live,live_session4_us_etf
+214861,2026-12-17 14:15:20.286101,INFO,service,Trading service stopped,live,live_session4_us_etf
+214876,2026-12-17 14:20:06.279586,INFO,portfolio,Schwab holds fractional shares: <REDACTED_UNMANAGED_HOLDING>,live,live_session4_us_etf
+214877,2026-12-17 14:20:06.290719,INFO,portfolio,Excluded covered-call holdings from tradable funds: <REDACTED_UNMANAGED_HOLDING>. Account equity keeps full broker valuation; strategy sizing and order risk exclude encumbered shares and covered short calls.,live,live_session4_us_etf
+214879,2026-12-17 14:20:06.690559,INFO,schwab_stream,Connected to Schwab streamer websocket.,live,live_session4_us_etf
+214880,2026-12-17 14:20:06.858182,INFO,schwab_stream,"Account activity: type=SUBSCRIBED fields=[1,2,3,key,seq] data=str(len=0) parsed_updates=0",live,live_session4_us_etf
+214881,2026-12-17 14:20:14.343570,INFO,strategy.us_etf_tilt_z_bottom_scout,strategy start id=us_etf_tilt_z_bottom_scout rule_version=us_etf_tilt_z_bottom_scout_v3 long_base=IBIT long=BITU short_base=BITI short=SBIT cash=BOXX ref=IBIT mode=live,live,live_session4_us_etf
+214882,2026-12-17 14:20:14.351956,INFO,service,Docker Compose restarted the trading daemon; persisted runtime state was preserved.,live,live_session4_us_etf
+214883,2026-12-17 14:20:14.355895,INFO,service,"Trading service started (engine_backend=custom, strategy=us_etf_tilt_z_bottom_scout, symbols=['IBIT', 'BITU', 'BITI', 'SBIT', 'BOXX'])",live,live_session4_us_etf
+214884,2026-12-17 14:20:14.386500,INFO,market_data,Starting Schwab market data polling loop.,live,live_session4_us_etf
+214885,2026-12-17 14:20:15.802048,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session4_us_etf
+214886,2026-12-17 14:20:23.624369,INFO,protective_stop,Protective stop for IBIT unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+214887,2026-12-17 14:20:23.626151,INFO,protective_stop,Protective stop for BITU unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+214888,2026-12-17 14:20:23.628325,INFO,protective_stop,Protective stop for BITI unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+214889,2026-12-17 14:20:23.629931,INFO,protective_stop,Protective stop for SBIT unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+214890,2026-12-17 14:20:23.635769,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214893,2026-12-17 16:11:36.344195,INFO,schwab_stream,"Account activity: type=OrderCreated fields=[1,2,3,key,seq] data_keys=[AccountNumber,BaseEvent,SchwabOrderID] order_id_last4=<REDACTED> parsed_updates=0",live,live_session4_us_etf
+214894,2026-12-17 16:11:36.346318,INFO,schwab_stream,"Account activity: type=OrderAccepted fields=[1,2,3,key,seq] data_keys=[AccountNumber,BaseEvent,SchwabOrderID] order_id_last4=<REDACTED> parsed_updates=0",live,live_session4_us_etf
+214895,2026-12-17 16:11:37.369972,INFO,schwab_stream,"Account activity: type=OrderFillCompleted fields=[1,2,3,key,seq] data_keys=[AccountNumber,BaseEvent,SchwabOrderID] order_id_last4=<REDACTED> parsed_updates=0",live,live_session4_us_etf
+214896,2026-12-17 16:12:05.078878,INFO,schwab_stream,"Account activity: type=OrderCreated fields=[1,2,3,key,seq] data_keys=[AccountNumber,BaseEvent,SchwabOrderID] order_id_last4=<REDACTED> parsed_updates=0",live,live_session4_us_etf
+214897,2026-12-17 16:12:05.081128,INFO,schwab_stream,"Account activity: type=OrderAccepted fields=[1,2,3,key,seq] data_keys=[AccountNumber,BaseEvent,SchwabOrderID] order_id_last4=<REDACTED> parsed_updates=0",live,live_session4_us_etf
+214898,2026-12-17 16:12:05.083349,INFO,schwab_stream,"Account activity: type=OrderFillCompleted fields=[1,2,3,key,seq] data_keys=[AccountNumber,BaseEvent,SchwabOrderID] order_id_last4=<REDACTED> parsed_updates=0",live,live_session4_us_etf
+214899,2026-12-17 16:50:47.192478,INFO,schwab_stream,"Account activity: type=OrderCreated fields=[1,2,3,key,seq] data_keys=[AccountNumber,BaseEvent,SchwabOrderID] order_id_last4=<REDACTED> parsed_updates=0",live,live_session4_us_etf
+214900,2026-12-17 16:50:47.193986,INFO,schwab_stream,"Account activity: type=OrderAccepted fields=[1,2,3,key,seq] data_keys=[AccountNumber,BaseEvent,SchwabOrderID] order_id_last4=<REDACTED> parsed_updates=0",live,live_session4_us_etf
+214901,2026-12-17 16:50:47.195504,INFO,schwab_stream,"Account activity: type=OrderFillCompleted fields=[1,2,3,key,seq] data_keys=[AccountNumber,BaseEvent,SchwabOrderID] order_id_last4=<REDACTED> parsed_updates=0",live,live_session4_us_etf
+214902,2026-12-17 16:50:47.197185,INFO,schwab_stream,"Account activity: type=OrderCreated fields=[1,2,3,key,seq] data_keys=[AccountNumber,BaseEvent,SchwabOrderID] order_id_last4=<REDACTED> parsed_updates=0",live,live_session4_us_etf
+214903,2026-12-17 16:50:47.198925,INFO,schwab_stream,"Account activity: type=OrderAccepted fields=[1,2,3,key,seq] data_keys=[AccountNumber,BaseEvent,SchwabOrderID] order_id_last4=<REDACTED> parsed_updates=0",live,live_session4_us_etf
+214904,2026-12-17 16:50:47.200511,INFO,schwab_stream,"Account activity: type=OrderFillCompleted fields=[1,2,3,key,seq] data_keys=[AccountNumber,BaseEvent,SchwabOrderID] order_id_last4=<REDACTED> parsed_updates=0",live,live_session4_us_etf
+214906,2026-12-17 16:50:47.228313,INFO,strategy.us_etf_tilt_z_bottom_scout,order update symbol=IBIT side=BUY status=SUBMITTED filled=0 avg_px=0,live,live_session4_us_etf
+214907,2026-12-17 16:50:47.302497,INFO,strategy.us_etf_tilt_z_bottom_scout,order update symbol=BOXX side=BUY status=SUBMITTED filled=0 avg_px=0,live,live_session4_us_etf
+214909,2026-12-17 16:50:48.074257,WARNING,portfolio,"Deferred live snapshot position changes while matching orders remain unresolved; symbols=BOXX,IBIT",live,live_session4_us_etf
+214910,2026-12-17 16:50:48.081528,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214911,2026-12-17 16:50:52.567037,INFO,strategy.us_etf_tilt_z_bottom_scout,order update symbol=BOXX side=BUY status=FILLED filled=35.9319 avg_px=119.44,live,live_session4_us_etf
+214912,2026-12-17 16:50:52.638095,INFO,strategy.us_etf_tilt_z_bottom_scout,order update symbol=IBIT side=BUY status=FILLED filled=19.6349 avg_px=25.8499,live,live_session4_us_etf
+214913,2026-12-17 16:50:54.201218,INFO,portfolio,Live account snapshot loaded after a 6.1s pause; live execution and protective stop changes follow the arming state again.,live,live_session4_us_etf
+214914,2026-12-17 16:50:59.759975,INFO,portfolio,"Live account balances lag the reconciled fills: the broker shows cash $9,665.29 and buying power <REDACTED>; its positions equal the platform's, so the snapshot loads cash $9,665.29 and buying power <REDACTED>, adding the fills the broker's account values do not count yet.",live,live_session4_us_etf
+214915,2026-12-17 16:51:02.158855,INFO,strategy.us_etf_tilt_z_bottom_scout,order update symbol=IBIT side=BUY status=SUBMITTED filled=0 avg_px=0,live,live_session4_us_etf
+214916,2026-12-17 16:51:02.163096,WARNING,sliced_orders,Sliced order s4_live_grp_0002 (BUY BOXX) held its next child: INSUFFICIENT_CASH: Skipped BOXX; reason=cash 63.41 buys fewer shares than the child minimum; it is planned again at the next reassessment,live,live_session4_us_etf
+214917,2026-12-17 16:51:02.839038,INFO,schwab_stream,"Account activity: type=OrderCreated fields=[1,2,3,key,seq] data_keys=[AccountNumber,BaseEvent,SchwabOrderID] order_id_last4=<REDACTED> parsed_updates=0",live,live_session4_us_etf
+214918,2026-12-17 16:51:02.840841,INFO,schwab_stream,"Account activity: type=OrderAccepted fields=[1,2,3,key,seq] data_keys=[AccountNumber,BaseEvent,SchwabOrderID] order_id_last4=<REDACTED> parsed_updates=0",live,live_session4_us_etf
+214919,2026-12-17 16:51:02.842337,INFO,schwab_stream,"Account activity: type=OrderFillCompleted fields=[1,2,3,key,seq] data_keys=[AccountNumber,BaseEvent,SchwabOrderID] order_id_last4=<REDACTED> parsed_updates=0",live,live_session4_us_etf
+214920,2026-12-17 16:51:03.588769,INFO,strategy.us_etf_tilt_z_bottom_scout,order update symbol=IBIT side=BUY status=FILLED filled=187.9064 avg_px=25.8604,live,live_session4_us_etf
+214924,2026-12-17 16:51:18.188627,INFO,schwab_stream,"Account activity: type=OrderCreated fields=[1,2,3,key,seq] data_keys=[AccountNumber,BaseEvent,SchwabOrderID] order_id_last4=<REDACTED> parsed_updates=0",live,live_session4_us_etf
+214925,2026-12-17 16:51:18.190284,INFO,schwab_stream,"Account activity: type=OrderAccepted fields=[1,2,3,key,seq] data_keys=[AccountNumber,BaseEvent,SchwabOrderID] order_id_last4=<REDACTED> parsed_updates=0",live,live_session4_us_etf
+214926,2026-12-17 16:51:18.191858,INFO,schwab_stream,"Account activity: type=OrderFillCompleted fields=[1,2,3,key,seq] data_keys=[AccountNumber,BaseEvent,SchwabOrderID] order_id_last4=<REDACTED> parsed_updates=0",live,live_session4_us_etf
+214927,2026-12-17 16:51:18.405287,INFO,strategy.us_etf_tilt_z_bottom_scout,order update symbol=IBIT side=BUY status=SUBMITTED filled=0 avg_px=0,live,live_session4_us_etf
+214928,2026-12-17 16:51:18.471481,INFO,strategy.us_etf_tilt_z_bottom_scout,order update symbol=BOXX side=BUY status=SUBMITTED filled=0 avg_px=0,live,live_session4_us_etf
+214929,2026-12-17 16:51:19.238723,INFO,schwab_stream,"Account activity: type=OrderCreated fields=[1,2,3,key,seq] data_keys=[AccountNumber,BaseEvent,SchwabOrderID] order_id_last4=<REDACTED> parsed_updates=0",live,live_session4_us_etf
+214930,2026-12-17 16:51:19.240116,INFO,schwab_stream,"Account activity: type=OrderAccepted fields=[1,2,3,key,seq] data_keys=[AccountNumber,BaseEvent,SchwabOrderID] order_id_last4=<REDACTED> parsed_updates=0",live,live_session4_us_etf
+214931,2026-12-17 16:51:19.241663,INFO,schwab_stream,"Account activity: type=OrderFillCompleted fields=[1,2,3,key,seq] data_keys=[AccountNumber,BaseEvent,SchwabOrderID] order_id_last4=<REDACTED> parsed_updates=0",live,live_session4_us_etf
+214932,2026-12-17 16:51:19.680258,INFO,strategy.us_etf_tilt_z_bottom_scout,order update symbol=IBIT side=BUY status=FILLED filled=181.4269 avg_px=25.8699,live,live_session4_us_etf
+214933,2026-12-17 16:51:22.044087,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214938,2026-12-17 16:51:25.874394,INFO,strategy.us_etf_tilt_z_bottom_scout,order update symbol=BOXX side=BUY status=FILLED filled=0.785398 avg_px=119.44,live,live_session4_us_etf
+214940,2026-12-17 16:51:26.310182,INFO,portfolio,Live account snapshot loaded after a 4.3s pause; live execution and protective stop changes follow the arming state again.,live,live_session4_us_etf
+214941,2026-12-17 16:51:32.948599,INFO,sliced_orders,"Sliced buy of IBIT completed: 388.9682 of 388.9682 shares in 3 orders at an average 25.8643, cap 26.12. every share executed",live,live_session4_us_etf
+214942,2026-12-17 16:51:32.956511,INFO,sliced_orders,"Sliced buy of BOXX completed: 36.7173 of 36.7173 shares in 2 orders at an average 119.4400, cap 119.63. every share executed",live,live_session4_us_etf
+214944,2026-12-17 16:51:42.188237,INFO,strategy.us_etf_tilt_z_bottom_scout,order update symbol=IBIT side=SELL status=SUBMITTED filled=0 avg_px=0,live,live_session4_us_etf
+214945,2026-12-17 16:51:42.797027,INFO,schwab_stream,"Account activity: type=OrderCreated fields=[1,2,3,key,seq] data_keys=[AccountNumber,BaseEvent,SchwabOrderID] order_id_last4=<REDACTED> parsed_updates=0",live,live_session4_us_etf
+214946,2026-12-17 16:51:42.798768,INFO,schwab_stream,"Account activity: type=OrderAccepted fields=[1,2,3,key,seq] data_keys=[AccountNumber,BaseEvent,SchwabOrderID] order_id_last4=<REDACTED> parsed_updates=0",live,live_session4_us_etf
+214947,2026-12-17 16:52:00.305961,INFO,portfolio,"Live account balances lag the reconciled fills: the broker shows cash $18.66 and buying power <REDACTED>; its positions equal the platform's, so the snapshot loads cash $18.66 and buying power <REDACTED>, adding the fills the broker's account values do not count yet.",live,live_session4_us_etf
+214948,2026-12-17 16:53:07.220700,INFO,portfolio,"Live account balances lag the reconciled fills: the broker shows cash $18.66 and buying power <REDACTED>; its positions equal the platform's, so the snapshot loads cash $18.66 and buying power <REDACTED>, adding the fills the broker's account values do not count yet.",live,live_session4_us_etf
+214949,2026-12-17 16:54:09.299602,INFO,portfolio,"Live account balances lag the reconciled fills: the broker shows cash $18.66 and buying power <REDACTED>; its positions equal the platform's, so the snapshot loads cash $18.66 and buying power <REDACTED>, adding the fills the broker's account values do not count yet.",live,live_session4_us_etf
+214950,2026-12-17 16:55:10.840533,INFO,portfolio,"Live account balances lag the reconciled fills: the broker shows cash $18.66 and buying power <REDACTED>; its positions equal the platform's, so the snapshot loads cash $18.66 and buying power <REDACTED>, adding the fills the broker's account values do not count yet.",live,live_session4_us_etf
+214954,2026-12-17 17:15:36.436698,INFO,control,Live mode disarmed,live,live_session4_us_etf
+214955,2026-12-17 17:15:36.453550,INFO,service,Trading service stopped,live,live_session4_us_etf
+214975,2026-12-17 17:19:32.689749,INFO,portfolio,Schwab holds fractional shares: <REDACTED_UNMANAGED_HOLDING>,live,live_session4_us_etf
+214976,2026-12-17 17:19:33.568602,INFO,schwab_stream,Connected to Schwab streamer websocket.,live,live_session4_us_etf
+214977,2026-12-17 17:19:33.738190,INFO,schwab_stream,"Account activity: type=SUBSCRIBED fields=[1,2,3,key,seq] data=str(len=0) parsed_updates=0",live,live_session4_us_etf
+214979,2026-12-17 17:19:42.260210,INFO,strategy.us_etf_tilt_z_bottom_scout,strategy start id=us_etf_tilt_z_bottom_scout rule_version=us_etf_tilt_z_bottom_scout_v3 long_base=IBIT long=BITU short_base=BITI short=SBIT cash=BOXX ref=IBIT mode=live,live,live_session4_us_etf
+214980,2026-12-17 17:19:42.264342,WARNING,service,The trading daemon restarted without a recorded graceful shutdown; persisted runtime state was preserved.,live,live_session4_us_etf
+214981,2026-12-17 17:19:42.875867,INFO,service,"Trading service started (engine_backend=custom, strategy=us_etf_tilt_z_bottom_scout, symbols=['IBIT', 'BITU', 'BITI', 'SBIT', 'BOXX'])",live,live_session4_us_etf
+214982,2026-12-17 17:19:42.894906,INFO,market_data,Starting Schwab market data polling loop.,live,live_session4_us_etf
+214983,2026-12-17 17:19:45.917605,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session4_us_etf
+214984,2026-12-17 17:19:52.377977,INFO,protective_stop,Protective stop for BITI unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+214985,2026-12-17 17:19:52.387242,INFO,protective_stop,Protective stop for SBIT unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+214986,2026-12-17 17:19:52.424861,INFO,protective_stop,Protective stop for BITU unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+214987,2026-12-17 17:19:52.457549,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+214994,2026-12-17 17:53:00.953730,INFO,control,Live mode disarmed,live,live_session4_us_etf
+214995,2026-12-17 17:53:00.982988,INFO,service,Trading service stopped,live,live_session4_us_etf
+215003,2026-12-17 17:57:23.175134,INFO,portfolio,Schwab holds fractional shares: <REDACTED_UNMANAGED_HOLDING>,live,live_session4_us_etf
+215004,2026-12-17 17:57:23.568827,INFO,schwab_stream,Connected to Schwab streamer websocket.,live,live_session4_us_etf
+215005,2026-12-17 17:57:23.796978,INFO,schwab_stream,"Account activity: type=SUBSCRIBED fields=[1,2,3,key,seq] data=str(len=0) parsed_updates=0",live,live_session4_us_etf
+215006,2026-12-17 17:57:30.091665,INFO,strategy.us_etf_tilt_z_bottom_scout,strategy start id=us_etf_tilt_z_bottom_scout rule_version=us_etf_tilt_z_bottom_scout_v3 long_base=IBIT long=BITU short_base=BITI short=SBIT cash=BOXX ref=IBIT mode=live,live,live_session4_us_etf
+215007,2026-12-17 17:57:30.096393,INFO,service,Docker Compose restarted the trading daemon; persisted runtime state was preserved.,live,live_session4_us_etf
+215008,2026-12-17 17:57:30.098970,INFO,service,"Trading service started (engine_backend=custom, strategy=us_etf_tilt_z_bottom_scout, symbols=['IBIT', 'BITU', 'BITI', 'SBIT', 'BOXX'])",live,live_session4_us_etf
+215009,2026-12-17 17:57:30.123997,INFO,market_data,Starting Schwab market data polling loop.,live,live_session4_us_etf
+215010,2026-12-17 17:57:33.077065,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session4_us_etf
+215016,2026-12-17 17:57:41.690400,INFO,protective_stop,Protective stop for BITI unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+215017,2026-12-17 17:57:41.692374,INFO,protective_stop,Protective stop for SBIT unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+215018,2026-12-17 17:57:41.693975,INFO,protective_stop,Protective stop for BITU unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+215019,2026-12-17 17:57:41.701434,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+215032,2026-12-17 18:16:48.297828,INFO,control,Live mode disarmed,live,live_session4_us_etf
+215033,2026-12-17 18:16:48.313589,INFO,service,Trading service stopped,live,live_session4_us_etf
+215034,2026-12-17 18:19:44.056342,INFO,service,Trading service stopped,live,live_session4_us_etf
+215052,2026-12-17 18:21:05.267363,INFO,portfolio,Schwab holds fractional shares: <REDACTED_UNMANAGED_HOLDING>,live,live_session4_us_etf
+215053,2026-12-17 18:21:06.060516,INFO,schwab_stream,Connected to Schwab streamer websocket.,live,live_session4_us_etf
+215054,2026-12-17 18:21:06.240000,INFO,schwab_stream,"Account activity: type=SUBSCRIBED fields=[1,2,3,key,seq] data=str(len=0) parsed_updates=0",live,live_session4_us_etf
+215055,2026-12-17 18:21:12.573282,INFO,strategy.us_etf_tilt_z_bottom_scout,strategy start id=us_etf_tilt_z_bottom_scout rule_version=us_etf_tilt_z_bottom_scout_v3 long_base=IBIT long=BITU short_base=BITI short=SBIT cash=BOXX ref=IBIT mode=live,live,live_session4_us_etf
+215056,2026-12-17 18:21:12.578052,INFO,service,Docker Compose restarted the trading daemon; persisted runtime state was preserved.,live,live_session4_us_etf
+215057,2026-12-17 18:21:12.580817,INFO,service,"Trading service started (engine_backend=custom, strategy=us_etf_tilt_z_bottom_scout, symbols=['IBIT', 'BITU', 'BITI', 'SBIT', 'BOXX'])",live,live_session4_us_etf
+215058,2026-12-17 18:21:12.606036,INFO,market_data,Starting Schwab market data polling loop.,live,live_session4_us_etf
+215059,2026-12-17 18:21:15.408905,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session4_us_etf
+215060,2026-12-17 18:21:22.308199,INFO,protective_stop,Protective stop for BITI unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+215061,2026-12-17 18:21:22.311398,INFO,protective_stop,Protective stop for SBIT unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+215062,2026-12-17 18:21:22.313250,INFO,protective_stop,Protective stop for BITU unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+215063,2026-12-17 18:21:22.322693,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+215067,2026-12-17 19:28:28.737707,INFO,control,Live mode disarmed,live,live_session4_us_etf
+215068,2026-12-17 19:28:28.751167,INFO,service,Trading service stopped,live,live_session4_us_etf
+215073,2026-12-17 19:31:06.771142,INFO,service,Trading service stopped,live,live_session4_us_etf
+215077,2026-12-17 19:33:15.145671,INFO,service,Trading service stopped,live,live_session4_us_etf
+215079,2026-12-17 19:33:15.826163,INFO,portfolio,Schwab holds fractional shares: <REDACTED_UNMANAGED_HOLDING>,live,live_session4_us_etf
+215081,2026-12-17 19:33:16.744247,INFO,schwab_stream,Connected to Schwab streamer websocket.,live,live_session4_us_etf
+215082,2026-12-17 19:33:17.090073,INFO,schwab_stream,"Account activity: type=SUBSCRIBED fields=[1,2,3,key,seq] data=str(len=0) parsed_updates=0",live,live_session4_us_etf
+215083,2026-12-17 19:33:22.748815,INFO,strategy.us_etf_tilt_z_bottom_scout,strategy start id=us_etf_tilt_z_bottom_scout rule_version=us_etf_tilt_z_bottom_scout_v3 long_base=IBIT long=BITU short_base=BITI short=SBIT cash=BOXX ref=IBIT mode=live,live,live_session4_us_etf
+215084,2026-12-17 19:33:22.753497,INFO,service,Docker Compose restarted the trading daemon; persisted runtime state was preserved.,live,live_session4_us_etf
+215085,2026-12-17 19:33:22.755668,INFO,service,"Trading service started (engine_backend=custom, strategy=us_etf_tilt_z_bottom_scout, symbols=['IBIT', 'BITU', 'BITI', 'SBIT', 'BOXX'])",live,live_session4_us_etf
+215086,2026-12-17 19:33:22.777557,INFO,market_data,Starting Schwab market data polling loop.,live,live_session4_us_etf
+215098,2026-12-17 19:33:39.387942,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+215099,2026-12-17 19:33:39.602321,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session4_us_etf
+215102,2026-12-17 19:46:44.938626,INFO,control,Live mode disarmed,live,live_session4_us_etf
+215103,2026-12-17 19:46:44.951488,INFO,service,Trading service stopped,live,live_session4_us_etf
+215108,2026-12-17 19:49:27.619008,INFO,service,Trading service stopped,live,live_session4_us_etf
+215112,2026-12-17 19:51:04.854307,INFO,service,Trading service stopped,live,live_session4_us_etf
+215114,2026-12-17 19:51:05.662029,INFO,portfolio,Schwab holds fractional shares: <REDACTED_UNMANAGED_HOLDING>,live,live_session4_us_etf
+215115,2026-12-17 19:51:06.140578,INFO,schwab_stream,Connected to Schwab streamer websocket.,live,live_session4_us_etf
+215116,2026-12-17 19:51:06.456126,INFO,schwab_stream,"Account activity: type=SUBSCRIBED fields=[1,2,3,key,seq] data=str(len=0) parsed_updates=0",live,live_session4_us_etf
+215117,2026-12-17 19:51:12.916948,INFO,strategy.us_etf_tilt_z_bottom_scout,strategy start id=us_etf_tilt_z_bottom_scout rule_version=us_etf_tilt_z_bottom_scout_v3 long_base=IBIT long=BITU short_base=BITI short=SBIT cash=BOXX ref=IBIT mode=live,live,live_session4_us_etf
+215118,2026-12-17 19:51:12.920920,INFO,service,Docker Compose restarted the trading daemon; persisted runtime state was preserved.,live,live_session4_us_etf
+215119,2026-12-17 19:51:12.922920,INFO,service,"Trading service started (engine_backend=custom, strategy=us_etf_tilt_z_bottom_scout, symbols=['IBIT', 'BITU', 'BITI', 'SBIT', 'BOXX'])",live,live_session4_us_etf
+215120,2026-12-17 19:51:12.944363,INFO,market_data,Starting Schwab market data polling loop.,live,live_session4_us_etf
+215131,2026-12-17 19:51:26.785307,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session4_us_etf
+215132,2026-12-17 19:51:27.357091,INFO,protective_stop,Protective stop for BITI unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+215133,2026-12-17 19:51:27.360238,INFO,protective_stop,Protective stop for SBIT unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+215134,2026-12-17 19:51:27.361743,INFO,protective_stop,Protective stop for BITU unchanged: a strategy cancel waits until execution is allowed,live,live_session4_us_etf
+215135,2026-12-17 19:51:27.369166,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+215144,2026-12-17 20:46:43.732823,INFO,control,Live mode disarmed,live,live_session4_us_etf
+215145,2026-12-17 20:46:43.741755,INFO,service,Trading service stopped,live,live_session4_us_etf
+215160,2026-12-17 20:51:46.246381,INFO,portfolio,Schwab holds fractional shares: <REDACTED_UNMANAGED_HOLDING>,live,live_session4_us_etf
+215162,2026-12-17 20:51:46.996940,INFO,schwab_stream,Connected to Schwab streamer websocket.,live,live_session4_us_etf
+215163,2026-12-17 20:51:47.217620,INFO,schwab_stream,"Account activity: type=SUBSCRIBED fields=[1,2,3,key,seq] data=str(len=0) parsed_updates=0",live,live_session4_us_etf
+215164,2026-12-17 20:51:54.938699,INFO,strategy.us_etf_tilt_z_bottom_scout,strategy start id=us_etf_tilt_z_bottom_scout rule_version=us_etf_tilt_z_bottom_scout_v3 long_base=IBIT long=BITU short_base=BITI short=SBIT cash=BOXX ref=IBIT mode=live,live,live_session4_us_etf
+215165,2026-12-17 20:51:54.942738,INFO,service,Docker Compose restarted the trading daemon; persisted runtime state was preserved.,live,live_session4_us_etf
+215166,2026-12-17 20:51:54.944735,INFO,service,"Trading service started (engine_backend=custom, strategy=us_etf_tilt_z_bottom_scout, symbols=['IBIT', 'BITU', 'BITI', 'SBIT', 'BOXX'])",live,live_session4_us_etf
+215167,2026-12-17 20:51:54.965577,INFO,market_data,Starting Schwab market data polling loop.,live,live_session4_us_etf
+215168,2026-12-17 20:51:57.711433,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session4_us_etf
+215169,2026-12-17 20:52:03.826687,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+215174,2026-12-17 21:05:03.618840,INFO,portfolio,Daily settlement recorded session_date=2026-12-17 equity=100640.67 settled_at=2026-12-17T21:05:03.607888+00:00,live,live_session4_us_etf
+215175,2026-12-17 21:06:35.913367,INFO,portfolio,Live account snapshot loaded after a 7.4s pause; live execution and protective stop changes follow the arming state again.,live,live_session4_us_etf
+215180,2026-12-17 22:15:44.319981,INFO,control,Live mode disarmed,live,live_session4_us_etf
+215181,2026-12-17 22:15:44.335996,INFO,service,Trading service stopped,live,live_session4_us_etf
+215190,2026-12-17 22:25:12.086714,INFO,portfolio,Schwab holds fractional shares: <REDACTED_UNMANAGED_HOLDING>,live,live_session4_us_etf
+215191,2026-12-17 22:25:12.598726,INFO,schwab_stream,Connected to Schwab streamer websocket.,live,live_session4_us_etf
+215192,2026-12-17 22:25:12.846653,INFO,schwab_stream,"Account activity: type=SUBSCRIBED fields=[1,2,3,key,seq] data=str(len=0) parsed_updates=0",live,live_session4_us_etf
+215193,2026-12-17 22:25:25.931083,INFO,strategy.us_etf_tilt_z_bottom_scout,strategy start id=us_etf_tilt_z_bottom_scout rule_version=us_etf_tilt_z_bottom_scout_v3 long_base=IBIT long=BITU short_base=BITI short=SBIT cash=BOXX ref=IBIT mode=live,live,live_session4_us_etf
+215194,2026-12-17 22:25:25.935200,INFO,service,Docker Compose restarted the trading daemon; persisted runtime state was preserved.,live,live_session4_us_etf
+215195,2026-12-17 22:25:25.937371,INFO,service,"Trading service started (engine_backend=custom, strategy=us_etf_tilt_z_bottom_scout, symbols=['IBIT', 'BITU', 'BITI', 'SBIT', 'BOXX'])",live,live_session4_us_etf
+215196,2026-12-17 22:25:25.957138,INFO,market_data,Starting Schwab market data polling loop.,live,live_session4_us_etf
+215205,2026-12-17 22:25:48.966608,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session4_us_etf
+215209,2026-12-17 22:25:58.539447,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED reason=live_portfolio_snapshot_pending,live,live_session4_us_etf
+215213,2026-12-17 23:37:54.402083,INFO,control,Live mode disarmed,live,live_session4_us_etf
+215214,2026-12-17 23:37:54.453775,INFO,service,Trading service stopped,live,live_session4_us_etf
+215223,2026-12-17 23:42:57.240270,INFO,portfolio,Schwab holds fractional shares: <REDACTED_UNMANAGED_HOLDING>,live,live_session4_us_etf
+215224,2026-12-17 23:42:58.013746,INFO,schwab_stream,Connected to Schwab streamer websocket.,live,live_session4_us_etf
+215225,2026-12-17 23:42:58.321812,INFO,schwab_stream,"Account activity: type=SUBSCRIBED fields=[1,2,3,key,seq] data=str(len=0) parsed_updates=0",live,live_session4_us_etf
+215227,2026-12-17 23:43:11.080722,INFO,strategy.us_etf_tilt_z_bottom_scout,strategy start id=us_etf_tilt_z_bottom_scout rule_version=us_etf_tilt_z_bottom_scout_v3 long_base=IBIT long=BITU short_base=BITI short=SBIT cash=BOXX ref=IBIT mode=live,live,live_session4_us_etf
+215228,2026-12-17 23:43:11.084802,INFO,service,Docker Compose restarted the trading daemon; persisted runtime state was preserved.,live,live_session4_us_etf
+215229,2026-12-17 23:43:11.086885,INFO,service,"Trading service started (engine_backend=custom, strategy=us_etf_tilt_z_bottom_scout, symbols=['IBIT', 'BITU', 'BITI', 'SBIT', 'BOXX'])",live,live_session4_us_etf
+215230,2026-12-17 23:43:11.106440,INFO,market_data,Starting Schwab market data polling loop.,live,live_session4_us_etf
+215235,2026-12-17 23:43:33.774884,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+215242,2026-12-17 23:44:00.604617,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+215245,2026-12-17 23:44:12.455558,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session4_us_etf
+215254,2026-12-18 01:44:44.045769,INFO,control,Live mode disarmed,live,live_session4_us_etf
+215255,2026-12-18 01:44:44.103230,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED,live,live_session4_us_etf
+215256,2026-12-18 01:44:44.108032,INFO,service,Trading service stopped,live,live_session4_us_etf
+215265,2026-12-18 01:49:13.588627,INFO,portfolio,Schwab holds fractional shares: <REDACTED_UNMANAGED_HOLDING>,live,live_session4_us_etf
+215266,2026-12-18 01:49:14.483057,INFO,schwab_stream,Connected to Schwab streamer websocket.,live,live_session4_us_etf
+215267,2026-12-18 01:49:14.674738,INFO,schwab_stream,"Account activity: type=SUBSCRIBED fields=[1,2,3,key,seq] data=str(len=0) parsed_updates=0",live,live_session4_us_etf
+215268,2026-12-18 01:49:27.497815,INFO,strategy.us_etf_tilt_z_bottom_scout,strategy start id=us_etf_tilt_z_bottom_scout rule_version=us_etf_tilt_z_bottom_scout_v3 long_base=IBIT long=BITU short_base=BITI short=SBIT cash=BOXX ref=IBIT mode=live,live,live_session4_us_etf
+215269,2026-12-18 01:49:27.502011,INFO,service,Docker Compose restarted the trading daemon; persisted runtime state was preserved.,live,live_session4_us_etf
+215270,2026-12-18 01:49:27.504198,INFO,service,"Trading service started (engine_backend=custom, strategy=us_etf_tilt_z_bottom_scout, symbols=['IBIT', 'BITU', 'BITI', 'SBIT', 'BOXX'])",live,live_session4_us_etf
+215271,2026-12-18 01:49:27.523894,INFO,market_data,Starting Schwab market data polling loop.,live,live_session4_us_etf
+215282,2026-12-18 01:49:40.684669,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session4_us_etf
+215284,2026-12-18 01:50:03.547773,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED reason=live_portfolio_snapshot_pending,live,live_session4_us_etf
+215288,2026-12-18 02:31:23.689454,INFO,control,Live mode disarmed,live,live_session4_us_etf
+215289,2026-12-18 02:31:23.702696,INFO,service,Trading service stopped,live,live_session4_us_etf
+215298,2026-12-18 02:37:54.516478,INFO,portfolio,Schwab holds fractional shares: <REDACTED_UNMANAGED_HOLDING>,live,live_session4_us_etf
+215299,2026-12-18 02:37:55.798864,INFO,schwab_stream,Connected to Schwab streamer websocket.,live,live_session4_us_etf
+215300,2026-12-18 02:37:56.039492,INFO,schwab_stream,"Account activity: type=SUBSCRIBED fields=[1,2,3,key,seq] data=str(len=0) parsed_updates=0",live,live_session4_us_etf
+215302,2026-12-18 02:38:08.500762,INFO,strategy.us_etf_tilt_z_bottom_scout,strategy start id=us_etf_tilt_z_bottom_scout rule_version=us_etf_tilt_z_bottom_scout_v3 long_base=IBIT long=BITU short_base=BITI short=SBIT cash=BOXX ref=IBIT mode=live,live,live_session4_us_etf
+215303,2026-12-18 02:38:08.504787,INFO,service,Docker Compose restarted the trading daemon; persisted runtime state was preserved.,live,live_session4_us_etf
+215304,2026-12-18 02:38:08.506802,INFO,service,"Trading service started (engine_backend=custom, strategy=us_etf_tilt_z_bottom_scout, symbols=['IBIT', 'BITU', 'BITI', 'SBIT', 'BOXX'])",live,live_session4_us_etf
+215305,2026-12-18 02:38:08.527090,INFO,market_data,Starting Schwab market data polling loop.,live,live_session4_us_etf
+215316,2026-12-18 02:38:33.282542,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session4_us_etf
+215317,2026-12-18 02:38:36.634996,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED reason=live_portfolio_snapshot_pending,live,live_session4_us_etf
+215322,2026-12-18 03:28:41.620346,INFO,control,Live mode disarmed,live,live_session4_us_etf
+215323,2026-12-18 03:28:41.634439,INFO,service,Trading service stopped,live,live_session4_us_etf
+215332,2026-12-18 03:33:40.157678,INFO,portfolio,Schwab holds fractional shares: <REDACTED_UNMANAGED_HOLDING>,live,live_session4_us_etf
+215333,2026-12-18 03:33:40.982821,INFO,schwab_stream,Connected to Schwab streamer websocket.,live,live_session4_us_etf
+215334,2026-12-18 03:33:41.170749,INFO,schwab_stream,"Account activity: type=SUBSCRIBED fields=[1,2,3,key,seq] data=str(len=0) parsed_updates=0",live,live_session4_us_etf
+215335,2026-12-18 03:33:54.126858,INFO,strategy.us_etf_tilt_z_bottom_scout,strategy start id=us_etf_tilt_z_bottom_scout rule_version=us_etf_tilt_z_bottom_scout_v3 long_base=IBIT long=BITU short_base=BITI short=SBIT cash=BOXX ref=IBIT mode=live,live,live_session4_us_etf
+215336,2026-12-18 03:33:54.130869,INFO,service,Docker Compose restarted the trading daemon; persisted runtime state was preserved.,live,live_session4_us_etf
+215337,2026-12-18 03:33:54.133056,INFO,service,"Trading service started (engine_backend=custom, strategy=us_etf_tilt_z_bottom_scout, symbols=['IBIT', 'BITU', 'BITI', 'SBIT', 'BOXX'])",live,live_session4_us_etf
+215338,2026-12-18 03:33:54.149450,INFO,market_data,Starting Schwab market data polling loop.,live,live_session4_us_etf
+215350,2026-12-18 03:34:14.857504,INFO,control,Live mode armed by <REDACTED_OPERATOR>,live,live_session4_us_etf
+215351,2026-12-18 03:34:18.986453,WARNING,safety,Execution blocked; mode=live safety_state=DISARMED reason=live_portfolio_snapshot_pending,live,live_session4_us_etf

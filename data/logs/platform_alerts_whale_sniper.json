@@ -1,0 +1,2592 @@
+[
+  {
+    "alert_id": 831,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Paper ($100k) \u00b7 Paper\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nPaper orders: Paused\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-07T19:57:59.588674+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 832,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nPaper orders: Paused\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-07T19:58:13.141877+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 834,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe deadline passed with 1 of 995 shares not bought.\nAvg price: $100.51\nValue: $99,907.08\nOrders: 5\nPosition: 994 shares (was 0, target 995)\nStrategy reason: us_etf_tilt_z_bottom_scout_v1|buy|qty=995|reassert\nWhat to do: Check the position and its protective stop in the dashboard.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-07T21:00:15.486242+00:00",
+    "service": "trading-daemon",
+    "severity": "warning",
+    "source": "trading",
+    "title": "Buy not finished: 994 of 995 SGOV bought"
+  },
+  {
+    "alert_id": 839,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Paper ($100k) \u00b7 Paper\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nPaper orders: Paused\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-08T04:22:01.444367+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 840,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nPaper orders: Paused\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-08T04:22:31.561501+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 842,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Paper ($100k) \u00b7 Paper\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nPaper orders: Paused\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-08T05:04:12.746551+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 843,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nPaper orders: Paused\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-08T05:04:26.897640+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 844,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-08T05:04:33.774725+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 845,
+    "body": "Hyperliquid L1 collector\nNo completed 15m incremental whale sync in 53 min (threshold 45 min).\nLast sync age: 53 min\nPhase: starting\nSnapshot revision: 6047\nDetected: 2026-12-08 05:07 UTC\nWhat to do: Check api-server container health and Hyperliquid rate-limit logs; trigger /api/v1/hl-l1-features/sync.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-08T05:07:52.282320+00:00",
+    "service": "api-server",
+    "severity": "warning",
+    "source": "hl_l1_features",
+    "title": "Hyperliquid L1 15m whale sync stale"
+  },
+  {
+    "alert_id": 847,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Paper ($100k) \u00b7 Paper\nThe session is not trading: its runtime is not running. This is a 24/7 venue session. This is sent once per idle spell.\nIdle since: 2026-12-08 05:05 UTC\nLast active: 2026-12-08 05:05 UTC\nEnabled: No, stopped\nWhat to do: Start the session (it is stopped after every deployment drain), wait for ready, then enable paper orders or arm live as before.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-08T05:36:00.925543+00:00",
+    "service": "trading-daemon",
+    "severity": "warning",
+    "source": "session_watch",
+    "title": "Session not trading"
+  },
+  {
+    "alert_id": 848,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nThe session is not trading: its runtime is not running. This is a 24/7 venue session. This is sent once per idle spell.\nIdle since: 2026-12-08 05:05 UTC\nLast active: 2026-12-08 05:05 UTC\nEnabled: No, stopped\nWhat to do: Start the session (it is stopped after every deployment drain), wait for ready, then enable paper orders or arm live as before.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-08T05:36:01.149812+00:00",
+    "service": "trading-daemon",
+    "severity": "warning",
+    "source": "session_watch",
+    "title": "Session not trading"
+  },
+  {
+    "alert_id": 850,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nPaper orders: Paused\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-08T05:41:23.613438+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 851,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Paper ($100k) \u00b7 Paper\nThe trading daemon started again without a clean shutdown; the session kept its state.\nPaper orders: Paused\nCode: unclean_restart / preserved_runtime_state\nWhat to do: Check positions and working orders against the broker in the dashboard.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-08T05:41:28.701604+00:00",
+    "service": "trading-daemon",
+    "severity": "warning",
+    "source": "trading",
+    "title": "Trading daemon restarted after a crash"
+  },
+  {
+    "alert_id": 852,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-08T05:41:34.992324+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 853,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Paper ($100k) \u00b7 Paper\nThe session is trading again: its runtime is ready and paper orders are on.\nLasted: 35 min\nIdle since: 2026-12-08 05:05 UTC",
+    "delivery": "sent",
+    "occurred_at": "2026-12-08T05:41:39.656349+00:00",
+    "service": "trading-daemon",
+    "severity": "success",
+    "source": "session_watch",
+    "title": "Resolved: Session not trading"
+  },
+  {
+    "alert_id": 854,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nThe session is trading again: its runtime is ready in live mode and live is armed.\nLasted: 35 min\nIdle since: 2026-12-08 05:05 UTC",
+    "delivery": "sent",
+    "occurred_at": "2026-12-08T05:41:39.959398+00:00",
+    "service": "trading-daemon",
+    "severity": "success",
+    "source": "session_watch",
+    "title": "Resolved: Session not trading"
+  },
+  {
+    "alert_id": 857,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nPaper orders: Paused\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-08T06:51:58.311808+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 858,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-08T06:58:26.451446+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 859,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe session was stopped and started inside the running trading daemon; it kept its state.\nPaper orders: Paused\nCode: session_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-08T06:59:54.771294+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Session restarted"
+  },
+  {
+    "alert_id": 860,
+    "body": "Hyperliquid L1 collector\nNo completed 15m incremental whale sync in 47 min (threshold 45 min).\nLast sync age: 47 min\nPhase: backfilling_hourly_funding\nSnapshot revision: 6094\nDetected: 2026-12-08 07:16 UTC\nWhat to do: Check api-server container health and Hyperliquid rate-limit logs; trigger /api/v1/hl-l1-features/sync.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-08T07:16:36.349481+00:00",
+    "service": "api-server",
+    "severity": "warning",
+    "source": "hl_l1_features",
+    "title": "Hyperliquid L1 15m whale sync stale"
+  },
+  {
+    "alert_id": 863,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-08T07:50:13.416321+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 870,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nPaper orders: Paused\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-08T07:50:41.564133+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 875,
+    "body": "Hyperliquid L1 collector\nNo completed 15m incremental whale sync in 45 min (threshold 45 min).\nLast sync age: 45 min\nPhase: syncing_incremental\nSnapshot revision: 6117\nDetected: 2026-12-08 08:25 UTC\nWhat to do: Check api-server container health and Hyperliquid rate-limit logs; trigger /api/v1/hl-l1-features/sync.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-08T08:25:37.027325+00:00",
+    "service": "api-server",
+    "severity": "warning",
+    "source": "hl_l1_features",
+    "title": "Hyperliquid L1 15m whale sync stale"
+  },
+  {
+    "alert_id": 877,
+    "body": "Hyperliquid L1 collector\nNo completed 15m incremental whale sync in 45 min (threshold 45 min).\nLast sync age: 45 min\nPhase: starting\nSnapshot revision: 6151\nDetected: 2026-12-08 10:45 UTC\nWhat to do: Check api-server container health and Hyperliquid rate-limit logs; trigger /api/v1/hl-l1-features/sync.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-08T10:45:05.024400+00:00",
+    "service": "api-server",
+    "severity": "warning",
+    "source": "hl_l1_features",
+    "title": "Hyperliquid L1 15m whale sync stale"
+  },
+  {
+    "alert_id": 880,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe server rebooted and the trading daemon started again; the session kept its state.\nPaper orders: Paused\nCode: host_reboot / preserved_runtime_state\nWhat to do: Check positions and working orders against the broker in the dashboard.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-08T10:48:16.994974+00:00",
+    "service": "trading-daemon",
+    "severity": "warning",
+    "source": "trading",
+    "title": "Trading daemon restarted after a server reboot"
+  },
+  {
+    "alert_id": 882,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nThe server rebooted and the trading daemon started again; the session kept its state.\nOrders: Disarmed\nCode: host_reboot / preserved_runtime_state\nWhat to do: Check positions and working orders against the broker in the dashboard.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-08T10:48:33.284405+00:00",
+    "service": "trading-daemon",
+    "severity": "warning",
+    "source": "trading",
+    "title": "Trading daemon restarted after a server reboot"
+  },
+  {
+    "alert_id": 884,
+    "body": "Hyperliquid L1 collector\nNo completed 15m incremental whale sync in 48 min (threshold 45 min).\nLast sync age: 48 min\nPhase: syncing_incremental\nSnapshot revision: 6202\nDetected: 2026-12-08 13:47 UTC\nWhat to do: Check api-server container health and Hyperliquid rate-limit logs; trigger /api/v1/hl-l1-features/sync.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-08T13:47:22.019928+00:00",
+    "service": "api-server",
+    "severity": "warning",
+    "source": "hl_l1_features",
+    "title": "Hyperliquid L1 15m whale sync stale"
+  },
+  {
+    "alert_id": 886,
+    "body": "Hyperliquid L1 collector\nNo completed 15m incremental whale sync in 46 min (threshold 45 min).\nLast sync age: 46 min\nPhase: syncing_incremental\nSnapshot revision: 6213\nDetected: 2026-12-08 14:29 UTC\nWhat to do: Check api-server container health and Hyperliquid rate-limit logs; trigger /api/v1/hl-l1-features/sync.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-08T14:29:29.158031+00:00",
+    "service": "api-server",
+    "severity": "warning",
+    "source": "hl_l1_features",
+    "title": "Hyperliquid L1 15m whale sync stale"
+  },
+  {
+    "alert_id": 889,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nPaper orders: Paused\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-08T14:55:40.106896+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 890,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-08T14:55:45.815912+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 892,
+    "body": "Hyperliquid L1 collector\nNo completed 15m incremental whale sync in 47 min (threshold 45 min).\nLast sync age: 47 min\nPhase: backfilling_hourly_funding\nSnapshot revision: 6237\nDetected: 2026-12-08 15:14 UTC\nWhat to do: Check api-server container health and Hyperliquid rate-limit logs; trigger /api/v1/hl-l1-features/sync.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-08T15:14:24.220003+00:00",
+    "service": "api-server",
+    "severity": "warning",
+    "source": "hl_l1_features",
+    "title": "Hyperliquid L1 15m whale sync stale"
+  },
+  {
+    "alert_id": 894,
+    "body": "Hyperliquid L1 collector\nDaily 16:04Z settlement sweep for 2026-12-08 is past 16:12Z and has not settled (Settlement sweep has not reached whale quorum).\nExpected bar: 2026-12-08\nLast swept bar: 2026-12-07\nPhase: settling_16z\nDetail: Settlement sweep has not reached whale quorum\nDetected: 2026-12-08 16:12 UTC\nWhat to do: Check Whale Sniper status and api-server logs; BTC and US ETF strategies hold prior positions until settled.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-08T16:12:40.121880+00:00",
+    "service": "api-server",
+    "severity": "critical",
+    "source": "hl_l1_features",
+    "title": "Hyperliquid L1 16:04Z daily sweep overdue"
+  },
+  {
+    "alert_id": 895,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nExpected settled bar 2026-12-08 has not arrived by 16:15Z; existing positions and disaster stops remain active.\nExpected bar: 2026-12-08\nLast swept bar: 2026-12-07\nStatus: Awaiting 16:04Z cohort settlement\nWhat to do: Check the Whale Sniper collector status and /api/v1/hl-l1-features/health; trigger a manual sync if upstream recovered.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-08T16:15:01.878846+00:00",
+    "service": "trading-daemon",
+    "severity": "warning",
+    "source": "trading",
+    "title": "Daily 16:04Z whale sweep delayed"
+  },
+  {
+    "alert_id": 896,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nExpected settled bar 2026-12-08 has not arrived by 16:15Z; existing positions and disaster stops remain active.\nExpected bar: 2026-12-08\nLast swept bar: 2026-12-07\nStatus: Awaiting 16:04Z cohort settlement\nWhat to do: Check the Whale Sniper collector status and /api/v1/hl-l1-features/health; trigger a manual sync if upstream recovered.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-08T16:15:02.080704+00:00",
+    "service": "trading-daemon",
+    "severity": "warning",
+    "source": "trading",
+    "title": "Daily 16:04Z whale sweep delayed"
+  },
+  {
+    "alert_id": 897,
+    "body": "Hyperliquid L1 collector\nNo completed 15m incremental whale sync in 1 h 6 min (threshold 45 min).\nLast sync age: 1 h 6 min\nPhase: starting\nSnapshot revision: 6279\nDetected: 2026-12-08 16:53 UTC\nWhat to do: Check api-server container health and Hyperliquid rate-limit logs; trigger /api/v1/hl-l1-features/sync.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-08T16:53:05.428368+00:00",
+    "service": "api-server",
+    "severity": "warning",
+    "source": "hl_l1_features",
+    "title": "Hyperliquid L1 15m whale sync stale"
+  },
+  {
+    "alert_id": 899,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nPaper orders: Paused\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-08T16:56:54.949994+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 901,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nExpected settled bar 2026-12-08 has not arrived by 16:15Z; existing positions and disaster stops remain active.\nExpected bar: 2026-12-08\nLast swept bar: 2026-12-07\nStatus: Awaiting 16:04Z cohort settlement\nWhat to do: Check the Whale Sniper collector status and /api/v1/hl-l1-features/health; trigger a manual sync if upstream recovered.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-08T16:57:08.447603+00:00",
+    "service": "trading-daemon",
+    "severity": "warning",
+    "source": "trading",
+    "title": "Daily 16:04Z whale sweep delayed"
+  },
+  {
+    "alert_id": 902,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-08T16:57:10.641928+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 903,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nExpected settled bar 2026-12-08 has not arrived by 16:15Z; existing positions and disaster stops remain active.\nExpected bar: 2026-12-08\nLast swept bar: 2026-12-07\nStatus: Awaiting 16:04Z cohort settlement\nWhat to do: Check the Whale Sniper collector status and /api/v1/hl-l1-features/health; trigger a manual sync if upstream recovered.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-08T16:57:11.530885+00:00",
+    "service": "trading-daemon",
+    "severity": "warning",
+    "source": "trading",
+    "title": "Daily 16:04Z whale sweep delayed"
+  },
+  {
+    "alert_id": 906,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nSettled 16:04Z cohort bar 2026-12-08 arrived and normal evaluation resumed.\nSettled bar: 2026-12-08\nLasted: 1 h 49 min",
+    "delivery": "sent",
+    "occurred_at": "2026-12-08T18:46:19.166375+00:00",
+    "service": "trading-daemon",
+    "severity": "success",
+    "source": "trading",
+    "title": "Resolved: Daily 16:04Z whale sweep delayed"
+  },
+  {
+    "alert_id": 907,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nSettled 16:04Z cohort bar 2026-12-08 arrived and normal evaluation resumed.\nSettled bar: 2026-12-08\nLasted: 1 h 49 min",
+    "delivery": "sent",
+    "occurred_at": "2026-12-08T18:46:22.245273+00:00",
+    "service": "trading-daemon",
+    "severity": "success",
+    "source": "trading",
+    "title": "Resolved: Daily 16:04Z whale sweep delayed"
+  },
+  {
+    "alert_id": 908,
+    "body": "Hyperliquid L1 collector\nNo completed 15m incremental whale sync in 3 h 1 min (threshold 45 min).\nLast sync age: 3 h 1 min\nPhase: syncing_candidates\nSnapshot revision: 6326\nDetected: 2026-12-08 18:48 UTC\nWhat to do: Check api-server container health and Hyperliquid rate-limit logs; trigger /api/v1/hl-l1-features/sync.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-08T18:48:18.691731+00:00",
+    "service": "api-server",
+    "severity": "warning",
+    "source": "hl_l1_features",
+    "title": "Hyperliquid L1 15m whale sync stale"
+  },
+  {
+    "alert_id": 912,
+    "body": "Hyperliquid L1 collector\nNo completed 15m incremental whale sync in 47 min (threshold 45 min).\nLast sync age: 47 min\nPhase: syncing_incremental\nSnapshot revision: 6405\nDetected: 2026-12-08 21:56 UTC\nWhat to do: Check api-server container health and Hyperliquid rate-limit logs; trigger /api/v1/hl-l1-features/sync.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-08T21:56:55.321931+00:00",
+    "service": "api-server",
+    "severity": "warning",
+    "source": "hl_l1_features",
+    "title": "Hyperliquid L1 15m whale sync stale"
+  },
+  {
+    "alert_id": 914,
+    "body": "Hyperliquid L1 collector\nNo completed 15m incremental whale sync in 49 min (threshold 45 min).\nLast sync age: 49 min\nPhase: syncing_incremental\nSnapshot revision: 6417\nDetected: 2026-12-08 22:45 UTC\nWhat to do: Check api-server container health and Hyperliquid rate-limit logs; trigger /api/v1/hl-l1-features/sync.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-08T22:45:33.886100+00:00",
+    "service": "api-server",
+    "severity": "warning",
+    "source": "hl_l1_features",
+    "title": "Hyperliquid L1 15m whale sync stale"
+  },
+  {
+    "alert_id": 916,
+    "body": "Hyperliquid L1 collector\nNo completed 15m incremental whale sync in 48 min (threshold 45 min).\nLast sync age: 48 min\nPhase: syncing_incremental\nSnapshot revision: 6428\nDetected: 2026-12-08 23:30 UTC\nWhat to do: Check api-server container health and Hyperliquid rate-limit logs; trigger /api/v1/hl-l1-features/sync.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-08T23:30:31.128059+00:00",
+    "service": "api-server",
+    "severity": "warning",
+    "source": "hl_l1_features",
+    "title": "Hyperliquid L1 15m whale sync stale"
+  },
+  {
+    "alert_id": 918,
+    "body": "Hyperliquid L1 collector\nNo completed 15m incremental whale sync in 48 min (threshold 45 min).\nLast sync age: 48 min\nPhase: syncing_incremental\nSnapshot revision: 6440\nDetected: 2026-12-09 00:15 UTC\nWhat to do: Check api-server container health and Hyperliquid rate-limit logs; trigger /api/v1/hl-l1-features/sync.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-09T00:15:33.265456+00:00",
+    "service": "api-server",
+    "severity": "warning",
+    "source": "hl_l1_features",
+    "title": "Hyperliquid L1 15m whale sync stale"
+  },
+  {
+    "alert_id": 920,
+    "body": "Hyperliquid L1 collector\nNo completed 15m incremental whale sync in 47 min (threshold 45 min).\nLast sync age: 47 min\nPhase: syncing_incremental\nSnapshot revision: 6450\nDetected: 2026-12-09 00:51 UTC\nWhat to do: Check api-server container health and Hyperliquid rate-limit logs; trigger /api/v1/hl-l1-features/sync.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-09T00:51:46.393419+00:00",
+    "service": "api-server",
+    "severity": "warning",
+    "source": "hl_l1_features",
+    "title": "Hyperliquid L1 15m whale sync stale"
+  },
+  {
+    "alert_id": 922,
+    "body": "Hyperliquid L1 collector\nNo completed 15m incremental whale sync in 49 min (threshold 45 min).\nLast sync age: 49 min\nPhase: syncing_incremental\nSnapshot revision: 6463\nDetected: 2026-12-09 01:45 UTC\nWhat to do: Check api-server container health and Hyperliquid rate-limit logs; trigger /api/v1/hl-l1-features/sync.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-09T01:45:59.953259+00:00",
+    "service": "api-server",
+    "severity": "warning",
+    "source": "hl_l1_features",
+    "title": "Hyperliquid L1 15m whale sync stale"
+  },
+  {
+    "alert_id": 924,
+    "body": "Hyperliquid L1 collector\nNo completed 15m incremental whale sync in 48 min (threshold 45 min).\nLast sync age: 48 min\nPhase: syncing_incremental\nSnapshot revision: 6497\nDetected: 2026-12-09 03:50 UTC\nWhat to do: Check api-server container health and Hyperliquid rate-limit logs; trigger /api/v1/hl-l1-features/sync.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-09T03:50:39.862135+00:00",
+    "service": "api-server",
+    "severity": "warning",
+    "source": "hl_l1_features",
+    "title": "Hyperliquid L1 15m whale sync stale"
+  },
+  {
+    "alert_id": 926,
+    "body": "Hyperliquid L1 collector\nNo completed 15m incremental whale sync in 46 min (threshold 45 min).\nLast sync age: 46 min\nPhase: syncing_incremental\nSnapshot revision: 6508\nDetected: 2026-12-09 04:33 UTC\nWhat to do: Check api-server container health and Hyperliquid rate-limit logs; trigger /api/v1/hl-l1-features/sync.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-09T04:33:21.671088+00:00",
+    "service": "api-server",
+    "severity": "warning",
+    "source": "hl_l1_features",
+    "title": "Hyperliquid L1 15m whale sync stale"
+  },
+  {
+    "alert_id": 929,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nPaper orders: Paused\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-09T05:06:12.177502+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 930,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-09T05:06:17.146366+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 932,
+    "body": "Hyperliquid L1 collector\nNo completed 15m incremental whale sync in 48 min (threshold 45 min).\nLast sync age: 48 min\nPhase: syncing_candidates\nSnapshot revision: 6524\nDetected: 2026-12-09 05:19 UTC\nWhat to do: Check api-server container health and Hyperliquid rate-limit logs; trigger /api/v1/hl-l1-features/sync.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-09T05:19:34.985176+00:00",
+    "service": "api-server",
+    "severity": "warning",
+    "source": "hl_l1_features",
+    "title": "Hyperliquid L1 15m whale sync stale"
+  },
+  {
+    "alert_id": 934,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nPaper orders: Paused\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-09T05:42:12.089580+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 936,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-09T05:42:23.646170+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 938,
+    "body": "Hyperliquid L1 collector\nNo completed 15m incremental whale sync in 48 min (threshold 45 min).\nLast sync age: 48 min\nPhase: syncing_incremental\nSnapshot revision: 6570\nDetected: 2026-12-09 07:48 UTC\nWhat to do: Check api-server container health and Hyperliquid rate-limit logs; trigger /api/v1/hl-l1-features/sync.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-09T07:48:00.803586+00:00",
+    "service": "api-server",
+    "severity": "warning",
+    "source": "hl_l1_features",
+    "title": "Hyperliquid L1 15m whale sync stale"
+  },
+  {
+    "alert_id": 940,
+    "body": "Hyperliquid L1 collector\nNo completed 15m incremental whale sync in 46 min (threshold 45 min).\nLast sync age: 46 min\nPhase: syncing_incremental\nSnapshot revision: 6581\nDetected: 2026-12-09 08:29 UTC\nWhat to do: Check api-server container health and Hyperliquid rate-limit logs; trigger /api/v1/hl-l1-features/sync.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-09T08:29:35.691861+00:00",
+    "service": "api-server",
+    "severity": "warning",
+    "source": "hl_l1_features",
+    "title": "Hyperliquid L1 15m whale sync stale"
+  },
+  {
+    "alert_id": 943,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nPaper orders: Paused\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-09T08:40:49.492512+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 945,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-09T08:42:33.750872+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 946,
+    "body": "Hyperliquid L1 collector\nNo completed 15m incremental whale sync in 49 min (threshold 45 min).\nLast sync age: 49 min\nPhase: syncing_incremental\nSnapshot revision: 6598\nDetected: 2026-12-09 09:15 UTC\nWhat to do: Check api-server container health and Hyperliquid rate-limit logs; trigger /api/v1/hl-l1-features/sync.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-09T09:15:28.463023+00:00",
+    "service": "api-server",
+    "severity": "warning",
+    "source": "hl_l1_features",
+    "title": "Hyperliquid L1 15m whale sync stale"
+  },
+  {
+    "alert_id": 949,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nPaper orders: Paused\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-09T09:48:04.274157+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 950,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-09T09:48:09.881107+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 952,
+    "body": "Hyperliquid L1 collector\nNo completed 15m incremental whale sync in 50 min (threshold 45 min).\nLast sync age: 50 min\nPhase: backfilling_hourly_funding\nSnapshot revision: 6616\nDetected: 2026-12-09 10:12 UTC\nWhat to do: Check api-server container health and Hyperliquid rate-limit logs; trigger /api/v1/hl-l1-features/sync.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-09T10:12:37.721143+00:00",
+    "service": "api-server",
+    "severity": "warning",
+    "source": "hl_l1_features",
+    "title": "Hyperliquid L1 15m whale sync stale"
+  },
+  {
+    "alert_id": 955,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nPaper orders: Paused\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-09T11:48:19.095204+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 956,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-09T11:48:24.691544+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 959,
+    "body": "Hyperliquid L1 collector\nNo completed 15m incremental whale sync in 1 h 31 min (threshold 90 min).\nLast sync age: 1 h 31 min\nPhase: repairing_epoch_fills\nSnapshot revision: 6668\nDetected: 2026-12-09 12:45 UTC\nWhat to do: Check api-server container health and Hyperliquid rate-limit logs; trigger /api/v1/hl-l1-features/sync.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-09T12:45:46.360154+00:00",
+    "service": "api-server",
+    "severity": "warning",
+    "source": "hl_l1_features",
+    "title": "Hyperliquid L1 15m whale sync stale"
+  },
+  {
+    "alert_id": 961,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe session is not trading: its runtime runs, but paper orders are paused. Market hours are open or about to start. This is sent once per idle spell.\nIdle since: 2026-12-09 11:37 UTC\nLast active: 2026-12-09 11:37 UTC\nEnabled: Yes\nWhat to do: Enable paper orders for the session once it reports ready.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-09T14:00:19.003147+00:00",
+    "service": "trading-daemon",
+    "severity": "warning",
+    "source": "session_watch",
+    "title": "Session not trading"
+  },
+  {
+    "alert_id": 962,
+    "body": "Hyperliquid L1 collector\nDaily 16:04Z settlement sweep for 2026-12-09 is past 16:12Z and has not settled (Settlement sweep has not reached whale quorum).\nExpected bar: 2026-12-09\nLast swept bar: 2026-12-08\nPhase: syncing_incremental\nDetail: Settlement sweep has not reached whale quorum\nDetected: 2026-12-09 16:13 UTC\nWhat to do: Check Whale Sniper status and api-server logs; BTC and US ETF strategies hold prior positions until settled.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-09T16:13:35.502714+00:00",
+    "service": "api-server",
+    "severity": "critical",
+    "source": "hl_l1_features",
+    "title": "Hyperliquid L1 16:04Z daily sweep overdue"
+  },
+  {
+    "alert_id": 964,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nExpected settled bar 2026-12-09 has not arrived by 16:15Z; existing positions and disaster stops remain active.\nExpected bar: 2026-12-09\nLast swept bar: 2026-12-08\nStatus: Awaiting 16:04Z cohort settlement\nWhat to do: Check the Whale Sniper collector status and /api/v1/hl-l1-features/health; trigger a manual sync if upstream recovered.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-09T16:15:02.288601+00:00",
+    "service": "trading-daemon",
+    "severity": "warning",
+    "source": "trading",
+    "title": "Daily 16:04Z whale sweep delayed"
+  },
+  {
+    "alert_id": 965,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nExpected settled bar 2026-12-09 has not arrived by 16:15Z; existing positions and disaster stops remain active.\nExpected bar: 2026-12-09\nLast swept bar: 2026-12-08\nStatus: Awaiting 16:04Z cohort settlement\nWhat to do: Check the Whale Sniper collector status and /api/v1/hl-l1-features/health; trigger a manual sync if upstream recovered.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-09T16:15:03.633677+00:00",
+    "service": "trading-daemon",
+    "severity": "warning",
+    "source": "trading",
+    "title": "Daily 16:04Z whale sweep delayed"
+  },
+  {
+    "alert_id": 969,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nPaper orders: Paused\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-09T17:24:37.180585+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 970,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-09T17:24:45.016145+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 971,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nExpected settled bar 2026-12-09 has not arrived by 16:15Z; existing positions and disaster stops remain active.\nExpected bar: 2026-12-09\nLast swept bar: 2026-12-08\nStatus: Awaiting 16:04Z cohort settlement\nWhat to do: Check the Whale Sniper collector status and /api/v1/hl-l1-features/health; trigger a manual sync if upstream recovered.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-09T17:24:45.990313+00:00",
+    "service": "trading-daemon",
+    "severity": "warning",
+    "source": "trading",
+    "title": "Daily 16:04Z whale sweep delayed"
+  },
+  {
+    "alert_id": 973,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe session was stopped and started inside the running trading daemon; it kept its state.\nPaper orders: Paused\nCode: session_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-09T17:27:05.552108+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Session restarted"
+  },
+  {
+    "alert_id": 974,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nExpected settled bar 2026-12-09 has not arrived by 16:15Z; existing positions and disaster stops remain active.\nExpected bar: 2026-12-09\nLast swept bar: 2026-12-08\nStatus: Awaiting 16:04Z cohort settlement\nWhat to do: Check the Whale Sniper collector status and /api/v1/hl-l1-features/health; trigger a manual sync if upstream recovered.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-09T17:27:18.900897+00:00",
+    "service": "trading-daemon",
+    "severity": "warning",
+    "source": "trading",
+    "title": "Daily 16:04Z whale sweep delayed"
+  },
+  {
+    "alert_id": 976,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nPaper orders: Paused\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-09T17:53:31.387241+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 977,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-09T17:53:37.432926+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 978,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nExpected settled bar 2026-12-09 has not arrived by 16:15Z; existing positions and disaster stops remain active.\nExpected bar: 2026-12-09\nLast swept bar: 2026-12-08\nStatus: Awaiting 16:04Z cohort settlement\nWhat to do: Check the Whale Sniper collector status and /api/v1/hl-l1-features/health; trigger a manual sync if upstream recovered.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-09T17:53:37.746278+00:00",
+    "service": "trading-daemon",
+    "severity": "warning",
+    "source": "trading",
+    "title": "Daily 16:04Z whale sweep delayed"
+  },
+  {
+    "alert_id": 979,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nExpected settled bar 2026-12-09 has not arrived by 16:15Z; existing positions and disaster stops remain active.\nExpected bar: 2026-12-09\nLast swept bar: 2026-12-08\nStatus: Awaiting 16:04Z cohort settlement\nWhat to do: Check the Whale Sniper collector status and /api/v1/hl-l1-features/health; trigger a manual sync if upstream recovered.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-09T17:53:43.308840+00:00",
+    "service": "trading-daemon",
+    "severity": "warning",
+    "source": "trading",
+    "title": "Daily 16:04Z whale sweep delayed"
+  },
+  {
+    "alert_id": 982,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nPaper orders: Paused\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-09T18:55:32.331431+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 983,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-09T18:55:35.647764+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 984,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nExpected settled bar 2026-12-09 has not arrived by 16:15Z; existing positions and disaster stops remain active.\nExpected bar: 2026-12-09\nLast swept bar: 2026-12-08\nStatus: Awaiting 16:04Z cohort settlement\nWhat to do: Check the Whale Sniper collector status and /api/v1/hl-l1-features/health; trigger a manual sync if upstream recovered.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-09T18:55:36.051841+00:00",
+    "service": "trading-daemon",
+    "severity": "warning",
+    "source": "trading",
+    "title": "Daily 16:04Z whale sweep delayed"
+  },
+  {
+    "alert_id": 985,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nExpected settled bar 2026-12-09 has not arrived by 16:15Z; existing positions and disaster stops remain active.\nExpected bar: 2026-12-09\nLast swept bar: 2026-12-08\nStatus: Awaiting 16:04Z cohort settlement\nWhat to do: Check the Whale Sniper collector status and /api/v1/hl-l1-features/health; trigger a manual sync if upstream recovered.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-09T18:55:44.981296+00:00",
+    "service": "trading-daemon",
+    "severity": "warning",
+    "source": "trading",
+    "title": "Daily 16:04Z whale sweep delayed"
+  },
+  {
+    "alert_id": 988,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nSettled 16:04Z cohort bar 2026-12-09 arrived and normal evaluation resumed.\nSettled bar: 2026-12-09\nLasted: 43 min",
+    "delivery": "sent",
+    "occurred_at": "2026-12-09T19:39:26.805896+00:00",
+    "service": "trading-daemon",
+    "severity": "success",
+    "source": "trading",
+    "title": "Resolved: Daily 16:04Z whale sweep delayed"
+  },
+  {
+    "alert_id": 989,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nSettled 16:04Z cohort bar 2026-12-09 arrived and normal evaluation resumed.\nSettled bar: 2026-12-09\nLasted: 43 min",
+    "delivery": "sent",
+    "occurred_at": "2026-12-09T19:39:26.861756+00:00",
+    "service": "trading-daemon",
+    "severity": "success",
+    "source": "trading",
+    "title": "Resolved: Daily 16:04Z whale sweep delayed"
+  },
+  {
+    "alert_id": 991,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nPaper orders: Paused\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-09T20:57:21.641160+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 992,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-09T20:57:30.583483+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 996,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nLog message: External signal refresh failed: ; retrying in 10s (consecutive_failures=1)\nWhat to do: Nothing to do: the platform retries on its own. If it lasts more than 15 min, check the session in the dashboard.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-10T03:02:53.079326+00:00",
+    "service": "trading-daemon",
+    "severity": "warning",
+    "source": "trading",
+    "title": "External signal data not updating"
+  },
+  {
+    "alert_id": 997,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nLasted: 10 s\nRecovery: External signal refresh recovered after 1 failed attempt(s).\nLast error: External signal refresh failed: ; retrying in 10s (consecutive_failures=1)",
+    "delivery": "sent",
+    "occurred_at": "2026-12-10T03:03:03.047026+00:00",
+    "service": "trading-daemon",
+    "severity": "success",
+    "source": "trading",
+    "title": "Resolved: External signal data not updating"
+  },
+  {
+    "alert_id": 999,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nPaper orders: Paused\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-10T07:14:38.938190+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1000,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-10T07:14:42.702251+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1004,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nPaper orders: Paused\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-10T08:23:36.830816+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1005,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-10T08:23:40.942953+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1008,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nPaper orders: Paused\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-10T08:55:37.363332+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1010,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-10T08:55:50.336637+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1012,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nPaper orders: Paused\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-10T09:20:17.032937+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1013,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-10T09:20:21.895556+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1016,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nPaper orders: Paused\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-10T09:33:11.056439+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1017,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-10T09:33:16.375383+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1020,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nPaper orders: Paused\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-10T11:08:40.771800+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1021,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-10T11:08:48.582489+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1024,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe session is trading again: its runtime is ready and paper orders are on.\nLasted: 23 h 31 min\nIdle since: 2026-12-09 11:37 UTC",
+    "delivery": "sent",
+    "occurred_at": "2026-12-10T11:09:13.865593+00:00",
+    "service": "trading-daemon",
+    "severity": "success",
+    "source": "session_watch",
+    "title": "Resolved: Session not trading"
+  },
+  {
+    "alert_id": 1027,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nPaper orders: Paused\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-10T11:24:06.590884+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1028,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-10T11:24:14.448031+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1032,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nPaper orders: Paused\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-10T12:36:10.286132+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1033,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-10T12:36:17.139288+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1035,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nEvery share was sold.\nAvg price: $100.48\nValue: $99,877.12\nOrders: 3\nPosition: 0 shares (was 994, target 0)\nStrategy reason: us_etf_tilt_z_bottom_scout_v2|sell|qty=0|reassert",
+    "delivery": "sent",
+    "occurred_at": "2026-12-10T14:30:50.752898+00:00",
+    "service": "trading-daemon",
+    "severity": "success",
+    "source": "trading",
+    "title": "Sold 994 SGOV at avg $100.48"
+  },
+  {
+    "alert_id": 1036,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nEvery share was bought.\nAvg price: $119.38\nValue: $99,921.06\nOrders: 5\nPosition: 837 shares (was 0, target 837)\nStrategy reason: us_etf_tilt_z_bottom_scout_v2|buy|qty=837|reassert",
+    "delivery": "sent",
+    "occurred_at": "2026-12-10T14:31:21.916562+00:00",
+    "service": "trading-daemon",
+    "severity": "success",
+    "source": "trading",
+    "title": "Bought 837 BOXX at avg $119.38"
+  },
+  {
+    "alert_id": 1037,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nExpected settled bar 2026-12-10 has not arrived by 17:30Z; existing positions and disaster stops remain active.\nExpected bar: 2026-12-10\nLast swept bar: 2026-12-09\nSettling bar: 2026-12-10\nStatus: 16:04Z settlement sweep exceeded 17:30Z ceiling\nWhat to do: Check the Whale Sniper collector status and /api/v1/hl-l1-features/health; trigger a manual sync if upstream recovered.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-10T17:30:01.297613+00:00",
+    "service": "trading-daemon",
+    "severity": "warning",
+    "source": "trading",
+    "title": "Daily 16:04Z whale sweep delayed"
+  },
+  {
+    "alert_id": 1038,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nExpected settled bar 2026-12-10 has not arrived by 17:30Z; existing positions and disaster stops remain active.\nExpected bar: 2026-12-10\nLast swept bar: 2026-12-09\nSettling bar: 2026-12-10\nStatus: 16:04Z settlement sweep exceeded 17:30Z ceiling\nWhat to do: Check the Whale Sniper collector status and /api/v1/hl-l1-features/health; trigger a manual sync if upstream recovered.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-10T17:30:01.605357+00:00",
+    "service": "trading-daemon",
+    "severity": "warning",
+    "source": "trading",
+    "title": "Daily 16:04Z whale sweep delayed"
+  },
+  {
+    "alert_id": 1039,
+    "body": "Hyperliquid L1 collector\nDaily 16:04Z settlement sweep for 2026-12-10 is past 17:30Z and has not settled (Settlement sweep has not reached whale quorum).\nExpected bar: 2026-12-10\nLast swept bar: 2026-12-09\nPhase: settling_16z\nDetail: Settlement sweep has not reached whale quorum\nDetected: 2026-12-10 17:30 UTC\nWhat to do: Check Whale Sniper status and api-server logs; BTC and US ETF strategies hold prior positions until settled.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-10T17:30:15.513385+00:00",
+    "service": "api-server",
+    "severity": "critical",
+    "source": "hl_l1_features",
+    "title": "Hyperliquid L1 16:04Z daily sweep overdue"
+  },
+  {
+    "alert_id": 1041,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nSettled 16:04Z cohort bar 2026-12-10 arrived and normal evaluation resumed.\nSettled bar: 2026-12-10\nLasted: 11 min",
+    "delivery": "sent",
+    "occurred_at": "2026-12-10T17:41:52.795694+00:00",
+    "service": "trading-daemon",
+    "severity": "success",
+    "source": "trading",
+    "title": "Resolved: Daily 16:04Z whale sweep delayed"
+  },
+  {
+    "alert_id": 1042,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nSettled 16:04Z cohort bar 2026-12-10 arrived and normal evaluation resumed.\nSettled bar: 2026-12-10\nLasted: 11 min",
+    "delivery": "sent",
+    "occurred_at": "2026-12-10T17:41:53.669695+00:00",
+    "service": "trading-daemon",
+    "severity": "success",
+    "source": "trading",
+    "title": "Resolved: Daily 16:04Z whale sweep delayed"
+  },
+  {
+    "alert_id": 1044,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nPaper orders: Paused\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-10T17:52:54.341975+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1045,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nLog message: Stale market data detected; missing_quotes=BITU,SBIT,BOXX,IBIT,SPY,QQQ stale_quotes=none threshold_seconds=120\nWhat to do: Nothing to do if it clears within a few minutes. If it lasts, check the session's market data in the dashboard.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-10T17:53:01.824445+00:00",
+    "service": "trading-daemon",
+    "severity": "warning",
+    "source": "trading",
+    "title": "Quotes are stale"
+  },
+  {
+    "alert_id": 1047,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nLasted: 5 s\nFresh symbols: 6\nStale after: 2 min\nLast error: Stale market data detected; missing_quotes=BITU,SBIT,BOXX,IBIT,SPY,QQQ stale_quotes=none threshold_seconds=120",
+    "delivery": "sent",
+    "occurred_at": "2026-12-10T17:53:06.653190+00:00",
+    "service": "trading-daemon",
+    "severity": "success",
+    "source": "trading",
+    "title": "Resolved: Quotes are stale"
+  },
+  {
+    "alert_id": 1048,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-10T17:53:12.571904+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1050,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nPaper orders: Paused\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-10T18:47:16.688058+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1051,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-10T18:47:24.596476+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1054,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nPaper orders: Paused\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-10T19:54:39.132849+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1056,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-10T19:54:50.949267+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1058,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nPaper orders: Paused\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-10T20:28:45.526354+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1060,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-10T20:29:01.387349+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1090,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nPaper orders: Paused\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-11T07:46:51.501138+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1091,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-11T07:47:40.687865+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1096,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nPaper orders: Paused\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-11T10:21:25.313545+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1098,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-11T10:22:11.550228+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1100,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nPaper orders: Paused\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-11T11:07:50.823204+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1102,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-11T11:08:48.380157+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1104,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nPaper orders: Paused\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-11T12:12:45.560386+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1106,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nThe session is not trading: its runtime is not running. This is a 24/7 venue session. This is sent once per idle spell.\nIdle since: 2026-12-11 11:42 UTC\nLast active: 2026-12-11 11:42 UTC\nEnabled: No, stopped\nWhat to do: Start the session (it is stopped after every deployment drain), wait for ready, then enable paper orders or arm live as before.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-11T12:12:56.680994+00:00",
+    "service": "trading-daemon",
+    "severity": "warning",
+    "source": "session_watch",
+    "title": "Session not trading"
+  },
+  {
+    "alert_id": 1108,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nPaper orders: Paused\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-11T16:27:36.167864+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1110,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-11T16:42:52.679894+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1111,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nThe session is running again: its runtime is ready in live mode. Live is disarmed, so nothing reaches the broker until someone re-arms it.\nLasted: 5 h\nIdle since: 2026-12-11 11:42 UTC",
+    "delivery": "sent",
+    "occurred_at": "2026-12-11T16:43:19.199268+00:00",
+    "service": "trading-daemon",
+    "severity": "success",
+    "source": "session_watch",
+    "title": "Resolved: Session not trading"
+  },
+  {
+    "alert_id": 1113,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nPaper orders: Paused\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-11T17:05:49.794129+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1115,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-11T17:06:01.943134+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1116,
+    "body": "Hyperliquid L1 collector\nDaily 16:04Z settlement sweep for 2026-12-11 is past 17:30Z and has not settled (Settlement sweep has not reached whale quorum).\nExpected bar: 2026-12-11\nLast swept bar: 2026-12-10\nPhase: settling_16z\nDetail: Settlement sweep has not reached whale quorum\nDetected: 2026-12-11 17:30 UTC\nWhat to do: Check Whale Sniper status and api-server logs; BTC and US ETF strategies hold prior positions until settled.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-11T17:30:14.053331+00:00",
+    "service": "hl-l1-worker",
+    "severity": "critical",
+    "source": "hl_l1_features",
+    "title": "Hyperliquid L1 16:04Z daily sweep overdue"
+  },
+  {
+    "alert_id": 1118,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe session is not trading: its runtime is not running. Market hours are open or about to start. This is sent once per idle spell.\nIdle since: 2026-12-11 17:16 UTC\nLast active: 2026-12-11 17:16 UTC\nEnabled: No, stopped\nWhat to do: Start the session (it is stopped after every deployment drain), wait for ready, then enable paper orders or arm live as before.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-11T17:46:16.358896+00:00",
+    "service": "trading-daemon",
+    "severity": "warning",
+    "source": "session_watch",
+    "title": "Session not trading"
+  },
+  {
+    "alert_id": 1119,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nThe session is not trading: its runtime is not running. This is a 24/7 venue session. This is sent once per idle spell.\nIdle since: 2026-12-11 17:16 UTC\nLast active: 2026-12-11 17:16 UTC\nEnabled: No, stopped\nWhat to do: Start the session (it is stopped after every deployment drain), wait for ready, then enable paper orders or arm live as before.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-11T17:46:16.731456+00:00",
+    "service": "trading-daemon",
+    "severity": "warning",
+    "source": "session_watch",
+    "title": "Session not trading"
+  },
+  {
+    "alert_id": 1124,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nPaper orders: Paused\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-11T17:51:08.706152+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1125,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-11T17:51:12.769207+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1126,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nExpected settled bar 2026-12-11 has not arrived by 17:30Z; existing positions and disaster stops remain active.\nExpected bar: 2026-12-11\nLast swept bar: 2026-12-10\nSettling bar: 2026-12-11\nStatus: 16:04Z settlement sweep exceeded 17:30Z ceiling\nWhat to do: Check the Whale Sniper collector status and /api/v1/hl-l1-features/health; trigger a manual sync if upstream recovered.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-11T17:51:13.869778+00:00",
+    "service": "trading-daemon",
+    "severity": "warning",
+    "source": "trading",
+    "title": "Daily 16:04Z whale sweep delayed"
+  },
+  {
+    "alert_id": 1127,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nExpected settled bar 2026-12-11 has not arrived by 17:30Z; existing positions and disaster stops remain active.\nExpected bar: 2026-12-11\nLast swept bar: 2026-12-10\nSettling bar: 2026-12-11\nStatus: 16:04Z settlement sweep exceeded 17:30Z ceiling\nWhat to do: Check the Whale Sniper collector status and /api/v1/hl-l1-features/health; trigger a manual sync if upstream recovered.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-11T17:51:19.350270+00:00",
+    "service": "trading-daemon",
+    "severity": "warning",
+    "source": "trading",
+    "title": "Daily 16:04Z whale sweep delayed"
+  },
+  {
+    "alert_id": 1130,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe session is trading again: its runtime is ready and paper orders are on.\nLasted: 35 min\nIdle since: 2026-12-11 17:16 UTC",
+    "delivery": "sent",
+    "occurred_at": "2026-12-11T17:51:42.035676+00:00",
+    "service": "trading-daemon",
+    "severity": "success",
+    "source": "session_watch",
+    "title": "Resolved: Session not trading"
+  },
+  {
+    "alert_id": 1131,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nThe session is trading again: its runtime is ready in live mode and live is armed.\nLasted: 35 min\nIdle since: 2026-12-11 17:16 UTC",
+    "delivery": "sent",
+    "occurred_at": "2026-12-11T17:51:42.473082+00:00",
+    "service": "trading-daemon",
+    "severity": "success",
+    "source": "session_watch",
+    "title": "Resolved: Session not trading"
+  },
+  {
+    "alert_id": 1133,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nSettled 16:04Z cohort bar 2026-12-11 arrived and normal evaluation resumed.\nSettled bar: 2026-12-11\nLasted: 6 min 4 s",
+    "delivery": "sent",
+    "occurred_at": "2026-12-11T17:57:16.830576+00:00",
+    "service": "trading-daemon",
+    "severity": "success",
+    "source": "trading",
+    "title": "Resolved: Daily 16:04Z whale sweep delayed"
+  },
+  {
+    "alert_id": 1134,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nSettled 16:04Z cohort bar 2026-12-11 arrived and normal evaluation resumed.\nSettled bar: 2026-12-11\nLasted: 6 min 2 s",
+    "delivery": "sent",
+    "occurred_at": "2026-12-11T17:57:17.838032+00:00",
+    "service": "trading-daemon",
+    "severity": "success",
+    "source": "trading",
+    "title": "Resolved: Daily 16:04Z whale sweep delayed"
+  },
+  {
+    "alert_id": 1137,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nPaper orders: Paused\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-11T18:11:27.685423+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1138,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-11T18:11:32.175724+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1141,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nPaper orders: Paused\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-11T19:46:53.569282+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1142,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-11T19:46:56.601777+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1148,
+    "body": "Hyperliquid L1 collector\nThe Hyperliquid L1 cohort collector is reporting degraded state: HyperliquidTransportError: Hyperliquid info metaAndAssetCtxs failed: ReadTimeout\nPhase: degraded\nConsecutive sync failures: 2\nLast settled bar: 2026-12-11\nDetected: 2026-12-12 08:04 UTC\nWhat to do: Inspect api-server logs and /api/v1/hl-l1-features/status; trigger a manual sync if upstream recovered.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-12T08:05:33.873388+00:00",
+    "service": "hl-l1-worker",
+    "severity": "warning",
+    "source": "hl_l1_features",
+    "title": "Hyperliquid L1 cohort sync degraded"
+  },
+  {
+    "alert_id": 1149,
+    "body": "Hyperliquid L1 collector\nNo completed 15m incremental whale sync in 45 min (threshold 45 min).\nLast sync age: 45 min\nPhase: syncing_incremental\nSnapshot revision: 11223\nDetected: 2026-12-12 08:25 UTC\nWhat to do: Check api-server container health and Hyperliquid rate-limit logs; trigger /api/v1/hl-l1-features/sync.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-12T08:25:39.527893+00:00",
+    "service": "hl-l1-worker",
+    "severity": "warning",
+    "source": "hl_l1_features",
+    "title": "Hyperliquid L1 15m whale sync stale"
+  },
+  {
+    "alert_id": 1155,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nPaper orders: Paused\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-12T13:34:19.818842+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1157,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-12T13:34:24.322539+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1159,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Mainnet \u00b7 Hyperliquid <REDACTED_WALLET>\nExpected settled bar 2026-12-12 has not arrived by 17:30Z; existing positions and disaster stops remain active.\nExpected bar: 2026-12-12\nLast swept bar: 2026-12-11\nSettling bar: 2026-12-12\nStatus: 16:04Z settlement sweep exceeded 17:30Z ceiling\nWhat to do: Check the Whale Sniper collector status and /api/v1/hl-l1-features/health; trigger a manual sync if upstream recovered.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-12T17:30:05.186396+00:00",
+    "service": "trading-daemon",
+    "severity": "warning",
+    "source": "trading",
+    "title": "Daily 16:04Z whale sweep delayed"
+  },
+  {
+    "alert_id": 1158,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nExpected settled bar 2026-12-12 has not arrived by 17:30Z; existing positions and disaster stops remain active.\nExpected bar: 2026-12-12\nLast swept bar: 2026-12-11\nSettling bar: 2026-12-12\nStatus: 16:04Z settlement sweep exceeded 17:30Z ceiling\nWhat to do: Check the Whale Sniper collector status and /api/v1/hl-l1-features/health; trigger a manual sync if upstream recovered.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-12T17:30:05.189985+00:00",
+    "service": "trading-daemon",
+    "severity": "warning",
+    "source": "trading",
+    "title": "Daily 16:04Z whale sweep delayed"
+  },
+  {
+    "alert_id": 1160,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nExpected settled bar 2026-12-12 has not arrived by 17:30Z; existing positions and disaster stops remain active.\nExpected bar: 2026-12-12\nLast swept bar: 2026-12-11\nSettling bar: 2026-12-12\nStatus: 16:04Z settlement sweep exceeded 17:30Z ceiling\nWhat to do: Check the Whale Sniper collector status and /api/v1/hl-l1-features/health; trigger a manual sync if upstream recovered.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-12T17:30:12.632409+00:00",
+    "service": "trading-daemon",
+    "severity": "warning",
+    "source": "trading",
+    "title": "Daily 16:04Z whale sweep delayed"
+  },
+  {
+    "alert_id": 1161,
+    "body": "Hyperliquid L1 collector\nDaily 16:04Z settlement sweep for 2026-12-12 is past 17:30Z and has not settled (Settlement sweep has not reached whale quorum).\nExpected bar: 2026-12-12\nLast swept bar: 2026-12-11\nPhase: settling_16z\nDetail: Settlement sweep has not reached whale quorum\nDetected: 2026-12-12 17:30 UTC\nWhat to do: Check Whale Sniper status and api-server logs; BTC and US ETF strategies hold prior positions until settled.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-12T17:30:26.979740+00:00",
+    "service": "hl-l1-worker",
+    "severity": "critical",
+    "source": "hl_l1_features",
+    "title": "Hyperliquid L1 16:04Z daily sweep overdue"
+  },
+  {
+    "alert_id": 1164,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nPaper orders: Paused\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-12T17:39:29.809099+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1165,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-12T17:39:32.710881+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1166,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Testnet \u00b7 Hyperliquid testnet <REDACTED_WALLET>\nSettled 16:04Z cohort bar 2026-12-12 arrived and normal evaluation resumed.\nSettled bar: 2026-12-12\nLasted: 9 min 28 s",
+    "delivery": "sent",
+    "occurred_at": "2026-12-12T17:39:32.974550+00:00",
+    "service": "trading-daemon",
+    "severity": "success",
+    "source": "trading",
+    "title": "Resolved: Daily 16:04Z whale sweep delayed"
+  },
+  {
+    "alert_id": 1168,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Mainnet \u00b7 Hyperliquid <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-12T17:39:38.426605+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1169,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab Paper ($100k) \u00b7 Paper\nSettled 16:04Z cohort bar 2026-12-12 arrived and normal evaluation resumed.\nSettled bar: 2026-12-12\nLasted: 9 min 17 s",
+    "delivery": "sent",
+    "occurred_at": "2026-12-12T17:39:39.004570+00:00",
+    "service": "trading-daemon",
+    "severity": "success",
+    "source": "trading",
+    "title": "Resolved: Daily 16:04Z whale sweep delayed"
+  },
+  {
+    "alert_id": 1170,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Mainnet \u00b7 Hyperliquid <REDACTED_WALLET>\nSettled 16:04Z cohort bar 2026-12-12 arrived and normal evaluation resumed.\nSettled bar: 2026-12-12\nLasted: 9 min 34 s",
+    "delivery": "sent",
+    "occurred_at": "2026-12-12T17:39:39.083561+00:00",
+    "service": "trading-daemon",
+    "severity": "success",
+    "source": "trading",
+    "title": "Resolved: Daily 16:04Z whale sweep delayed"
+  },
+  {
+    "alert_id": 1172,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Mainnet \u00b7 Hyperliquid <REDACTED_WALLET>\nEquity: $100,000.13\nCash: $99,998.87\nBuying power: $99,998.87\nPositions: 1\nWorking orders: 0\nOrders: Armed\nUptime: 14 h 20 min\nStrategy: btc_tilt_z_bottom_scout\nAccount as of: 2026-12-13 07:59 UTC\nMarkets: BTC/USD $48,641.50",
+    "delivery": "sent",
+    "occurred_at": "2026-12-13T08:00:00.574324+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Weekly check: running"
+  },
+  {
+    "alert_id": 1174,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nEquity: $100,000.00\nCash: $61.28\nBuying power: <REDACTED>\nPositions: 2\nWorking orders: 0\nOrders: Disarmed\nUptime: 10 s\nStrategy: us_etf_tilt_z_bottom_scout\nAccount as of: 2026-12-13 13:32 UTC\nAttention: Orders disarmed\nMarkets: SPY $708.17 (+0.41%) | QQQ $642.32 (+0.27%) | BTC/USD $47,723.56",
+    "delivery": "sent",
+    "occurred_at": "2026-12-13T13:32:47.192251+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Weekly check: running"
+  },
+  {
+    "alert_id": 1177,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Mainnet \u00b7 Hyperliquid <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-13T14:59:31.198801+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1178,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-13T14:59:41.674035+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1181,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Mainnet \u00b7 Hyperliquid <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-13T15:43:15.664901+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1182,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-13T15:43:26.249453+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1183,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Mainnet \u00b7 Hyperliquid <REDACTED_WALLET>\nExpected settled bar 2026-12-13 has not arrived by 17:30Z; existing positions and disaster stops remain active.\nExpected bar: 2026-12-13\nLast swept bar: 2026-12-12\nSettling bar: 2026-12-13\nStatus: 16:04Z settlement sweep exceeded 17:30Z ceiling\nWhat to do: Check the Whale Sniper collector status and /api/v1/hl-l1-features/health; trigger a manual sync if upstream recovered.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-13T17:30:08.495257+00:00",
+    "service": "trading-daemon",
+    "severity": "warning",
+    "source": "trading",
+    "title": "Daily 16:04Z whale sweep delayed"
+  },
+  {
+    "alert_id": 1184,
+    "body": "Hyperliquid L1 collector\nDaily 16:04Z settlement sweep for 2026-12-13 is past 17:30Z and has not settled (Settlement sweep has not reached whale quorum).\nExpected bar: 2026-12-13\nLast swept bar: 2026-12-12\nPhase: settling_16z\nDetail: Settlement sweep has not reached whale quorum\nDetected: 2026-12-13 17:30 UTC\nWhat to do: Check Whale Sniper status and api-server logs; BTC and US ETF strategies hold prior positions until settled.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-13T17:30:11.311841+00:00",
+    "service": "hl-l1-worker",
+    "severity": "critical",
+    "source": "hl_l1_features",
+    "title": "Hyperliquid L1 16:04Z daily sweep overdue"
+  },
+  {
+    "alert_id": 1185,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nExpected settled bar 2026-12-13 has not arrived by 17:30Z; existing positions and disaster stops remain active.\nExpected bar: 2026-12-13\nLast swept bar: 2026-12-12\nSettling bar: 2026-12-13\nStatus: 16:04Z settlement sweep exceeded 17:30Z ceiling\nWhat to do: Check the Whale Sniper collector status and /api/v1/hl-l1-features/health; trigger a manual sync if upstream recovered.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-13T17:30:15.315494+00:00",
+    "service": "trading-daemon",
+    "severity": "warning",
+    "source": "trading",
+    "title": "Daily 16:04Z whale sweep delayed"
+  },
+  {
+    "alert_id": 1186,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Mainnet \u00b7 Hyperliquid <REDACTED_WALLET>\nSettled 16:04Z cohort bar 2026-12-13 arrived and normal evaluation resumed.\nSettled bar: 2026-12-13\nLasted: 3 min 57 s",
+    "delivery": "sent",
+    "occurred_at": "2026-12-13T17:34:05.627045+00:00",
+    "service": "trading-daemon",
+    "severity": "success",
+    "source": "trading",
+    "title": "Resolved: Daily 16:04Z whale sweep delayed"
+  },
+  {
+    "alert_id": 1187,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nSettled 16:04Z cohort bar 2026-12-13 arrived and normal evaluation resumed.\nSettled bar: 2026-12-13\nLasted: 3 min 50 s",
+    "delivery": "sent",
+    "occurred_at": "2026-12-13T17:34:07.331864+00:00",
+    "service": "trading-daemon",
+    "severity": "success",
+    "source": "trading",
+    "title": "Resolved: Daily 16:04Z whale sweep delayed"
+  },
+  {
+    "alert_id": 1190,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nLog message: External signal refresh failed: ; retrying in 10s (consecutive_failures=1)\nWhat to do: Nothing to do: the platform retries on its own. If it lasts more than 15 min, check the session in the dashboard.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-14T03:38:21.226869+00:00",
+    "service": "trading-daemon",
+    "severity": "warning",
+    "source": "trading",
+    "title": "External signal data not updating"
+  },
+  {
+    "alert_id": 1191,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nLasted: 10 s\nRecovery: External signal refresh recovered after 1 failed attempt(s).\nLast error: External signal refresh failed: ; retrying in 10s (consecutive_failures=1)",
+    "delivery": "sent",
+    "occurred_at": "2026-12-14T03:38:31.309923+00:00",
+    "service": "trading-daemon",
+    "severity": "success",
+    "source": "trading",
+    "title": "Resolved: External signal data not updating"
+  },
+  {
+    "alert_id": 1193,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nLog message: External signal refresh failed: ; retrying in 10s (consecutive_failures=1)\nWhat to do: Nothing to do: the platform retries on its own. If it lasts more than 15 min, check the session in the dashboard.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-14T03:39:01.600377+00:00",
+    "service": "trading-daemon",
+    "severity": "warning",
+    "source": "trading",
+    "title": "External signal data not updating"
+  },
+  {
+    "alert_id": 1194,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nLasted: 10 s\nRecovery: External signal refresh recovered after 1 failed attempt(s).\nLast error: External signal refresh failed: ; retrying in 10s (consecutive_failures=1)",
+    "delivery": "sent",
+    "occurred_at": "2026-12-14T03:39:12.072388+00:00",
+    "service": "trading-daemon",
+    "severity": "success",
+    "source": "trading",
+    "title": "Resolved: External signal data not updating"
+  },
+  {
+    "alert_id": 1198,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nLog message: External signal refresh failed: ; retrying in 10s (consecutive_failures=1)\nWhat to do: Nothing to do: the platform retries on its own. If it lasts more than 15 min, check the session in the dashboard.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-14T03:40:52.959133+00:00",
+    "service": "trading-daemon",
+    "severity": "warning",
+    "source": "trading",
+    "title": "External signal data not updating"
+  },
+  {
+    "alert_id": 1199,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nLasted: 10 s\nRecovery: External signal refresh recovered after 1 failed attempt(s).\nLast error: External signal refresh failed: ; retrying in 10s (consecutive_failures=1)",
+    "delivery": "sent",
+    "occurred_at": "2026-12-14T03:41:02.621731+00:00",
+    "service": "trading-daemon",
+    "severity": "success",
+    "source": "trading",
+    "title": "Resolved: External signal data not updating"
+  },
+  {
+    "alert_id": 1200,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nLog message: Stale Schwab stream data detected; reason=last_message_stale threshold_seconds=15\nWhat to do: Nothing to do if it clears within a few minutes. If it lasts, check the session's market data in the dashboard.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-14T05:31:16.298954+00:00",
+    "service": "trading-daemon",
+    "severity": "warning",
+    "source": "trading",
+    "title": "Schwab quote stream silent"
+  },
+  {
+    "alert_id": 1201,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nLasted: 22 s\nConnected since: 05:31:33 UTC\nLast message: 05:31:33 UTC\nStale after: 15 s\nLast error: Stale Schwab stream data detected; reason=last_message_stale threshold_seconds=15",
+    "delivery": "sent",
+    "occurred_at": "2026-12-14T05:31:38.484526+00:00",
+    "service": "trading-daemon",
+    "severity": "success",
+    "source": "trading",
+    "title": "Resolved: Schwab quote stream silent"
+  },
+  {
+    "alert_id": 1204,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Mainnet \u00b7 Hyperliquid <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-14T05:54:37.500435+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1205,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-14T05:54:46.722598+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1208,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Mainnet \u00b7 Hyperliquid <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-14T13:33:44.291284+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1209,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-14T13:33:56.626643+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1210,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nLog message: Live snapshot failed: <REDACTED_UNMANAGED_OPTION>: option multiplier is missing or invalid; retrying in 5s (consecutive_failures=1). Live execution is paused until a fresh snapshot loads; no restart is needed.\nWhat to do: Nothing to do: it retries on its own and orders resume once a snapshot loads. If it lasts more than 10 min, check the broker connection.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-14T14:45:06.024210+00:00",
+    "service": "trading-daemon",
+    "severity": "critical",
+    "source": "trading",
+    "title": "Live orders paused: account snapshot failing"
+  },
+  {
+    "alert_id": 1213,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Mainnet \u00b7 Hyperliquid <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-14T14:58:44.128755+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1214,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nLog message: Live startup snapshot failed: <REDACTED_UNMANAGED_OPTION>: option multiplier is missing or invalid\nWhat to do: Check the broker connection, then restart the session once it is back.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-14T14:58:46.511059+00:00",
+    "service": "trading-daemon",
+    "severity": "critical",
+    "source": "trading",
+    "title": "Account snapshot failed at startup"
+  },
+  {
+    "alert_id": 1215,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nLog message: Live snapshot failed: <REDACTED_UNMANAGED_OPTION>: option multiplier is missing or invalid; retrying in 5s (consecutive_failures=1). Live execution is paused until a fresh snapshot loads; no restart is needed.\nWhat to do: Nothing to do: it retries on its own and orders resume once a snapshot loads. If it lasts more than 10 min, check the broker connection.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-14T14:58:59.775482+00:00",
+    "service": "trading-daemon",
+    "severity": "critical",
+    "source": "trading",
+    "title": "Live orders paused: account snapshot failing"
+  },
+  {
+    "alert_id": 1216,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nLog message: Live account snapshot failed before arming: <REDACTED_UNMANAGED_OPTION>: option multiplier is missing or invalid\nWhat to do: Check the session in the dashboard. If it repeats, check the trading-daemon logs.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-14T14:59:00.316720+00:00",
+    "service": "trading-daemon",
+    "severity": "warning",
+    "source": "trading",
+    "title": "Live account snapshot failed before arming"
+  },
+  {
+    "alert_id": 1217,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nStrategy: strategy waits for the live account snapshot\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-14T15:00:28.545360+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1218,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nThe session is not trading: its runtime is running but not ready. Market hours are open or about to start. This is sent once per idle spell.\nIdle since: 2026-12-14 14:46 UTC\nLast active: 2026-12-14 14:46 UTC\nEnabled: Yes\nWhat to do: Start the session (it is stopped after every deployment drain), wait for ready, then enable paper orders or arm live as before.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-14T15:17:13.912254+00:00",
+    "service": "trading-daemon",
+    "severity": "warning",
+    "source": "session_watch",
+    "title": "Session not trading"
+  },
+  {
+    "alert_id": 1219,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nAlerts so far: 2\nLog message: Live snapshot failed: <REDACTED_UNMANAGED_OPTION>: option multiplier is missing or invalid; retrying in 300s (consecutive_failures=18). Live execution is paused until a fresh snapshot loads; no restart is needed.\nWhat to do: Nothing to do: it retries on its own and orders resume once a snapshot loads. If it lasts more than 10 min, check the broker connection.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-14T15:59:31.684150+00:00",
+    "service": "trading-daemon",
+    "severity": "critical",
+    "source": "trading",
+    "title": "Live orders paused: account snapshot failing"
+  },
+  {
+    "alert_id": 1222,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Mainnet \u00b7 Hyperliquid <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-14T16:27:34.148057+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1224,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-14T16:27:45.172337+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1226,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nThe session is trading again: its runtime is ready in live mode and live is armed.\nLasted: 1 h 42 min\nIdle since: 2026-12-14 14:46 UTC",
+    "delivery": "sent",
+    "occurred_at": "2026-12-14T16:28:20.639191+00:00",
+    "service": "trading-daemon",
+    "severity": "success",
+    "source": "session_watch",
+    "title": "Resolved: Session not trading"
+  },
+  {
+    "alert_id": 1229,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Mainnet \u00b7 Hyperliquid <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-14T17:55:48.241583+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1230,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-14T17:56:00.055672+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1235,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Mainnet \u00b7 Hyperliquid <REDACTED_WALLET>\nThe session was stopped and started inside the running trading daemon; it kept its state.\nOrders: Disarmed\nCode: session_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-15T05:57:24.751333+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Session restarted"
+  },
+  {
+    "alert_id": 1236,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nThe session was stopped and started inside the running trading daemon; it kept its state.\nOrders: Disarmed\nCode: session_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-15T05:57:36.900396+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Session restarted"
+  },
+  {
+    "alert_id": 1240,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Mainnet \u00b7 Hyperliquid <REDACTED_WALLET>\nThe server rebooted and the trading daemon started again; the session kept its state.\nOrders: Disarmed\nCode: host_reboot / preserved_runtime_state\nWhat to do: Check positions and working orders against the broker in the dashboard.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-15T06:51:14.445592+00:00",
+    "service": "trading-daemon",
+    "severity": "warning",
+    "source": "trading",
+    "title": "Trading daemon restarted after a server reboot"
+  },
+  {
+    "alert_id": 1241,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nThe server rebooted and the trading daemon started again; the session kept its state.\nOrders: Disarmed\nCode: host_reboot / preserved_runtime_state\nWhat to do: Check positions and working orders against the broker in the dashboard.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-15T06:51:27.576756+00:00",
+    "service": "trading-daemon",
+    "severity": "warning",
+    "source": "trading",
+    "title": "Trading daemon restarted after a server reboot"
+  },
+  {
+    "alert_id": 1245,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Mainnet \u00b7 Hyperliquid <REDACTED_WALLET>\nThe server rebooted and the trading daemon started again; the session kept its state.\nOrders: Disarmed\nCode: host_reboot / preserved_runtime_state\nWhat to do: Check positions and working orders against the broker in the dashboard.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-15T13:58:14.506602+00:00",
+    "service": "trading-daemon",
+    "severity": "warning",
+    "source": "trading",
+    "title": "Trading daemon restarted after a server reboot"
+  },
+  {
+    "alert_id": 1246,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nThe server rebooted and the trading daemon started again; the session kept its state.\nOrders: Disarmed\nCode: host_reboot / preserved_runtime_state\nWhat to do: Check positions and working orders against the broker in the dashboard.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-15T13:58:24.427283+00:00",
+    "service": "trading-daemon",
+    "severity": "warning",
+    "source": "trading",
+    "title": "Trading daemon restarted after a server reboot"
+  },
+  {
+    "alert_id": 1249,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Mainnet \u00b7 Hyperliquid <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-15T15:15:47.314013+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1250,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-15T15:15:58.342550+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1251,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nLog message: Stale Schwab stream data detected; reason=last_message_stale threshold_seconds=15\nWhat to do: Nothing to do if it clears within a few minutes. If it lasts, check the session's market data in the dashboard.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-15T15:48:26.093854+00:00",
+    "service": "trading-daemon",
+    "severity": "warning",
+    "source": "trading",
+    "title": "Schwab quote stream silent"
+  },
+  {
+    "alert_id": 1252,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nLasted: 13 s\nConnected since: 15:48:33 UTC\nLast message: 15:48:37 UTC\nStale after: 15 s\nLast error: Stale Schwab stream data detected; reason=last_message_stale threshold_seconds=15",
+    "delivery": "sent",
+    "occurred_at": "2026-12-15T15:48:39.609817+00:00",
+    "service": "trading-daemon",
+    "severity": "success",
+    "source": "trading",
+    "title": "Resolved: Schwab quote stream silent"
+  },
+  {
+    "alert_id": 1255,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Mainnet \u00b7 Hyperliquid <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-15T16:20:57.382023+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1256,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-15T16:21:07.880893+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1259,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Mainnet \u00b7 Hyperliquid <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-15T17:55:40.906315+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1260,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-15T17:55:52.201785+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1262,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nLog message: Live snapshot failed: ; retrying in 5s (consecutive_failures=1). Live execution is paused until a fresh snapshot loads; no restart is needed.\nWhat to do: Nothing to do: it retries on its own and orders resume once a snapshot loads. If it lasts more than 10 min, check the broker connection.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-16T00:13:49.547234+00:00",
+    "service": "trading-daemon",
+    "severity": "critical",
+    "source": "trading",
+    "title": "Live orders paused: account snapshot failing"
+  },
+  {
+    "alert_id": 1263,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nLasted: 6 s\nRecovery: Live snapshot recovered after 1 failed attempt(s). Live execution follows the arming state again.\nLast error: Live snapshot failed: ; retrying in 5s (consecutive_failures=1). Live execution is paused until a fresh snapshot loads; no restart is needed.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-16T00:13:55.075093+00:00",
+    "service": "trading-daemon",
+    "severity": "success",
+    "source": "trading",
+    "title": "Resolved: Live orders paused: account snapshot failing"
+  },
+  {
+    "alert_id": 1264,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nLog message: Stale Schwab stream data detected; reason=last_message_stale threshold_seconds=15\nWhat to do: Nothing to do if it clears within a few minutes. If it lasts, check the session's market data in the dashboard.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-16T02:05:17.102755+00:00",
+    "service": "trading-daemon",
+    "severity": "warning",
+    "source": "trading",
+    "title": "Schwab quote stream silent"
+  },
+  {
+    "alert_id": 1265,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nLasted: 19 s\nConnected since: 02:05:30 UTC\nLast message: 02:05:30 UTC\nStale after: 15 s\nLast error: Stale Schwab stream data detected; reason=last_message_stale threshold_seconds=15",
+    "delivery": "sent",
+    "occurred_at": "2026-12-16T02:05:35.608904+00:00",
+    "service": "trading-daemon",
+    "severity": "success",
+    "source": "trading",
+    "title": "Resolved: Schwab quote stream silent"
+  },
+  {
+    "alert_id": 1270,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Mainnet \u00b7 Hyperliquid <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-16T17:04:34.128469+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1271,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-16T17:04:44.584808+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1272,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nLog message: Live snapshot failed: ; retrying in 5s (consecutive_failures=1). Live execution is paused until a fresh snapshot loads; no restart is needed.\nWhat to do: Nothing to do: it retries on its own and orders resume once a snapshot loads. If it lasts more than 10 min, check the broker connection.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-16T18:56:51.123445+00:00",
+    "service": "trading-daemon",
+    "severity": "critical",
+    "source": "trading",
+    "title": "Live orders paused: account snapshot failing"
+  },
+  {
+    "alert_id": 1273,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nLasted: 6 s\nRecovery: Live snapshot recovered after 1 failed attempt(s). Live execution follows the arming state again.\nLast error: Live snapshot failed: ; retrying in 5s (consecutive_failures=1). Live execution is paused until a fresh snapshot loads; no restart is needed.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-16T18:56:57.052729+00:00",
+    "service": "trading-daemon",
+    "severity": "success",
+    "source": "trading",
+    "title": "Resolved: Live orders paused: account snapshot failing"
+  },
+  {
+    "alert_id": 1278,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Mainnet \u00b7 Hyperliquid <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-17T14:20:05.152459+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1279,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-17T14:20:14.922827+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1280,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\n2026-12-17 opened IBIT 10% at $25.84 (90% BOXX; IBIT $25.84, Disaster Stop $21.19).\nDate: 2026-12-17\nTarget: IBIT 10% (0.10x)\nETF price: $25.84\nIBIT / Disaster Stop: $25.84 / $21.19\nReason: Flip (-0.25Z)",
+    "delivery": "sent",
+    "occurred_at": "2026-12-17T16:50:45.989184+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Allocated IBIT 10% (0.10x)"
+  },
+  {
+    "alert_id": 1281,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Mainnet \u00b7 Hyperliquid <REDACTED_WALLET>\nType: Limit\nLimit: $45,721.00\nHours: Overnight session",
+    "delivery": "sent",
+    "occurred_at": "2026-12-17T16:50:47.319433+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Order placed: Buy 0.218742 BTC-PERP"
+  },
+  {
+    "alert_id": 1282,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Mainnet \u00b7 Hyperliquid <REDACTED_WALLET>\nSettled bar 2026-12-17 opened LONG BTC-PERP at $45,717.50 (+0.21874 BTC, stop $37,488.35).\nBar: 2026-12-17\nEntry price: $45,717.50\nDisaster Stop: $37,488.35\nTarget size: +0.21874 BTC (0.10x)\nTilt-Z: -0.25Z",
+    "delivery": "sent",
+    "occurred_at": "2026-12-17T16:50:47.786845+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "LONG BTC-PERP (0.10x)"
+  },
+  {
+    "alert_id": 1283,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Mainnet \u00b7 Hyperliquid <REDACTED_WALLET>\nReason: Hyperliquid order status canceled",
+    "delivery": "sent",
+    "occurred_at": "2026-12-17T16:51:04.701186+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Order cancelled: Buy 0.218742 BTC-PERP"
+  },
+  {
+    "alert_id": 1284,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Mainnet \u00b7 Hyperliquid <REDACTED_WALLET>\nType: Limit\nLimit: $45,753.00\nHours: Overnight session",
+    "delivery": "sent",
+    "occurred_at": "2026-12-17T16:51:06.048160+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Order placed: Buy 0.218742 BTC-PERP"
+  },
+  {
+    "alert_id": 1285,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Mainnet \u00b7 Hyperliquid <REDACTED_WALLET>\nReason: Hyperliquid order status canceled",
+    "delivery": "sent",
+    "occurred_at": "2026-12-17T16:51:23.110133+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Order cancelled: Buy 0.218742 BTC-PERP"
+  },
+  {
+    "alert_id": 1286,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Mainnet \u00b7 Hyperliquid <REDACTED_WALLET>\nValue: $10,009.41\nType: Limit",
+    "delivery": "sent",
+    "occurred_at": "2026-12-17T16:51:24.985200+00:00",
+    "service": "trading-daemon",
+    "severity": "success",
+    "source": "trading",
+    "title": "Bought 0.218742 BTC-PERP at $45,759.00"
+  },
+  {
+    "alert_id": 1287,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nEvery share was bought.\nAvg price: $25.86\nValue: $10,060.39\nOrders: 3\nPrice cap: $26.12\nPosition: 388.9682 shares (was 0, target 388.9682)\nStrategy reason: us_etf_tilt_z_bottom_scout_v3|buy|qty=388.9682|settled_1605z_signal",
+    "delivery": "sent",
+    "occurred_at": "2026-12-17T16:51:33.228807+00:00",
+    "service": "trading-daemon",
+    "severity": "success",
+    "source": "trading",
+    "title": "Bought 388.9682 IBIT at avg $25.86"
+  },
+  {
+    "alert_id": 1288,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nEvery share was bought.\nAvg price: $119.44\nValue: $4,385.52\nOrders: 2\nPrice cap: $119.63\nPosition: 757.5161 shares (was 720.7987, target 757.5161)\nStrategy reason: us_etf_tilt_z_bottom_scout_v3|buy|qty=757.5161|settled_1605z_signal",
+    "delivery": "sent",
+    "occurred_at": "2026-12-17T16:51:33.454191+00:00",
+    "service": "trading-daemon",
+    "severity": "success",
+    "source": "trading",
+    "title": "Bought 36.7173 BOXX at avg $119.44"
+  },
+  {
+    "alert_id": 1289,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nA resting sell stop at the broker; nothing was sold.\nNow: 388.9682 shares at $19.40\nStrategy reason: us_etf_tilt_z_bottom_scout_v3|broker_catastrophic_backstop",
+    "delivery": "sent",
+    "occurred_at": "2026-12-17T16:51:42.885262+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Stop placed: 388.9682 IBIT at $19.40"
+  },
+  {
+    "alert_id": 1292,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Mainnet \u00b7 Hyperliquid <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-17T17:19:31.675549+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1293,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nThe trading daemon started again without a clean shutdown; the session kept its state.\nOrders: Disarmed\nCode: unclean_restart / preserved_runtime_state\nWhat to do: Check positions and working orders against the broker in the dashboard.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-17T17:19:42.870197+00:00",
+    "service": "trading-daemon",
+    "severity": "warning",
+    "source": "trading",
+    "title": "Trading daemon restarted after a crash"
+  },
+  {
+    "alert_id": 1294,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Mainnet \u00b7 Hyperliquid <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-17T17:57:22.057315+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1295,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Mainnet \u00b7 Hyperliquid <REDACTED_WALLET>\nLog message: Hyperliquid virtual protective stop for BTC-PERP (long @ 37522.4) held by freshness guard: no mark quote available. Will not fire on stale prices.\nWhat to do: Nothing to do if it clears within a few minutes. If it lasts, check the session's market data in the dashboard.",
+    "delivery": "sent",
+    "occurred_at": "2026-12-17T17:57:22.219159+00:00",
+    "service": "trading-daemon",
+    "severity": "warning",
+    "source": "trading",
+    "title": "Hyperliquid virtual protective stop for BTC-PERP"
+  },
+  {
+    "alert_id": 1296,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-17T17:57:30.331328+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1301,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Mainnet \u00b7 Hyperliquid <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-17T18:21:03.247592+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1302,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-17T18:21:12.812401+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1303,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Mainnet \u00b7 Hyperliquid <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-17T19:33:15.414553+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1304,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Mainnet \u00b7 Hyperliquid <REDACTED_WALLET>\nA resting sell stop at the broker; nothing was sold.\nNow: 0.218742 BTC at $37,522.00\nStrategy reason: btc_tilt_z_bottom_scout_v2|protective_disaster_stop",
+    "delivery": "sent",
+    "occurred_at": "2026-12-17T19:33:16.094874+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Stop placed: 0.218742 BTC-PERP at $37,522.00"
+  },
+  {
+    "alert_id": 1305,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-17T19:33:23.542752+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1308,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Mainnet \u00b7 Hyperliquid <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-17T19:51:05.107909+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1309,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-17T19:51:13.385938+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1314,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Mainnet \u00b7 Hyperliquid <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-17T20:51:44.856074+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1315,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-17T20:51:55.125038+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1318,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Mainnet \u00b7 Hyperliquid <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-17T22:25:11.775286+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1319,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-17T22:25:26.151701+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1322,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Mainnet \u00b7 Hyperliquid <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-17T23:42:57.541018+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1323,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-17T23:43:11.326654+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1327,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Mainnet \u00b7 Hyperliquid <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-18T01:49:13.139410+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1328,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-18T01:49:27.720486+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1331,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Mainnet \u00b7 Hyperliquid <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-18T02:37:55.684895+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1332,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-18T02:38:08.965959+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1335,
+    "body": "Session #3: BTC Tilt-Z + Bottom Scout \u00b7 Hyperliquid Mainnet \u00b7 Hyperliquid <REDACTED_WALLET>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-18T03:33:39.290519+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  },
+  {
+    "alert_id": 1336,
+    "body": "Session #4: US ETF Tilt-Z + Bottom Scout \u00b7 Schwab (<REDACTED_ACCT>) \u00b7 Schwab live <REDACTED_ACCT>\nThe trading daemon restarted after a clean shutdown (a deploy or a planned restart); the session kept its state.\nOrders: Disarmed\nCode: compose_restart / preserved_runtime_state",
+    "delivery": "sent",
+    "occurred_at": "2026-12-18T03:33:54.370473+00:00",
+    "service": "trading-daemon",
+    "severity": "info",
+    "source": "trading",
+    "title": "Trading daemon restarted"
+  }
+]

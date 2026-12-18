@@ -1,0 +1,74 @@
+[
+  {
+    "allow_execution": false,
+    "completed_at": "2026-12-17 20:51:54.940278",
+    "created_at": "2026-12-17 20:51:54.650973",
+    "error": null,
+    "event_id": "s4_live_evt_4306",
+    "event_name": "start",
+    "runtime_generation": 0,
+    "sequence": 37723,
+    "state_changed": true,
+    "status": "completed"
+  },
+  {
+    "allow_execution": false,
+    "completed_at": "2026-12-17 22:25:25.932758",
+    "created_at": "2026-12-17 22:25:25.648193",
+    "error": null,
+    "event_id": "s4_live_evt_4934",
+    "event_name": "start",
+    "runtime_generation": 0,
+    "sequence": 38351,
+    "state_changed": true,
+    "status": "completed"
+  },
+  {
+    "allow_execution": false,
+    "completed_at": "2026-12-17 23:43:11.082385",
+    "created_at": "2026-12-17 23:43:10.797398",
+    "error": null,
+    "event_id": "s4_live_evt_5515",
+    "event_name": "start",
+    "runtime_generation": 0,
+    "sequence": 38932,
+    "state_changed": true,
+    "status": "completed"
+  },
+  {
+    "allow_execution": false,
+    "completed_at": "2026-12-18 01:49:27.499456",
+    "created_at": "2026-12-18 01:49:27.218138",
+    "error": null,
+    "event_id": "s4_live_evt_6345",
+    "event_name": "start",
+    "runtime_generation": 0,
+    "sequence": 39762,
+    "state_changed": true,
+    "status": "completed"
+  },
+  {
+    "allow_execution": false,
+    "completed_at": "2026-12-18 02:38:08.502328",
+    "created_at": "2026-12-18 02:38:08.217495",
+    "error": null,
+    "event_id": "s4_live_evt_6597",
+    "event_name": "start",
+    "runtime_generation": 0,
+    "sequence": 40014,
+    "state_changed": true,
+    "status": "completed"
+  },
+  {
+    "allow_execution": false,
+    "completed_at": "2026-12-18 03:33:54.128500",
+    "created_at": "2026-12-18 03:33:53.842336",
+    "error": null,
+    "event_id": "s4_live_evt_6898",
+    "event_name": "start",
+    "runtime_generation": 0,
+    "sequence": 40315,
+    "state_changed": true,
+    "status": "completed"
+  }
+]

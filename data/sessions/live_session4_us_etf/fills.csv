@@ -1,0 +1,6 @@
+id,order_id,symbol,qty,price,fee,mode,fill_ts,session_alias
+148,s4_live_ord_0006,BOXX,35.931945,119.44,0.0,live,2026-12-17 16:50:46.000000,live_session4_us_etf
+149,s4_live_ord_0005,IBIT,19.634942,25.8499,0.0,live,2026-12-17 16:50:46.000000,live_session4_us_etf
+150,s4_live_ord_0007,IBIT,187.906399,25.8604,0.0,live,2026-12-17 16:51:02.000000,live_session4_us_etf
+151,s4_live_ord_0008,IBIT,181.426868,25.8699,0.0,live,2026-12-17 16:51:17.000000,live_session4_us_etf
+153,s4_live_ord_0009,BOXX,0.785398,119.4399,0.0,live,2026-12-17 16:51:18.000000,live_session4_us_etf

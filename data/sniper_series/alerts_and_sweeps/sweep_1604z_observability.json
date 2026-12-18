@@ -1,0 +1,112 @@
+{
+  "as_of": "2026-12-18T07:24:52.454382+00:00",
+  "daily_1604_swept_bar": "2026-12-17",
+  "hourly_signals_rebuilt_at": "2026-12-18T07:24:52.454000+00:00",
+  "last_1604_sweep_summary": null,
+  "last_incremental_sync_at": "2026-12-18T07:03:00.118877+00:00",
+  "last_settled_16z_bar": "2026-12-17",
+  "notable_alert_settlement_timestamps": [
+    {
+      "bar_date": "2026-12-06",
+      "created_at": "2026-12-07T17:07:46Z",
+      "kind": "CONSENSUS_SHIFT",
+      "session_id": "hub",
+      "title": "16:00Z Consensus: SHORT"
+    },
+    {
+      "bar_date": "2026-12-07",
+      "created_at": "2026-12-07T20:27:03Z",
+      "kind": "CONSENSUS_SHIFT",
+      "session_id": "hub",
+      "title": "16:00Z Consensus: SHORT"
+    },
+    {
+      "bar_date": "2026-12-08",
+      "created_at": "2026-12-08T18:46:14Z",
+      "kind": "SIGNAL_FIRED",
+      "session_id": "us_etf_tilt_z_bottom_scout",
+      "title": "Signal Fired \u00b7 US ETF: 100% SGOV"
+    },
+    {
+      "bar_date": "2026-12-08",
+      "created_at": "2026-12-08T18:46:14Z",
+      "kind": "SIGNAL_FIRED",
+      "session_id": "btc_tilt_z_bottom_scout",
+      "title": "Signal Fired \u00b7 BTC-PERP: EXIT FLAT"
+    },
+    {
+      "bar_date": "2026-12-08",
+      "created_at": "2026-12-08T18:46:14Z",
+      "kind": "CONSENSUS_SHIFT",
+      "session_id": "hub",
+      "title": "16:00Z Consensus: FLAT"
+    },
+    {
+      "bar_date": "2026-12-08",
+      "created_at": "2026-12-09T05:36:20Z",
+      "kind": "SIGNAL_FIRED",
+      "session_id": "us_etf_tilt_z_bottom_scout",
+      "title": "Signal Fired \u00b7 US ETF: 100% SGOV (+85.8%)"
+    },
+    {
+      "bar_date": "2026-12-08",
+      "created_at": "2026-12-09T05:36:20Z",
+      "kind": "SIGNAL_FIRED",
+      "session_id": "btc_tilt_z_bottom_scout",
+      "title": "Signal Fired \u00b7 BTC-PERP: CASH (+85.8%)"
+    },
+    {
+      "bar_date": "2026-12-08",
+      "created_at": "2026-12-09T13:02:09Z",
+      "kind": "SIGNAL_FIRED",
+      "session_id": "us_etf_tilt_z_bottom_scout",
+      "title": "Signal Fired \u00b7 US ETF: 100% SGOV (+85.9%)"
+    },
+    {
+      "bar_date": "2026-12-08",
+      "created_at": "2026-12-09T13:02:09Z",
+      "kind": "SIGNAL_FIRED",
+      "session_id": "btc_tilt_z_bottom_scout",
+      "title": "Signal Fired \u00b7 BTC-PERP: CASH (+85.9%)"
+    },
+    {
+      "bar_date": "2026-12-17",
+      "created_at": "2026-12-17T16:50:45Z",
+      "kind": "SIGNAL_FIRED",
+      "session_id": "us_etf_tilt_z_bottom_scout",
+      "title": "Signal Fired \u00b7 US ETF: BTM IBIT 10% (0.10x)"
+    },
+    {
+      "bar_date": "2026-12-17",
+      "created_at": "2026-12-17T16:50:45Z",
+      "kind": "SIGNAL_FIRED",
+      "session_id": "btc_tilt_z_bottom_scout",
+      "title": "Signal Fired \u00b7 BTC-PERP: BTM LONG 0.10x (10%)"
+    },
+    {
+      "bar_date": "2026-12-17",
+      "created_at": "2026-12-17T16:50:45Z",
+      "kind": "CONSENSUS_SHIFT",
+      "session_id": "hub",
+      "title": "16:00Z Consensus: LONG"
+    },
+    {
+      "bar_date": "2026-12-17",
+      "created_at": "2026-12-17T16:50:45Z",
+      "kind": "BOTTOM_SCOUT_FIRE",
+      "session_id": "hub",
+      "title": "Bottom Scout Bullish Fire!"
+    }
+  ],
+  "settling_16z_bar": "",
+  "settling_16z_started_at": "",
+  "signals_rebuilt_at": "2026-12-18T07:03:00.118000+00:00",
+  "watermark_repair_settled_bar": "2026-12-17",
+  "worker_daily_sweep": {
+    "active": null,
+    "last_completed": null
+  },
+  "worker_pacer_backoff_sec": 0.0,
+  "worker_parity_mismatches": 0,
+  "worker_sweep_pending_reason": null
+}

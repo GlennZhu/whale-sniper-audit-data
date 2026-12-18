@@ -1,0 +1,684 @@
+{
+  "daily_1604_swept_bar": "2026-12-17",
+  "feature_store_as_of": "2026-12-18T07:24:52.454382+00:00",
+  "feature_store_revision": "20073",
+  "file_count": 147,
+  "files": {
+    ".gitignore": {
+      "bytes": 67,
+      "sha256": "c2f55a012c0d8a8445d1acc57afa9f92d8880f43287a815acb1e935923f14da7"
+    },
+    "README.md": {
+      "bytes": 9857,
+      "sha256": "c84651513d824bd6eeb7146adde91e382bf0f9fb14b380c6f49a237b9a39e4e2"
+    },
+    "data/l1_feature_store/btc_candles_16z.csv": {
+      "bytes": 127153,
+      "rows": 1448,
+      "sha256": "bd432b21b4f6ae5b1032ff138b17316173b35955f0c9c412bb4b1d4438c5c77d"
+    },
+    "data/l1_feature_store/btc_candles_1h.csv": {
+      "bytes": 464294,
+      "rows": 5500,
+      "sha256": "e97da2750d70e9bdb2e95135121060d47666b2f26d8bff2b6fdcac050bdcf6ea"
+    },
+    "data/l1_feature_store/btc_exchange_oi_daily.csv": {
+      "bytes": 1876,
+      "rows": 28,
+      "sha256": "4c1546684441e7df65a8ff31c9d631ed62f6aab5078b0829001bef2621da3b31"
+    },
+    "data/l1_feature_store/engine_wallet_summary.csv": {
+      "bytes": 1282773,
+      "rows": 5775,
+      "sha256": "cd41527b1eda1094961fa855fce81c60d26dcb161ddecc83b9dfebbb8a5db3b9"
+    },
+    "data/l1_feature_store/l1_daily_signals.csv": {
+      "bytes": 49758,
+      "rows": 507,
+      "sha256": "fd3f094081959371d65ac8fd190e7a0736cbdb1cce572e1b7cfb9bbc5d38b3bb"
+    },
+    "data/l1_feature_store/l1_hourly_signals.csv": {
+      "bytes": 89330,
+      "rows": 800,
+      "sha256": "0b73dfcb576e19c6b80462e3745de137adae140ef934e052507a3bd77652d7e2"
+    },
+    "data/l1_feature_store/raw_whale_ledgers/engine_wallet_daily_contrib.csv.gz": {
+      "bytes": 1405889,
+      "rows": 237376,
+      "sha256": "81c67250b751fec8234c00eb078df26b484bd97827881a81523e64baf9cc62c8"
+    },
+    "data/l1_feature_store/raw_whale_ledgers/engine_wallet_hourly_contrib.csv.gz": {
+      "bytes": 1856131,
+      "rows": 511625,
+      "sha256": "6e20a7d392803ae220d64c54a2bf45cbeb347dfb2b0364bf0516db6279c61a96"
+    },
+    "data/l1_feature_store/raw_whale_ledgers/wallet_av_history.csv.gz": {
+      "bytes": 10381738,
+      "rows": 472069,
+      "sha256": "6b211c35a4316fcd8c0f7f12b885f7ee5a8e9c5020796c0a342d0495186c5bf1"
+    },
+    "data/l1_feature_store/raw_whale_ledgers/wallet_btc_fills.csv.gz": {
+      "bytes": 30075214,
+      "rows": 1869229,
+      "sha256": "9ccf98f282db09131d877525bd0470bdc494a3c8994fd0c425140a152d335310"
+    },
+    "data/l1_feature_store/raw_whale_ledgers/wallet_daily_funding_szi.csv.gz": {
+      "bytes": 2058385,
+      "rows": 206695,
+      "sha256": "39a3e6932caa7a7ae513207124d18567409ce637876d0f2df9f8c633374837e6"
+    },
+    "data/l1_feature_store/raw_whale_ledgers/wallet_hourly_funding_szi.csv.gz": {
+      "bytes": 1152909,
+      "rows": 135447,
+      "sha256": "daafdacf17084ab874f884d9acb6bc86d18a1e620df8b6d21d2c0d8287ff514d"
+    },
+    "data/l1_feature_store/raw_whale_ledgers/wallet_live_hourly_szi.csv.gz": {
+      "bytes": 405981,
+      "rows": 35965,
+      "sha256": "edf656558d8a4211999bd221b538f4a9b023e150c497aab63184d1a9fe23ff59"
+    },
+    "data/l1_feature_store/raw_whale_ledgers/wallet_spot_ubtc_daily.csv.gz": {
+      "bytes": 323196,
+      "rows": 33277,
+      "sha256": "b8ba17e4ce29741a8ef84c6846487e8be75132f61450e7bc827fa56624a0781c"
+    },
+    "data/l1_feature_store/schema.sql": {
+      "bytes": 6968,
+      "sha256": "a0fd95ded5d5b5330eea86292277df55ce55498fbe8647b002090f405ecdfa2a"
+    },
+    "data/l1_feature_store/store_metadata.json": {
+      "bytes": 13418,
+      "sha256": "747e82e45d9476abdab47339f926de7da44db58ab78def0ed46f12dc623cc4de"
+    },
+    "data/l1_feature_store/us_etf_daily.csv": {
+      "bytes": 229056,
+      "rows": 2578,
+      "sha256": "e9e279f6eb29bd02f299b51d9f9cdb42fcd32a67df05df9a193bac160ce46aa8"
+    },
+    "data/l1_feature_store/wallet_dirty.csv": {
+      "bytes": 26,
+      "rows": 0,
+      "sha256": "fdf67eb23a080167574671bfdc2fb16b9ea49935740823facc1055ff4214e865"
+    },
+    "data/l1_feature_store/wallet_epoch_fill_repairs.csv": {
+      "bytes": 22,
+      "rows": 0,
+      "sha256": "863a851e687c161e2bf7541eb5d6b88506c0d510e10d24142d782895a6b0c52a"
+    },
+    "data/l1_feature_store/wallet_funding_repairs.csv": {
+      "bytes": 134570,
+      "rows": 1677,
+      "sha256": "780b444c58a11fde13f5e3820d8826fc80e3e81f20fab70a528f02b33d550cad"
+    },
+    "data/l1_feature_store/wallet_jobs.csv": {
+      "bytes": 227346,
+      "rows": 2115,
+      "sha256": "4368bf963a2e5085c88242cbf33d43715b3e75fc78cabafa31150bbd043f3176"
+    },
+    "data/l1_feature_store/wallets.csv": {
+      "bytes": 1067158,
+      "rows": 5775,
+      "sha256": "96857267061ca45fb567d2486346011c9daadcf284bc61d0f64e0ef326ac6126"
+    },
+    "data/logs/api_server_whale_sniper.log": {
+      "bytes": 7314,
+      "rows": 48,
+      "sha256": "505638ed0f46c9ae748a849c811061d4d861cc3b11e44d6ee52b193c1c0bbe17"
+    },
+    "data/logs/hl_l1_worker.log": {
+      "bytes": 11384,
+      "rows": 32,
+      "sha256": "3ae9252033acf6ca0022f4f75cb2893be93ff5e586294d4ee251ef6c3665e1f7"
+    },
+    "data/logs/platform_alerts_whale_sniper.json": {
+      "bytes": 146182,
+      "rows": 259,
+      "sha256": "4f757eead1e22af7ecc550fe9305d69f27d9ec4c54fd02a301ab2286c43deb49"
+    },
+    "data/logs/strategy_service_whale_sniper.log": {
+      "bytes": 923,
+      "rows": 6,
+      "sha256": "a3287b2062308beddb25676a4e0f3b6e386d28b0eca5fd8bfa09f7832c038aff"
+    },
+    "data/logs/trading_daemon_whale_sniper.log": {
+      "bytes": 145404,
+      "rows": 944,
+      "sha256": "6ec60d5ef0b43fee1ad435983b5aa87a52dbecaf5e8795ca0dbe67c262c36503"
+    },
+    "data/sessions/historical_rehearsals/paper_session3_btc_perp/dashboard_numeric_series.json": {
+      "bytes": 253453,
+      "sha256": "d8c0de2763667174669e38b6c87709e647fa75d12798af18d778328664790a84"
+    },
+    "data/sessions/historical_rehearsals/paper_session3_btc_perp/event_deliveries_notable.json": {
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "data/sessions/historical_rehearsals/paper_session3_btc_perp/event_deliveries_timeline.csv": {
+      "bytes": 198,
+      "rows": 0,
+      "sha256": "b137d928aa0e85e8ee88751fdd9cd05dfac8b6e13d8aff5add77665be786ebb8"
+    },
+    "data/sessions/historical_rehearsals/paper_session3_btc_perp/fills.csv": {
+      "bytes": 61,
+      "rows": 0,
+      "sha256": "d83a4c2bfa3635f764b73b526eff7736ca90243cd2e9e93f95a62acc14cd7964"
+    },
+    "data/sessions/historical_rehearsals/paper_session3_btc_perp/fills.json": {
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "data/sessions/historical_rehearsals/paper_session3_btc_perp/orders.csv": {
+      "bytes": 168,
+      "rows": 0,
+      "sha256": "74699bbf28978dad030a738885a3e9d83d2d17f7e6c379b9d3aeebafaf721733"
+    },
+    "data/sessions/historical_rehearsals/paper_session3_btc_perp/orders.json": {
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "data/sessions/historical_rehearsals/paper_session3_btc_perp/portfolio_current.json": {
+      "bytes": 256,
+      "sha256": "db8181c485a689e7716b49c6456f9989eae63f1636bf15b2794bdfc4594b7b9b"
+    },
+    "data/sessions/historical_rehearsals/paper_session3_btc_perp/portfolio_daily_settlements.csv": {
+      "bytes": 219,
+      "rows": 1,
+      "sha256": "f39c2f02b5e421d741a950a174e349e4a5c68d19c46f04e86a8682f0100620f5"
+    },
+    "data/sessions/historical_rehearsals/paper_session3_btc_perp/portfolio_snapshots.csv": {
+      "bytes": 12773,
+      "rows": 131,
+      "sha256": "22181fb7f115a0645d545c8f60ef7084262bd68a76fafcc007173be7b6382606"
+    },
+    "data/sessions/historical_rehearsals/paper_session3_btc_perp/positions.csv": {
+      "bytes": 88,
+      "rows": 0,
+      "sha256": "e0d8235c4e817880fac6e6402c39672499fecaac99cc5fdd536492c5f0ddec3d"
+    },
+    "data/sessions/historical_rehearsals/paper_session3_btc_perp/positions.json": {
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "data/sessions/historical_rehearsals/paper_session3_btc_perp/risk_events.json": {
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "data/sessions/historical_rehearsals/paper_session3_btc_perp/session_meta.json": {
+      "bytes": 500,
+      "sha256": "5c94631d773f8a9ea61c2c205a0c60c1834402c7ed5aa37d7b5183431039b349"
+    },
+    "data/sessions/historical_rehearsals/paper_session3_btc_perp/signals.csv": {
+      "bytes": 7145,
+      "rows": 45,
+      "sha256": "f1d64b8928e08152390e5514094e2e0509888cc3643066cbc49e3ca9e4b1a112"
+    },
+    "data/sessions/historical_rehearsals/paper_session3_btc_perp/strategy_state_snapshot.json": {
+      "bytes": 658,
+      "sha256": "c52e18168bb0ee96b288893fc1cbd814273bc60bfd560c56c164d4d717a7ab1b"
+    },
+    "data/sessions/historical_rehearsals/paper_session3_btc_perp/system_logs.csv": {
+      "bytes": 37962,
+      "rows": 175,
+      "sha256": "47ddb609cfa3fdcea8d454c0cf4569fe8f8ba2f2d9d4d852c8aaf2c2a49cbe0c"
+    },
+    "data/sessions/historical_rehearsals/paper_session4_us_etf/dashboard_numeric_series.json": {
+      "bytes": 252225,
+      "sha256": "dec18988d48189971fbfbddc40125b75be716a73329d1e02fe01372b643e9d23"
+    },
+    "data/sessions/historical_rehearsals/paper_session4_us_etf/event_deliveries_notable.json": {
+      "bytes": 330,
+      "sha256": "d8d39a1bb9451c96bd908086342e55982011a573de887dd89082dd6f58f9834a"
+    },
+    "data/sessions/historical_rehearsals/paper_session4_us_etf/event_deliveries_timeline.csv": {
+      "bytes": 467140,
+      "rows": 4096,
+      "sha256": "d0ec397f8f4469532c548a2899bdaeb7dd7ba7d6a785ae2e2813f1b698eb5c80"
+    },
+    "data/sessions/historical_rehearsals/paper_session4_us_etf/fills.csv": {
+      "bytes": 1413,
+      "rows": 13,
+      "sha256": "ead9706f9ff7e1f623c040989b906671886f2591bdfad6e7d58bd65025b867af"
+    },
+    "data/sessions/historical_rehearsals/paper_session4_us_etf/fills.json": {
+      "bytes": 3292,
+      "sha256": "1d0ff9b627686dda9cf77fafc9bdeba573c2e31d89edc0c1449760433d4401cb"
+    },
+    "data/sessions/historical_rehearsals/paper_session4_us_etf/orders.csv": {
+      "bytes": 9341,
+      "rows": 13,
+      "sha256": "eaa107cd8c6408f3ff9d157c586c01505507e901b8f9a7c373a6853ca2d298cf"
+    },
+    "data/sessions/historical_rehearsals/paper_session4_us_etf/orders.json": {
+      "bytes": 14201,
+      "sha256": "af95b61cbc029cdf11ad1ab7fc34dfd603b2a1d1bf60ec8d86cc859c894a4e69"
+    },
+    "data/sessions/historical_rehearsals/paper_session4_us_etf/portfolio_current.json": {
+      "bytes": 254,
+      "sha256": "f5976227b1161a0c6db317d3ba0a724ffa8bfff595782eaeb5d71b898d1fab2d"
+    },
+    "data/sessions/historical_rehearsals/paper_session4_us_etf/portfolio_daily_settlements.csv": {
+      "bytes": 737,
+      "rows": 5,
+      "sha256": "cb55ec4f94c2a91b8ae6829419e59b08e2a0ee1887195453d473e7d2719c76d5"
+    },
+    "data/sessions/historical_rehearsals/paper_session4_us_etf/portfolio_snapshots.csv": {
+      "bytes": 140959,
+      "rows": 1495,
+      "sha256": "dc715513b90e56aeeefe6ff51719e19298a19dae3b217738605bf5a95acb2899"
+    },
+    "data/sessions/historical_rehearsals/paper_session4_us_etf/positions.csv": {
+      "bytes": 191,
+      "rows": 1,
+      "sha256": "546fcd3c67fea511737b9d8d0a55c3c2ebd6666f192c085b4e12846796eec528"
+    },
+    "data/sessions/historical_rehearsals/paper_session4_us_etf/positions.json": {
+      "bytes": 288,
+      "sha256": "8bd9cd0b3bacf9e752c82a9e7b70b7a74642bea8ee588ebe5fcf749b0df01f6d"
+    },
+    "data/sessions/historical_rehearsals/paper_session4_us_etf/risk_events.json": {
+      "bytes": 958,
+      "sha256": "b0492fe14535fd519505b76840bf2af8e2e72f59cba90cc8fd39e8e2dc5c48d8"
+    },
+    "data/sessions/historical_rehearsals/paper_session4_us_etf/session_meta.json": {
+      "bytes": 501,
+      "sha256": "63bf38059fe089d80515d8b5b862bd9d76e9f9ff8c302cb465c45b791ad537cd"
+    },
+    "data/sessions/historical_rehearsals/paper_session4_us_etf/signals.csv": {
+      "bytes": 1274,
+      "rows": 7,
+      "sha256": "223cc1bbb145dc9e1cfe52822ba5574980a10153c5a3b318d1ded43ba108b6e3"
+    },
+    "data/sessions/historical_rehearsals/paper_session4_us_etf/strategy_state_snapshot.json": {
+      "bytes": 3066,
+      "sha256": "e8e20dd7eab5bf7e09423161e5de872217b1e6702b47471a19d1a762948c4870"
+    },
+    "data/sessions/historical_rehearsals/paper_session4_us_etf/system_logs.csv": {
+      "bytes": 744836,
+      "rows": 3905,
+      "sha256": "1123ca072921f39b245e712785cefc02fa76ef9cd3fbfdcebf6229e29c672fdd"
+    },
+    "data/sessions/historical_rehearsals/testnet_session3_btc_perp/dashboard_numeric_series.json": {
+      "bytes": 252543,
+      "sha256": "57f7d80744c366f554de709508fcc7150c6c8b7e4ccf385d1fc72a7efedd7d92"
+    },
+    "data/sessions/historical_rehearsals/testnet_session3_btc_perp/event_deliveries_notable.json": {
+      "bytes": 328,
+      "sha256": "b9bfe64f5be90d113c45ac4597fcffc1a19bb7acc481967e8cb024d60cfe2a91"
+    },
+    "data/sessions/historical_rehearsals/testnet_session3_btc_perp/event_deliveries_timeline.csv": {
+      "bytes": 459699,
+      "rows": 4096,
+      "sha256": "26d94317ce22b5044309922f4fc4d1e74b3629501f793b66873790c1f699d7f1"
+    },
+    "data/sessions/historical_rehearsals/testnet_session3_btc_perp/fills.csv": {
+      "bytes": 61,
+      "rows": 0,
+      "sha256": "d83a4c2bfa3635f764b73b526eff7736ca90243cd2e9e93f95a62acc14cd7964"
+    },
+    "data/sessions/historical_rehearsals/testnet_session3_btc_perp/fills.json": {
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "data/sessions/historical_rehearsals/testnet_session3_btc_perp/orders.csv": {
+      "bytes": 168,
+      "rows": 0,
+      "sha256": "74699bbf28978dad030a738885a3e9d83d2d17f7e6c379b9d3aeebafaf721733"
+    },
+    "data/sessions/historical_rehearsals/testnet_session3_btc_perp/orders.json": {
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "data/sessions/historical_rehearsals/testnet_session3_btc_perp/portfolio_current.json": {
+      "bytes": 259,
+      "sha256": "02015ec8bd00737fdd5bf5cac25dc00541f31dea6455f146cc6ea7a6950e6a37"
+    },
+    "data/sessions/historical_rehearsals/testnet_session3_btc_perp/portfolio_daily_settlements.csv": {
+      "bytes": 750,
+      "rows": 5,
+      "sha256": "9cc6dc4487fa5697a4537783601dd290679440f422354bf3c99b088ed20a82b2"
+    },
+    "data/sessions/historical_rehearsals/testnet_session3_btc_perp/portfolio_snapshots.csv": {
+      "bytes": 131634,
+      "rows": 1316,
+      "sha256": "4dac24f2d20f8bb704b2f90439ba67029e55893b9b4d69f0b427f10d69ec51a9"
+    },
+    "data/sessions/historical_rehearsals/testnet_session3_btc_perp/positions.csv": {
+      "bytes": 88,
+      "rows": 0,
+      "sha256": "e0d8235c4e817880fac6e6402c39672499fecaac99cc5fdd536492c5f0ddec3d"
+    },
+    "data/sessions/historical_rehearsals/testnet_session3_btc_perp/positions.json": {
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "data/sessions/historical_rehearsals/testnet_session3_btc_perp/risk_events.json": {
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "data/sessions/historical_rehearsals/testnet_session3_btc_perp/session_meta.json": {
+      "bytes": 642,
+      "sha256": "1ca8e53bccb7bc39a981f7f8e99855bbf28a98a3488e9789e5d35fc83dce4d95"
+    },
+    "data/sessions/historical_rehearsals/testnet_session3_btc_perp/signals.csv": {
+      "bytes": 26690,
+      "rows": 167,
+      "sha256": "13084b17cc4a70f7d36b892a2bf4c4654cc533a2fea29bc35c7b7447a0b32127"
+    },
+    "data/sessions/historical_rehearsals/testnet_session3_btc_perp/strategy_state_snapshot.json": {
+      "bytes": 2595,
+      "sha256": "6ca770cd30ae232db6fa4fec597779bc76cd3c52e62e31b5d40445863d569eab"
+    },
+    "data/sessions/historical_rehearsals/testnet_session3_btc_perp/system_logs.csv": {
+      "bytes": 537902,
+      "rows": 2389,
+      "sha256": "f5947d0f7d5a77bdf6de718ac9b46700e65b0b71f1b5a03c6ef587dcc65c9f08"
+    },
+    "data/sessions/live_session3_btc_perp/dashboard_numeric_series.json": {
+      "bytes": 262428,
+      "sha256": "4270199fedb07083bf58855bf11ab583db430b77680f487ac85cde70faedcb65"
+    },
+    "data/sessions/live_session3_btc_perp/event_deliveries_notable.json": {
+      "bytes": 2595,
+      "sha256": "1f301afe5c91feaba928b26388ac73391c7685e4bb063e97b3ab5081381b249d"
+    },
+    "data/sessions/live_session3_btc_perp/event_deliveries_timeline.csv": {
+      "bytes": 455055,
+      "rows": 4111,
+      "sha256": "2ac68084cc1d0019c3f46889dbe6925c87b975758f1c35589cc4d30052c8cd33"
+    },
+    "data/sessions/live_session3_btc_perp/fills.csv": {
+      "bytes": 171,
+      "rows": 1,
+      "sha256": "dc4c4420948921e94ad43a4e72f437fb0c1b2cc25a01563a6e923e70309dabd4"
+    },
+    "data/sessions/live_session3_btc_perp/fills.json": {
+      "bytes": 262,
+      "sha256": "8d565e8e527180d42673c989cc4b0c7d3d1a673b16a9eaf42c612c4438585696"
+    },
+    "data/sessions/live_session3_btc_perp/orders.csv": {
+      "bytes": 3764,
+      "rows": 4,
+      "sha256": "cff471aedd1fe875397b8964a083f25040ac8e12e306d11c7e7b7757966d0d4f"
+    },
+    "data/sessions/live_session3_btc_perp/orders.json": {
+      "bytes": 5303,
+      "sha256": "e68471c1376e22bdf75b22a6072a2b2458cedd9fe2d8e95efabde7ea9f5bbb6f"
+    },
+    "data/sessions/live_session3_btc_perp/portfolio_current.json": {
+      "bytes": 258,
+      "sha256": "a6b4bec48fae4f6fa0237afbec98a55815e82b7ed65aa9fec815fb3af40d9898"
+    },
+    "data/sessions/live_session3_btc_perp/portfolio_daily_settlements.csv": {
+      "bytes": 865,
+      "rows": 6,
+      "sha256": "79426635f98621fd8bf2eeeffa65b80823b95ac4382411a09262bbb4b0d0ab12"
+    },
+    "data/sessions/live_session3_btc_perp/portfolio_snapshots.csv": {
+      "bytes": 153968,
+      "rows": 1585,
+      "sha256": "ac63f7fe0595355716f6ac32eb3653b7446be0df827f210f7c09f8f509a7d644"
+    },
+    "data/sessions/live_session3_btc_perp/positions.csv": {
+      "bytes": 201,
+      "rows": 1,
+      "sha256": "d533c13369ac3de88d6bb517857be4e4ec1e1f88b7bfe711d57ebeb41cd15aab"
+    },
+    "data/sessions/live_session3_btc_perp/positions.json": {
+      "bytes": 298,
+      "sha256": "e3801f1f1cb62bd1c3db17c7be83c7cd57e7da932830118da91b24af29f5d80c"
+    },
+    "data/sessions/live_session3_btc_perp/risk_events.json": {
+      "bytes": 374,
+      "sha256": "f99463e3f592ccbd91acc6349e750f0ede3b3df3a49983641ad85156e7484c34"
+    },
+    "data/sessions/live_session3_btc_perp/session_meta.json": {
+      "bytes": 837,
+      "sha256": "8712f1197102856321a1a2c5563330c15f51801391051448d2890ab5e3c7d5b1"
+    },
+    "data/sessions/live_session3_btc_perp/signals.csv": {
+      "bytes": 12954,
+      "rows": 75,
+      "sha256": "a7f34cb15c0d60544c39c9637f7bfc7cc914d540d82d734c32a0c52ff769601d"
+    },
+    "data/sessions/live_session3_btc_perp/strategy_state_snapshot.json": {
+      "bytes": 3471,
+      "sha256": "3649372dbc335dcce8b98fd798f6be184454b5437081f37a9c593a50772292e1"
+    },
+    "data/sessions/live_session3_btc_perp/system_logs.csv": {
+      "bytes": 127841,
+      "rows": 955,
+      "sha256": "962f716b8b778a36e0762ab2a3861c1f6a098d07c83fa3b6db017897a81ab8b8"
+    },
+    "data/sessions/live_session4_us_etf/dashboard_numeric_series.json": {
+      "bytes": 265710,
+      "sha256": "2657ecfd9a0c5135b65328dbe1b71a56f536ffe48105a1d59807b8f34254a8f2"
+    },
+    "data/sessions/live_session4_us_etf/event_deliveries_notable.json": {
+      "bytes": 1947,
+      "sha256": "26a1ebd85fa3a1681a8920d521a18878221993143211f5acd0133c2d5c8e15c9"
+    },
+    "data/sessions/live_session4_us_etf/event_deliveries_timeline.csv": {
+      "bytes": 454071,
+      "rows": 4111,
+      "sha256": "bc74b257d2ae9758a3bdced2f975d766cb2eece8afe48c121b9e04badba4ce56"
+    },
+    "data/sessions/live_session4_us_etf/fills.csv": {
+      "bytes": 572,
+      "rows": 5,
+      "sha256": "66cd6a186e5284af4ed8e1a4c35022621dcd0f96d38b5c9a8efc73c7fc9b1613"
+    },
+    "data/sessions/live_session4_us_etf/fills.json": {
+      "bytes": 1259,
+      "sha256": "202bbd0f167dadfa5b6cf7b72b6bd673842ee2a5b8bb71cf7f45cbdfa6d9cd1f"
+    },
+    "data/sessions/live_session4_us_etf/orders.csv": {
+      "bytes": 4570,
+      "rows": 6,
+      "sha256": "a666bce410f45e440c24d099ea716b3e165ff55f2222b397dec43fb6d2d79a6b"
+    },
+    "data/sessions/live_session4_us_etf/orders.json": {
+      "bytes": 6733,
+      "sha256": "95c804f7f3f846d943ab590f7fdd227f7e94abf5ccd524b717f88655b834e486"
+    },
+    "data/sessions/live_session4_us_etf/portfolio_current.json": {
+      "bytes": 252,
+      "sha256": "7c857deaf87f4d5a9bf863127e1fb8276cc3370b0851a199a9f4f50d4d97885e"
+    },
+    "data/sessions/live_session4_us_etf/portfolio_daily_settlements.csv": {
+      "bytes": 602,
+      "rows": 4,
+      "sha256": "e60ff9206645c45816b2819435bf2f89d84175733af949ca6bcbace4b6fab907"
+    },
+    "data/sessions/live_session4_us_etf/portfolio_snapshots.csv": {
+      "bytes": 116460,
+      "rows": 1326,
+      "sha256": "96484e62e733f6ecfb612b3212bb2505dc408f9ae0159d1b7aa51931d30de7f2"
+    },
+    "data/sessions/live_session4_us_etf/positions.csv": {
+      "bytes": 331,
+      "rows": 2,
+      "sha256": "492cc5956621b2a9821fafe86915fcfdd321dac80d3f05d0741f285564a64916"
+    },
+    "data/sessions/live_session4_us_etf/positions.json": {
+      "bytes": 610,
+      "sha256": "e2b61d8c3acdaaf8a598a21a46ac346f666db3c76bf2e8c2f208a3f9d71bec2d"
+    },
+    "data/sessions/live_session4_us_etf/risk_events.json": {
+      "bytes": 644,
+      "sha256": "099629106d78593b78ddc3c3b0b62a7016ef443d90f43b6b720a507fe4286caa"
+    },
+    "data/sessions/live_session4_us_etf/session_meta.json": {
+      "bytes": 1012,
+      "sha256": "7eeda143e3a8ce8dd96e61c03b042c8dbe6ebf6bc46af2199402792958fdfbb7"
+    },
+    "data/sessions/live_session4_us_etf/signals.csv": {
+      "bytes": 443,
+      "rows": 2,
+      "sha256": "664a3b27a9f074fdbbeed21816f9f4d2633a67fc4ad37f8f028a50dc2a04f696"
+    },
+    "data/sessions/live_session4_us_etf/strategy_state_snapshot.json": {
+      "bytes": 5523,
+      "sha256": "bd4bfc7f8c678b9d024d74fbf60d3cc1a48dd8c182279e94539458ff7ca6d782"
+    },
+    "data/sessions/live_session4_us_etf/system_logs.csv": {
+      "bytes": 103738,
+      "rows": 652,
+      "sha256": "6f0fd765be79bcbf39c548d423300c1ced80ca5a75ceb55eb6ebcf54e72d967f"
+    },
+    "data/sniper_series/alerts_and_sweeps/sniper_alert_state.json": {
+      "bytes": 214,
+      "sha256": "62064240344e9b92a03e054d8dc39592c1039360790fbc727db378362897af67"
+    },
+    "data/sniper_series/alerts_and_sweeps/sniper_alerts.csv": {
+      "bytes": 6249,
+      "rows": 25,
+      "sha256": "04866dc761f1a6fa653e90f4f7d8e69ca26914817b410dff2c6af717f852b1d0"
+    },
+    "data/sniper_series/alerts_and_sweeps/sweep_1604z_observability.json": {
+      "bytes": 3486,
+      "sha256": "3a3788f25b0f62f8ab7094560ea3542bf1fe054fa3f8d39ec3e5589d6b5683b9"
+    },
+    "data/sniper_series/daily_16z_enriched_series.csv": {
+      "bytes": 357678,
+      "rows": 1448,
+      "sha256": "abae4816e9f5566afb2dcf692ec9824697852948fd7378aa2ef1acdc824553fd"
+    },
+    "data/sniper_series/guardrail_1x_reference_trace.csv": {
+      "bytes": 21458,
+      "rows": 506,
+      "sha256": "8d54c5948a69c98f7e04fe9f40f5889b29edd8c5cb4bd6d601c562965a4d7f05"
+    },
+    "data/sniper_series/hourly_1h_enriched_series.csv": {
+      "bytes": 118845,
+      "rows": 800,
+      "sha256": "77470fc927d8726948e3d1efecc30451daff13f66a81e13c8bc7c325fdf19e7c"
+    },
+    "data/sniper_series/simulation_summaries.json": {
+      "bytes": 17676,
+      "sha256": "81ee75de0bf288578cee337a1ce71db7dd4fdee657a93be2648ac4b4c045b7ff"
+    },
+    "data/sniper_series/simulations/session3_btc_perp_d90_annotations.csv": {
+      "bytes": 301,
+      "rows": 4,
+      "sha256": "5d95cef44a5a4bf557c963d6fa030355174a9425f3e4446c3092e58b13424567"
+    },
+    "data/sniper_series/simulations/session3_btc_perp_d90_daily_trace.csv": {
+      "bytes": 3808,
+      "rows": 91,
+      "sha256": "a8f42b1fb667e39b13b5c23f5b1de79890ce0c39705a3ecbe4437ce33ff80e98"
+    },
+    "data/sniper_series/simulations/session3_btc_perp_d90_trades.json": {
+      "bytes": 1026,
+      "sha256": "5d0c0c511b6a7747032c6eb599bd791aaf587d5410f0dd8ae1baaa7731bb797e"
+    },
+    "data/sniper_series/simulations/session3_btc_perp_full_l1_annotations.csv": {
+      "bytes": 1854,
+      "rows": 29,
+      "sha256": "736909bcb2ddcbe1a4e3dd88f42b6e9e393cefa7060981eefbd600fcf3605289"
+    },
+    "data/sniper_series/simulations/session3_btc_perp_full_l1_daily_trace.csv": {
+      "bytes": 21516,
+      "rows": 506,
+      "sha256": "0242cc780b28d1ada61c5960730b423e9723eb1ce1652ce11e8415015631f91f"
+    },
+    "data/sniper_series/simulations/session3_btc_perp_full_l1_trades.json": {
+      "bytes": 5340,
+      "sha256": "a6abce6ab523ea9490e9d48d8512d17d67a22ec76a4e6bbb337589dc5433e1a6"
+    },
+    "data/sniper_series/simulations/session3_btc_perp_live_paper_annotations.csv": {
+      "bytes": 237,
+      "rows": 3,
+      "sha256": "0c28c80f4146386bf0c1d047402eafedc0f9459413ae5e43c2848b2145897c58"
+    },
+    "data/sniper_series/simulations/session3_btc_perp_live_paper_daily_trace.csv": {
+      "bytes": 767,
+      "rows": 17,
+      "sha256": "5f129be0f760eeada1aeed4525fcd11c608c543826bd0deeeff6bbbee8819454"
+    },
+    "data/sniper_series/simulations/session3_btc_perp_live_paper_trades.json": {
+      "bytes": 1031,
+      "sha256": "322e0fe6790aa1fcdba85d096cc583e65b77c5f8bba601cb7d38c1cab0885ce4"
+    },
+    "data/sniper_series/simulations/session3_btc_perp_ytd_2026_annotations.csv": {
+      "bytes": 1225,
+      "rows": 19,
+      "sha256": "e8ea909cb172b4e9f4c569f3a9fe2a4cacd80e80699e70e1a3597da52f44c3e4"
+    },
+    "data/sniper_series/simulations/session3_btc_perp_ytd_2026_daily_trace.csv": {
+      "bytes": 14929,
+      "rows": 351,
+      "sha256": "d909eb84baa9cae15eb61492bd72861892b14ce8f266979f5c7c7190157d30d9"
+    },
+    "data/sniper_series/simulations/session3_btc_perp_ytd_2026_trades.json": {
+      "bytes": 3604,
+      "sha256": "3d8ef81663e29dfe422fe20a2b8483b8c84d7768d6192a73c4b2a747eb2dee56"
+    },
+    "data/sniper_series/simulations/session4_us_etf_d90_annotations.csv": {
+      "bytes": 546,
+      "rows": 8,
+      "sha256": "e903b012dbfc4f61a43340372a350af731cfca128d70a52154c3a48942b9c1cb"
+    },
+    "data/sniper_series/simulations/session4_us_etf_d90_daily_trace.csv": {
+      "bytes": 3805,
+      "rows": 91,
+      "sha256": "bb6ea756adbb0ae23bcc2fad3a875daf5ccfd8457fe5f33f116fc24e8a1fa086"
+    },
+    "data/sniper_series/simulations/session4_us_etf_d90_trades.json": {
+      "bytes": 2166,
+      "sha256": "958d917063cf8476bf2c4fbf46ee0a284ad39c93a255ebf8102154ae590edd23"
+    },
+    "data/sniper_series/simulations/session4_us_etf_full_l1_annotations.csv": {
+      "bytes": 2555,
+      "rows": 39,
+      "sha256": "bfd369ec1cafad8bb61e675bfaa8513f372a69d855ef392dc2a14c4af6a08fbc"
+    },
+    "data/sniper_series/simulations/session4_us_etf_full_l1_daily_trace.csv": {
+      "bytes": 21429,
+      "rows": 506,
+      "sha256": "80c584037c32b76737c564fdc6cfffc737b7a552eb516a393743c363494055de"
+    },
+    "data/sniper_series/simulations/session4_us_etf_full_l1_trades.json": {
+      "bytes": 6441,
+      "sha256": "4908d349a1f46f376a5c65188805c47238d6dc91f240120f0396cdeffaf16d2c"
+    },
+    "data/sniper_series/simulations/session4_us_etf_live_paper_annotations.csv": {
+      "bytes": 300,
+      "rows": 4,
+      "sha256": "3fbfdc9cc3354159ae00c91a65387926ccf23f494f656262ec0e220ba2465653"
+    },
+    "data/sniper_series/simulations/session4_us_etf_live_paper_daily_trace.csv": {
+      "bytes": 743,
+      "rows": 17,
+      "sha256": "3124aa767fd0545e496240bdcbcc3c9309c6cda34ced81515ff466d9b2a16e45"
+    },
+    "data/sniper_series/simulations/session4_us_etf_live_paper_trades.json": {
+      "bytes": 2168,
+      "sha256": "2a99cf0a62f9b134ef0ab82dd88311524556deaac18c58184ea843eed4e92786"
+    },
+    "data/sniper_series/simulations/session4_us_etf_ytd_2026_annotations.csv": {
+      "bytes": 1756,
+      "rows": 27,
+      "sha256": "74a2969c4629bfb564f3b197b23bab4d81f862382974232862f7b1ea92885cfb"
+    },
+    "data/sniper_series/simulations/session4_us_etf_ytd_2026_daily_trace.csv": {
+      "bytes": 14825,
+      "rows": 351,
+      "sha256": "ce58afab8d6b849de5fe59b2aa831966ac073c104c6390f43b1200613b4339d6"
+    },
+    "data/sniper_series/simulations/session4_us_etf_ytd_2026_trades.json": {
+      "bytes": 5010,
+      "sha256": "418885b1e9a04982dc8c4251565601b22f78c7f0779cec711de9db4f30086ae9"
+    },
+    "scripts/rebuild_l1_sqlite.py": {
+      "bytes": 3455,
+      "sha256": "79aa1ef2a7b5c0fd46c8efa37cf67cfedb7f9787f551686041aebdea44bcc7c2"
+    },
+    "scripts/verify_bundle_integrity.py": {
+      "bytes": 3208,
+      "sha256": "6c27d4d7412dbb76c84e47df23fc0f2a76b786676b5339f39ce793a15dbb1a69"
+    }
+  },
+  "generated_at_utc": "2026-12-18T08:03:28Z",
+  "last_settled_16z_bar": "2026-12-17",
+  "total_bytes": 57686968
+}

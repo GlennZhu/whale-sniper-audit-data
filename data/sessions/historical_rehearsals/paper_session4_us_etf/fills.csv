@@ -1,0 +1,14 @@
+id,order_id,symbol,qty,price,fee,mode,fill_ts,session_alias
+127,s4_paper_ord_0011,SGOV,50.0,100.510144,0.0,paper,2026-12-07 18:21:06.790828,paper_session4_us_etf
+128,s4_paper_ord_0012,SGOV,248.0,100.510144,0.0,paper,2026-12-07 18:21:22.855254,paper_session4_us_etf
+129,s4_paper_ord_0013,SGOV,248.0,100.510144,0.0,paper,2026-12-07 18:21:37.612054,paper_session4_us_etf
+130,s4_paper_ord_0014,SGOV,248.0,100.510144,0.0,paper,2026-12-07 18:21:53.507445,paper_session4_us_etf
+131,s4_paper_ord_0015,SGOV,200.0,100.510144,0.0,paper,2026-12-07 18:22:09.954648,paper_session4_us_etf
+140,s4_paper_ord_0016,SGOV,50.0,100.48,0.0,paper,2026-12-10 14:30:03.247874,paper_session4_us_etf
+141,s4_paper_ord_0017,BOXX,42.0,119.38,0.0,paper,2026-12-10 14:30:03.263588,paper_session4_us_etf
+142,s4_paper_ord_0018,SGOV,497.0,100.48,0.0,paper,2026-12-10 14:30:19.026284,paper_session4_us_etf
+143,s4_paper_ord_0019,BOXX,219.0,119.38,0.0,paper,2026-12-10 14:30:19.045419,paper_session4_us_etf
+144,s4_paper_ord_0020,SGOV,447.0,100.48,0.0,paper,2026-12-10 14:30:35.723241,paper_session4_us_etf
+145,s4_paper_ord_0021,BOXX,215.0,119.38000000000001,0.0,paper,2026-12-10 14:30:35.740483,paper_session4_us_etf
+146,s4_paper_ord_0022,BOXX,335.0,119.37999999999998,0.0,paper,2026-12-10 14:30:49.997822,paper_session4_us_etf
+147,s4_paper_ord_0023,BOXX,26.0,119.38000000000001,0.0,paper,2026-12-10 14:31:05.694526,paper_session4_us_etf
